@@ -1,0 +1,18 @@
+[project]
+name = "indian-pii-bench"
+version = "0.0.1"
+description = "Benchmark: how well do PII detection tools catch Indian personal data"
+requires-python = ">=3.11,<3.13"
+license = { text = "MIT" }
+dependencies = []
+
+[project.optional-dependencies]
+presidio = ["presidio-analyzer>=2.2"]
+gliner = ["gliner>=0.2.16"]
+cloud = ["boto3", "google-cloud-dlp", "azure-ai-textanalytics"]
+llm = ["anthropic", "google-genai"]
+dev = ["pytest"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

@@ -1,16 +1,10 @@
 {
-  "name": "node",
-  "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "commonjs",
+  "name": "indian-pii-bench-node",
+  "private": true,
+  "description": "Node side of the benchmark: runs indimask and taintwall.",
+  "license": "MIT",
+  "type": "module",
   "dependencies": {
-    "indimask": "^1.0.0"
+    "indimask": "1.0.0"
   }
 }

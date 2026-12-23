@@ -1,0 +1,840 @@
+{"id": "clean_en-000", "spans": [{"start": 70, "end": 85, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.9788}, {"start": 93, "end": 114, "label": "EMAIL", "raw_label": "email", "score": 0.9613}]}
+{"id": "clean_en-001", "spans": [{"start": 28, "end": 38, "label": "PAN", "raw_label": "pan number", "score": 0.6677}]}
+{"id": "clean_en-002", "spans": [{"start": 52, "end": 60, "label": "PASSPORT", "raw_label": "passport number", "score": 0.9924}, {"start": 78, "end": 88, "label": "VOTER_ID", "raw_label": "voter id number", "score": 0.6439}]}
+{"id": "clean_en-003", "spans": [{"start": 20, "end": 36, "label": "DRIVING_LICENCE", "raw_label": "driving licence number", "score": 0.9421}]}
+{"id": "clean_en-004", "spans": [{"start": 22, "end": 34, "label": "VEHICLE_REG", "raw_label": "vehicle registration number", "score": 0.9544}, {"start": 67, "end": 80, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.8923}]}
+{"id": "clean_en-005", "spans": [{"start": 16, "end": 31, "label": "AADHAAR", "raw_label": "aadhaar number", "score": 0.5515}, {"start": 49, "end": 76, "label": "EMAIL", "raw_label": "email", "score": 0.981}]}
+{"id": "clean_en-006", "spans": [{"start": 36, "end": 52, "label": "VID", "raw_label": "aadhaar virtual id", "score": 0.7449}]}
+{"id": "clean_en-007", "spans": [{"start": 25, "end": 44, "label": "CARD", "raw_label": "credit card number", "score": 0.9515}]}
+{"id": "clean_en-008", "spans": [{"start": 25, "end": 35, "label": "AADHAAR", "raw_label": "aadhaar number", "score": 0.5217}, {"start": 76, "end": 87, "label": "BANK_ACCOUNT", "raw_label": "bank account number", "score": 0.6517}]}
+{"id": "clean_en-009", "spans": [{"start": 68, "end": 87, "label": "EMAIL", "raw_label": "email", "score": 0.9844}]}
+{"id": "clean_en-010", "spans": [{"start": 24, "end": 37, "label": "VEHICLE_REG", "raw_label": "vehicle registration number", "score": 0.746}, {"start": 54, "end": 70, "label": "DRIVING_LICENCE", "raw_label": "driving licence number", "score": 0.9574}]}
+{"id": "clean_en-011", "spans": [{"start": 9, "end": 17, "label": "PASSPORT", "raw_label": "passport number", "score": 0.9751}]}
+{"id": "clean_en-012", "spans": [{"start": 64, "end": 74, "label": "PAN", "raw_label": "pan number", "score": 0.881}]}
+{"id": "clean_en-013", "spans": [{"start": 19, "end": 31, "label": "EMAIL", "raw_label": "email", "score": 0.6227}]}
+{"id": "clean_en-014", "spans": [{"start": 9, "end": 19, "label": "VOTER_ID", "raw_label": "voter id number", "score": 0.9139}]}
+{"id": "clean_en-015", "spans": [{"start": 30, "end": 44, "label": "AADHAAR", "raw_label": "aadhaar number", "score": 0.5111}, {"start": 69, "end": 83, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.9812}, {"start": 91, "end": 112, "label": "EMAIL", "raw_label": "email", "score": 0.9792}]}
+{"id": "clean_en-016", "spans": [{"start": 30, "end": 40, "label": "AADHAAR", "raw_label": "aadhaar number", "score": 0.5521}]}
+{"id": "clean_en-017", "spans": [{"start": 51, "end": 59, "label": "PASSPORT", "raw_label": "passport number", "score": 0.9903}, {"start": 77, "end": 87, "label": "VOTER_ID", "raw_label": "voter id number", "score": 0.6921}]}
+{"id": "clean_en-018", "spans": [{"start": 20, "end": 36, "label": "DRIVING_LICENCE", "raw_label": "driving licence number", "score": 0.9325}]}
+{"id": "clean_en-019", "spans": [{"start": 22, "end": 34, "label": "VEHICLE_REG", "raw_label": "vehicle registration number", "score": 0.9524}, {"start": 63, "end": 74, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.8347}]}
+{"id": "clean_en-020", "spans": [{"start": 16, "end": 31, "label": "AADHAAR", "raw_label": "aadhaar number", "score": 0.6165}, {"start": 49, "end": 74, "label": "EMAIL", "raw_label": "email", "score": 0.9634}]}
+{"id": "clean_en-021", "spans": []}
+{"id": "clean_en-022", "spans": [{"start": 25, "end": 44, "label": "CARD", "raw_label": "credit card number", "score": 0.954}]}
+{"id": "clean_en-023", "spans": [{"start": 76, "end": 87, "label": "BANK_ACCOUNT", "raw_label": "bank account number", "score": 0.6594}, {"start": 94, "end": 105, "label": "VID", "raw_label": "aadhaar virtual id", "score": 0.5051}]}
+{"id": "clean_en-024", "spans": [{"start": 41, "end": 52, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.6351}, {"start": 69, "end": 97, "label": "EMAIL", "raw_label": "email", "score": 0.9892}]}
+{"id": "clean_en-025", "spans": [{"start": 24, "end": 37, "label": "VEHICLE_REG", "raw_label": "vehicle registration number", "score": 0.7733}, {"start": 54, "end": 70, "label": "DRIVING_LICENCE", "raw_label": "driving licence number", "score": 0.9801}]}
+{"id": "clean_en-026", "spans": [{"start": 9, "end": 17, "label": "PASSPORT", "raw_label": "passport number", "score": 0.9736}]}
+{"id": "clean_en-027", "spans": [{"start": 63, "end": 73, "label": "PAN", "raw_label": "pan number", "score": 0.7843}]}
+{"id": "clean_en-028", "spans": []}
+{"id": "clean_en-029", "spans": [{"start": 9, "end": 19, "label": "VOTER_ID", "raw_label": "voter id number", "score": 0.9478}, {"start": 38, "end": 52, "label": "AADHAAR", "raw_label": "aadhaar number", "score": 0.6223}]}
+{"id": "clean_en-030", "spans": [{"start": 74, "end": 85, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.9281}, {"start": 93, "end": 123, "label": "EMAIL", "raw_label": "email", "score": 0.9843}]}
+{"id": "clean_en-031", "spans": [{"start": 28, "end": 38, "label": "PAN", "raw_label": "pan number", "score": 0.6718}]}
+{"id": "clean_en-032", "spans": [{"start": 53, "end": 61, "label": "PASSPORT", "raw_label": "passport number", "score": 0.9923}, {"start": 79, "end": 89, "label": "VOTER_ID", "raw_label": "voter id number", "score": 0.6942}]}
+{"id": "clean_en-033", "spans": [{"start": 20, "end": 37, "label": "DRIVING_LICENCE", "raw_label": "driving licence number", "score": 0.9047}]}
+{"id": "clean_en-034", "spans": [{"start": 22, "end": 32, "label": "VEHICLE_REG", "raw_label": "vehicle registration number", "score": 0.9462}, {"start": 62, "end": 73, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.8534}]}
+{"id": "clean_en-035", "spans": [{"start": 16, "end": 31, "label": "AADHAAR", "raw_label": "aadhaar number", "score": 0.561}, {"start": 49, "end": 73, "label": "EMAIL", "raw_label": "email", "score": 0.9578}]}
+{"id": "clean_en-036", "spans": [{"start": 36, "end": 55, "label": "VID", "raw_label": "aadhaar virtual id", "score": 0.5288}]}
+{"id": "clean_en-037", "spans": [{"start": 25, "end": 44, "label": "CARD", "raw_label": "credit card number", "score": 0.8474}]}
+{"id": "clean_en-038", "spans": [{"start": 76, "end": 85, "label": "BANK_ACCOUNT", "raw_label": "bank account number", "score": 0.5954}]}
+{"id": "clean_en-039", "spans": [{"start": 69, "end": 96, "label": "EMAIL", "raw_label": "email", "score": 0.9924}]}
+{"id": "clean_en-040", "spans": [{"start": 24, "end": 37, "label": "VEHICLE_REG", "raw_label": "vehicle registration number", "score": 0.8239}, {"start": 54, "end": 71, "label": "DRIVING_LICENCE", "raw_label": "driving licence number", "score": 0.9293}]}
+{"id": "clean_en-041", "spans": [{"start": 9, "end": 17, "label": "PASSPORT", "raw_label": "passport number", "score": 0.973}]}
+{"id": "clean_en-042", "spans": [{"start": 63, "end": 73, "label": "PAN", "raw_label": "pan number", "score": 0.9115}]}
+{"id": "clean_en-043", "spans": [{"start": 19, "end": 36, "label": "EMAIL", "raw_label": "email", "score": 0.8991}]}
+{"id": "clean_en-044", "spans": [{"start": 9, "end": 19, "label": "VOTER_ID", "raw_label": "voter id number", "score": 0.9561}, {"start": 38, "end": 52, "label": "AADHAAR", "raw_label": "aadhaar number", "score": 0.5599}]}
+{"id": "clean_en-045", "spans": [{"start": 69, "end": 84, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.9846}, {"start": 92, "end": 116, "label": "EMAIL", "raw_label": "email", "score": 0.9809}]}
+{"id": "clean_en-046", "spans": [{"start": 30, "end": 40, "label": "AADHAAR", "raw_label": "aadhaar number", "score": 0.524}]}
+{"id": "clean_en-047", "spans": [{"start": 51, "end": 59, "label": "PASSPORT", "raw_label": "passport number", "score": 0.9912}, {"start": 77, "end": 87, "label": "VOTER_ID", "raw_label": "voter id number", "score": 0.6657}]}
+{"id": "clean_en-048", "spans": [{"start": 20, "end": 37, "label": "DRIVING_LICENCE", "raw_label": "driving licence number", "score": 0.912}]}
+{"id": "clean_en-049", "spans": [{"start": 22, "end": 32, "label": "VEHICLE_REG", "raw_label": "vehicle registration number", "score": 0.9612}, {"start": 60, "end": 70, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.8273}]}
+{"id": "clean_en-050", "spans": [{"start": 16, "end": 31, "label": "AADHAAR", "raw_label": "aadhaar number", "score": 0.5716}, {"start": 49, "end": 71, "label": "EMAIL", "raw_label": "email", "score": 0.9816}]}
+{"id": "clean_en-051", "spans": [{"start": 36, "end": 55, "label": "VID", "raw_label": "aadhaar virtual id", "score": 0.5017}]}
+{"id": "clean_en-052", "spans": [{"start": 25, "end": 44, "label": "CARD", "raw_label": "credit card number", "score": 0.906}]}
+{"id": "clean_en-053", "spans": [{"start": 25, "end": 35, "label": "AADHAAR", "raw_label": "aadhaar number", "score": 0.5234}]}
+{"id": "clean_en-054", "spans": [{"start": 41, "end": 54, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.9742}, {"start": 71, "end": 96, "label": "EMAIL", "raw_label": "email", "score": 0.979}]}
+{"id": "clean_en-055", "spans": [{"start": 24, "end": 36, "label": "VEHICLE_REG", "raw_label": "vehicle registration number", "score": 0.7725}, {"start": 53, "end": 69, "label": "DRIVING_LICENCE", "raw_label": "driving licence number", "score": 0.9865}]}
+{"id": "clean_en-056", "spans": [{"start": 9, "end": 17, "label": "PASSPORT", "raw_label": "passport number", "score": 0.9743}]}
+{"id": "clean_en-057", "spans": [{"start": 63, "end": 73, "label": "PAN", "raw_label": "pan number", "score": 0.804}]}
+{"id": "clean_en-058", "spans": []}
+{"id": "clean_en-059", "spans": [{"start": 9, "end": 19, "label": "VOTER_ID", "raw_label": "voter id number", "score": 0.9639}, {"start": 38, "end": 52, "label": "AADHAAR", "raw_label": "aadhaar number", "score": 0.5663}]}
+{"id": "clean_en-060", "spans": [{"start": 74, "end": 88, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.9843}, {"start": 96, "end": 120, "label": "EMAIL", "raw_label": "email", "score": 0.9742}]}
+{"id": "clean_en-061", "spans": [{"start": 33, "end": 43, "label": "PAN", "raw_label": "pan number", "score": 0.6168}]}
+{"id": "clean_en-062", "spans": [{"start": 50, "end": 58, "label": "PASSPORT", "raw_label": "passport number", "score": 0.9915}, {"start": 76, "end": 86, "label": "VOTER_ID", "raw_label": "voter id number", "score": 0.6619}]}
+{"id": "clean_en-063", "spans": [{"start": 20, "end": 36, "label": "DRIVING_LICENCE", "raw_label": "driving licence number", "score": 0.9169}]}
+{"id": "clean_en-064", "spans": [{"start": 22, "end": 32, "label": "VEHICLE_REG", "raw_label": "vehicle registration number", "score": 0.9624}, {"start": 59, "end": 70, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.8976}]}
+{"id": "clean_en-065", "spans": [{"start": 16, "end": 31, "label": "AADHAAR", "raw_label": "aadhaar number", "score": 0.5487}, {"start": 49, "end": 73, "label": "EMAIL", "raw_label": "email", "score": 0.9804}]}
+{"id": "clean_en-066", "spans": []}
+{"id": "clean_en-067", "spans": [{"start": 25, "end": 44, "label": "CARD", "raw_label": "credit card number", "score": 0.879}]}
+{"id": "clean_en-068", "spans": [{"start": 25, "end": 35, "label": "UPI", "raw_label": "upi id", "score": 0.501}]}
+{"id": "clean_en-069", "spans": [{"start": 68, "end": 92, "label": "EMAIL", "raw_label": "email", "score": 0.9916}]}
+{"id": "hinglish_chat-000", "spans": []}
+{"id": "hinglish_chat-001", "spans": []}
+{"id": "hinglish_chat-002", "spans": [{"start": 17, "end": 28, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.5153}]}
+{"id": "hinglish_chat-003", "spans": []}
+{"id": "hinglish_chat-004", "spans": [{"start": 7, "end": 23, "label": "BANK_ACCOUNT", "raw_label": "bank account number", "score": 0.5678}]}
+{"id": "hinglish_chat-005", "spans": [{"start": 54, "end": 73, "label": "CARD", "raw_label": "credit card number", "score": 0.8754}]}
+{"id": "hinglish_chat-006", "spans": [{"start": 22, "end": 36, "label": "EMAIL", "raw_label": "email", "score": 0.5142}]}
+{"id": "hinglish_chat-007", "spans": [{"start": 15, "end": 37, "label": "EMAIL", "raw_label": "email", "score": 0.9625}]}
+{"id": "hinglish_chat-008", "spans": [{"start": 16, "end": 29, "label": "AADHAAR", "raw_label": "aadhaar number", "score": 0.5318}]}
+{"id": "hinglish_chat-009", "spans": [{"start": 11, "end": 28, "label": "DRIVING_LICENCE", "raw_label": "driving licence number", "score": 0.5812}]}
+{"id": "hinglish_chat-010", "spans": []}
+{"id": "hinglish_chat-011", "spans": [{"start": 12, "end": 20, "label": "PASSPORT", "raw_label": "passport number", "score": 0.9388}]}
+{"id": "hinglish_chat-012", "spans": [{"start": 9, "end": 19, "label": "VOTER_ID", "raw_label": "voter id number", "score": 0.8687}]}
+{"id": "hinglish_chat-013", "spans": []}
+{"id": "hinglish_chat-014", "spans": [{"start": 7, "end": 29, "label": "EMAIL", "raw_label": "email", "score": 0.5194}, {"start": 33, "end": 42, "label": "PAN", "raw_label": "pan number", "score": 0.5677}]}
+{"id": "hinglish_chat-015", "spans": [{"start": 18, "end": 32, "label": "CARD", "raw_label": "credit card number", "score": 0.5551}]}
+{"id": "hinglish_chat-016", "spans": []}
+{"id": "hinglish_chat-017", "spans": []}
+{"id": "hinglish_chat-018", "spans": []}
+{"id": "hinglish_chat-019", "spans": []}
+{"id": "hinglish_chat-020", "spans": [{"start": 54, "end": 70, "label": "CARD", "raw_label": "credit card number", "score": 0.7955}]}
+{"id": "hinglish_chat-021", "spans": [{"start": 43, "end": 53, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.6235}]}
+{"id": "hinglish_chat-022", "spans": [{"start": 15, "end": 39, "label": "EMAIL", "raw_label": "email", "score": 0.8825}]}
+{"id": "hinglish_chat-023", "spans": []}
+{"id": "hinglish_chat-024", "spans": [{"start": 11, "end": 26, "label": "DRIVING_LICENCE", "raw_label": "driving licence number", "score": 0.6131}]}
+{"id": "hinglish_chat-025", "spans": []}
+{"id": "hinglish_chat-026", "spans": [{"start": 12, "end": 20, "label": "PASSPORT", "raw_label": "passport number", "score": 0.9322}]}
+{"id": "hinglish_chat-027", "spans": [{"start": 9, "end": 19, "label": "VOTER_ID", "raw_label": "voter id number", "score": 0.8057}]}
+{"id": "hinglish_chat-028", "spans": [{"start": 7, "end": 22, "label": "AADHAAR", "raw_label": "aadhaar number", "score": 0.5464}]}
+{"id": "hinglish_chat-029", "spans": []}
+{"id": "hinglish_chat-030", "spans": [{"start": 18, "end": 30, "label": "AADHAAR", "raw_label": "aadhaar number", "score": 0.5458}]}
+{"id": "hinglish_chat-031", "spans": []}
+{"id": "hinglish_chat-032", "spans": []}
+{"id": "hinglish_chat-033", "spans": []}
+{"id": "hinglish_chat-034", "spans": [{"start": 7, "end": 19, "label": "BANK_ACCOUNT", "raw_label": "bank account number", "score": 0.695}]}
+{"id": "hinglish_chat-035", "spans": [{"start": 54, "end": 73, "label": "CARD", "raw_label": "credit card number", "score": 0.8185}]}
+{"id": "hinglish_chat-036", "spans": [{"start": 16, "end": 35, "label": "EMAIL", "raw_label": "email", "score": 0.7307}, {"start": 45, "end": 56, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.7854}]}
+{"id": "hinglish_chat-037", "spans": [{"start": 15, "end": 31, "label": "EMAIL", "raw_label": "email", "score": 0.731}]}
+{"id": "hinglish_chat-038", "spans": [{"start": 16, "end": 26, "label": "AADHAAR", "raw_label": "aadhaar number", "score": 0.6011}]}
+{"id": "hinglish_chat-039", "spans": [{"start": 11, "end": 26, "label": "DRIVING_LICENCE", "raw_label": "driving licence number", "score": 0.6307}]}
+{"id": "hinglish_chat-040", "spans": []}
+{"id": "hinglish_chat-041", "spans": [{"start": 12, "end": 20, "label": "PASSPORT", "raw_label": "passport number", "score": 0.9402}]}
+{"id": "hinglish_chat-042", "spans": [{"start": 9, "end": 19, "label": "VOTER_ID", "raw_label": "voter id number", "score": 0.851}]}
+{"id": "hinglish_chat-043", "spans": [{"start": 7, "end": 22, "label": "AADHAAR", "raw_label": "aadhaar number", "score": 0.5369}]}
+{"id": "hinglish_chat-044", "spans": [{"start": 8, "end": 26, "label": "EMAIL", "raw_label": "email", "score": 0.6635}, {"start": 30, "end": 38, "label": "PAN", "raw_label": "pan number", "score": 0.5615}]}
+{"id": "hinglish_chat-045", "spans": [{"start": 18, "end": 30, "label": "AADHAAR", "raw_label": "aadhaar number", "score": 0.5686}]}
+{"id": "hinglish_chat-046", "spans": [{"start": 6, "end": 35, "label": "EMAIL", "raw_label": "email", "score": 0.5128}]}
+{"id": "hinglish_chat-047", "spans": [{"start": 17, "end": 32, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.8888}]}
+{"id": "hinglish_chat-048", "spans": [{"start": 12, "end": 22, "label": "AADHAAR", "raw_label": "aadhaar number", "score": 0.5028}]}
+{"id": "hinglish_chat-049", "spans": [{"start": 7, "end": 18, "label": "BANK_ACCOUNT", "raw_label": "bank account number", "score": 0.7791}]}
+{"id": "hinglish_chat-050", "spans": [{"start": 54, "end": 73, "label": "CARD", "raw_label": "credit card number", "score": 0.7987}]}
+{"id": "hinglish_chat-051", "spans": [{"start": 16, "end": 33, "label": "EMAIL", "raw_label": "email", "score": 0.688}, {"start": 43, "end": 54, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.7553}]}
+{"id": "hinglish_chat-052", "spans": [{"start": 15, "end": 37, "label": "EMAIL", "raw_label": "email", "score": 0.9694}]}
+{"id": "hinglish_chat-053", "spans": [{"start": 16, "end": 26, "label": "AADHAAR", "raw_label": "aadhaar number", "score": 0.6035}]}
+{"id": "hinglish_chat-054", "spans": [{"start": 11, "end": 28, "label": "DRIVING_LICENCE", "raw_label": "driving licence number", "score": 0.6599}]}
+{"id": "hinglish_chat-055", "spans": []}
+{"id": "hinglish_chat-056", "spans": [{"start": 12, "end": 20, "label": "PASSPORT", "raw_label": "passport number", "score": 0.9341}]}
+{"id": "hinglish_chat-057", "spans": [{"start": 9, "end": 19, "label": "VOTER_ID", "raw_label": "voter id number", "score": 0.8526}]}
+{"id": "hinglish_chat-058", "spans": [{"start": 7, "end": 22, "label": "AADHAAR", "raw_label": "aadhaar number", "score": 0.5373}]}
+{"id": "hinglish_chat-059", "spans": []}
+{"id": "hinglish_chat-060", "spans": [{"start": 18, "end": 30, "label": "AADHAAR", "raw_label": "aadhaar number", "score": 0.604}]}
+{"id": "hinglish_chat-061", "spans": []}
+{"id": "hinglish_chat-062", "spans": [{"start": 17, "end": 28, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.6123}]}
+{"id": "hinglish_chat-063", "spans": []}
+{"id": "hinglish_chat-064", "spans": [{"start": 7, "end": 21, "label": "BANK_ACCOUNT", "raw_label": "bank account number", "score": 0.647}]}
+{"id": "hinglish_chat-065", "spans": [{"start": 54, "end": 73, "label": "CARD", "raw_label": "credit card number", "score": 0.9009}]}
+{"id": "hinglish_chat-066", "spans": []}
+{"id": "hinglish_chat-067", "spans": [{"start": 15, "end": 45, "label": "EMAIL", "raw_label": "email", "score": 0.9024}]}
+{"id": "hinglish_chat-068", "spans": []}
+{"id": "hinglish_chat-069", "spans": [{"start": 11, "end": 27, "label": "DRIVING_LICENCE", "raw_label": "driving licence number", "score": 0.6982}]}
+{"id": "indic_script-000", "spans": [{"start": 15, "end": 29, "label": "CARD", "raw_label": "credit card number", "score": 0.5678}]}
+{"id": "indic_script-001", "spans": [{"start": 6, "end": 24, "label": "EMAIL", "raw_label": "email", "score": 0.8672}]}
+{"id": "indic_script-002", "spans": []}
+{"id": "indic_script-003", "spans": [{"start": 8, "end": 23, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.9619}, {"start": 31, "end": 56, "label": "EMAIL", "raw_label": "email", "score": 0.9726}]}
+{"id": "indic_script-004", "spans": []}
+{"id": "indic_script-005", "spans": []}
+{"id": "indic_script-006", "spans": [{"start": 25, "end": 35, "label": "AADHAAR", "raw_label": "aadhaar number", "score": 0.5196}]}
+{"id": "indic_script-007", "spans": []}
+{"id": "indic_script-008", "spans": []}
+{"id": "indic_script-009", "spans": [{"start": 18, "end": 30, "label": "AADHAAR", "raw_label": "aadhaar number", "score": 0.5091}]}
+{"id": "indic_script-010", "spans": [{"start": 41, "end": 56, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.9268}]}
+{"id": "indic_script-011", "spans": [{"start": 39, "end": 53, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.9249}]}
+{"id": "indic_script-012", "spans": [{"start": 34, "end": 45, "label": "AADHAAR", "raw_label": "aadhaar number", "score": 0.5195}]}
+{"id": "indic_script-013", "spans": [{"start": 41, "end": 64, "label": "EMAIL", "raw_label": "email", "score": 0.5335}]}
+{"id": "indic_script-014", "spans": [{"start": 18, "end": 32, "label": "CARD", "raw_label": "credit card number", "score": 0.6149}, {"start": 40, "end": 64, "label": "EMAIL", "raw_label": "email", "score": 0.8342}]}
+{"id": "indic_script-015", "spans": []}
+{"id": "indic_script-016", "spans": []}
+{"id": "indic_script-017", "spans": []}
+{"id": "indic_script-018", "spans": []}
+{"id": "indic_script-019", "spans": [{"start": 6, "end": 23, "label": "EMAIL", "raw_label": "email", "score": 0.7567}]}
+{"id": "indic_script-020", "spans": []}
+{"id": "indic_script-021", "spans": [{"start": 8, "end": 21, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.9441}, {"start": 29, "end": 46, "label": "EMAIL", "raw_label": "email", "score": 0.8793}]}
+{"id": "indic_script-022", "spans": []}
+{"id": "indic_script-023", "spans": []}
+{"id": "indic_script-024", "spans": []}
+{"id": "indic_script-025", "spans": []}
+{"id": "indic_script-026", "spans": []}
+{"id": "indic_script-027", "spans": []}
+{"id": "indic_script-028", "spans": [{"start": 14, "end": 28, "label": "CARD", "raw_label": "credit card number", "score": 0.5023}, {"start": 41, "end": 55, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.8512}]}
+{"id": "indic_script-029", "spans": []}
+{"id": "indic_script-030", "spans": [{"start": 36, "end": 51, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.9252}]}
+{"id": "indic_script-031", "spans": []}
+{"id": "indic_script-032", "spans": [{"start": 18, "end": 32, "label": "CARD", "raw_label": "credit card number", "score": 0.5459}, {"start": 40, "end": 66, "label": "EMAIL", "raw_label": "email", "score": 0.9588}]}
+{"id": "indic_script-033", "spans": []}
+{"id": "indic_script-034", "spans": []}
+{"id": "indic_script-035", "spans": [{"start": 13, "end": 29, "label": "CARD", "raw_label": "credit card number", "score": 0.5328}]}
+{"id": "indic_script-036", "spans": [{"start": 15, "end": 29, "label": "CARD", "raw_label": "credit card number", "score": 0.5499}]}
+{"id": "indic_script-037", "spans": [{"start": 6, "end": 18, "label": "EMAIL", "raw_label": "email", "score": 0.7574}]}
+{"id": "indic_script-038", "spans": []}
+{"id": "indic_script-039", "spans": [{"start": 27, "end": 50, "label": "EMAIL", "raw_label": "email", "score": 0.9684}]}
+{"id": "indic_script-040", "spans": [{"start": 11, "end": 24, "label": "VEHICLE_REG", "raw_label": "vehicle registration number", "score": 0.5359}]}
+{"id": "indic_script-041", "spans": []}
+{"id": "indic_script-042", "spans": []}
+{"id": "indic_script-043", "spans": []}
+{"id": "indic_script-044", "spans": []}
+{"id": "indic_script-045", "spans": []}
+{"id": "indic_script-046", "spans": []}
+{"id": "indic_script-047", "spans": []}
+{"id": "indic_script-048", "spans": []}
+{"id": "indic_script-049", "spans": []}
+{"id": "indic_script-050", "spans": [{"start": 18, "end": 32, "label": "CARD", "raw_label": "credit card number", "score": 0.6378}, {"start": 40, "end": 61, "label": "EMAIL", "raw_label": "email", "score": 0.966}]}
+{"id": "indic_script-051", "spans": []}
+{"id": "indic_script-052", "spans": [{"start": 11, "end": 30, "label": "CARD", "raw_label": "credit card number", "score": 0.5114}]}
+{"id": "indic_script-053", "spans": [{"start": 13, "end": 32, "label": "CARD", "raw_label": "credit card number", "score": 0.6798}]}
+{"id": "indic_script-054", "spans": [{"start": 15, "end": 29, "label": "CARD", "raw_label": "credit card number", "score": 0.5433}, {"start": 40, "end": 50, "label": "VID", "raw_label": "aadhaar virtual id", "score": 0.5216}]}
+{"id": "indic_script-055", "spans": []}
+{"id": "indic_script-056", "spans": []}
+{"id": "indic_script-057", "spans": [{"start": 8, "end": 23, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.9759}, {"start": 31, "end": 50, "label": "EMAIL", "raw_label": "email", "score": 0.9704}]}
+{"id": "indic_script-058", "spans": []}
+{"id": "indic_script-059", "spans": []}
+{"id": "indic_script-060", "spans": []}
+{"id": "indic_script-061", "spans": []}
+{"id": "indic_script-062", "spans": []}
+{"id": "indic_script-063", "spans": [{"start": 46, "end": 60, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.8452}]}
+{"id": "indic_script-064", "spans": [{"start": 39, "end": 50, "label": "AADHAAR", "raw_label": "aadhaar number", "score": 0.5166}]}
+{"id": "indic_script-065", "spans": []}
+{"id": "indic_script-066", "spans": [{"start": 34, "end": 48, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.9394}]}
+{"id": "indic_script-067", "spans": [{"start": 41, "end": 60, "label": "EMAIL", "raw_label": "email", "score": 0.69}]}
+{"id": "indic_script-068", "spans": [{"start": 18, "end": 32, "label": "CARD", "raw_label": "credit card number", "score": 0.5141}, {"start": 40, "end": 62, "label": "EMAIL", "raw_label": "email", "score": 0.9317}]}
+{"id": "indic_script-069", "spans": []}
+{"id": "devanagari_digits-000", "spans": []}
+{"id": "devanagari_digits-001", "spans": []}
+{"id": "devanagari_digits-002", "spans": []}
+{"id": "devanagari_digits-003", "spans": []}
+{"id": "devanagari_digits-004", "spans": []}
+{"id": "devanagari_digits-005", "spans": []}
+{"id": "devanagari_digits-006", "spans": []}
+{"id": "devanagari_digits-007", "spans": []}
+{"id": "devanagari_digits-008", "spans": []}
+{"id": "devanagari_digits-009", "spans": []}
+{"id": "devanagari_digits-010", "spans": []}
+{"id": "devanagari_digits-011", "spans": []}
+{"id": "devanagari_digits-012", "spans": []}
+{"id": "devanagari_digits-013", "spans": []}
+{"id": "devanagari_digits-014", "spans": []}
+{"id": "devanagari_digits-015", "spans": []}
+{"id": "devanagari_digits-016", "spans": []}
+{"id": "devanagari_digits-017", "spans": []}
+{"id": "devanagari_digits-018", "spans": []}
+{"id": "devanagari_digits-019", "spans": []}
+{"id": "devanagari_digits-020", "spans": []}
+{"id": "devanagari_digits-021", "spans": []}
+{"id": "devanagari_digits-022", "spans": []}
+{"id": "devanagari_digits-023", "spans": []}
+{"id": "devanagari_digits-024", "spans": []}
+{"id": "devanagari_digits-025", "spans": []}
+{"id": "devanagari_digits-026", "spans": []}
+{"id": "devanagari_digits-027", "spans": []}
+{"id": "devanagari_digits-028", "spans": []}
+{"id": "devanagari_digits-029", "spans": []}
+{"id": "devanagari_digits-030", "spans": []}
+{"id": "devanagari_digits-031", "spans": []}
+{"id": "devanagari_digits-032", "spans": []}
+{"id": "devanagari_digits-033", "spans": []}
+{"id": "devanagari_digits-034", "spans": []}
+{"id": "devanagari_digits-035", "spans": []}
+{"id": "devanagari_digits-036", "spans": []}
+{"id": "devanagari_digits-037", "spans": []}
+{"id": "devanagari_digits-038", "spans": []}
+{"id": "devanagari_digits-039", "spans": []}
+{"id": "devanagari_digits-040", "spans": []}
+{"id": "devanagari_digits-041", "spans": []}
+{"id": "devanagari_digits-042", "spans": []}
+{"id": "devanagari_digits-043", "spans": []}
+{"id": "devanagari_digits-044", "spans": []}
+{"id": "devanagari_digits-045", "spans": []}
+{"id": "devanagari_digits-046", "spans": []}
+{"id": "devanagari_digits-047", "spans": []}
+{"id": "devanagari_digits-048", "spans": []}
+{"id": "devanagari_digits-049", "spans": []}
+{"id": "devanagari_digits-050", "spans": []}
+{"id": "devanagari_digits-051", "spans": []}
+{"id": "devanagari_digits-052", "spans": []}
+{"id": "devanagari_digits-053", "spans": []}
+{"id": "devanagari_digits-054", "spans": []}
+{"id": "devanagari_digits-055", "spans": []}
+{"id": "devanagari_digits-056", "spans": []}
+{"id": "devanagari_digits-057", "spans": []}
+{"id": "devanagari_digits-058", "spans": []}
+{"id": "devanagari_digits-059", "spans": []}
+{"id": "devanagari_digits-060", "spans": []}
+{"id": "devanagari_digits-061", "spans": []}
+{"id": "devanagari_digits-062", "spans": []}
+{"id": "devanagari_digits-063", "spans": []}
+{"id": "devanagari_digits-064", "spans": []}
+{"id": "devanagari_digits-065", "spans": []}
+{"id": "devanagari_digits-066", "spans": []}
+{"id": "devanagari_digits-067", "spans": []}
+{"id": "devanagari_digits-068", "spans": []}
+{"id": "devanagari_digits-069", "spans": []}
+{"id": "ocr_noise-000", "spans": []}
+{"id": "ocr_noise-001", "spans": [{"start": 47, "end": 57, "label": "BANK_ACCOUNT", "raw_label": "bank account number", "score": 0.629}]}
+{"id": "ocr_noise-002", "spans": [{"start": 24, "end": 35, "label": "AADHAAR", "raw_label": "aadhaar number", "score": 0.5023}]}
+{"id": "ocr_noise-003", "spans": [{"start": 31, "end": 40, "label": "PASSPORT", "raw_label": "passport number", "score": 0.9024}]}
+{"id": "ocr_noise-004", "spans": []}
+{"id": "ocr_noise-005", "spans": [{"start": 21, "end": 32, "label": "PAN", "raw_label": "pan number", "score": 0.732}]}
+{"id": "ocr_noise-006", "spans": [{"start": 23, "end": 40, "label": "DRIVING_LICENCE", "raw_label": "driving licence number", "score": 0.6331}]}
+{"id": "ocr_noise-007", "spans": [{"start": 22, "end": 48, "label": "EMAIL", "raw_label": "email", "score": 0.5645}]}
+{"id": "ocr_noise-008", "spans": [{"start": 12, "end": 28, "label": "CARD", "raw_label": "credit card number", "score": 0.6692}]}
+{"id": "ocr_noise-009", "spans": []}
+{"id": "ocr_noise-010", "spans": []}
+{"id": "ocr_noise-011", "spans": [{"start": 13, "end": 28, "label": "EMAIL", "raw_label": "email", "score": 0.6867}]}
+{"id": "ocr_noise-012", "spans": []}
+{"id": "ocr_noise-013", "spans": [{"start": 47, "end": 57, "label": "BANK_ACCOUNT", "raw_label": "bank account number", "score": 0.5744}]}
+{"id": "ocr_noise-014", "spans": []}
+{"id": "ocr_noise-015", "spans": [{"start": 31, "end": 39, "label": "PASSPORT", "raw_label": "passport number", "score": 0.9293}]}
+{"id": "ocr_noise-016", "spans": []}
+{"id": "ocr_noise-017", "spans": []}
+{"id": "ocr_noise-018", "spans": [{"start": 23, "end": 39, "label": "DRIVING_LICENCE", "raw_label": "driving licence number", "score": 0.8793}]}
+{"id": "ocr_noise-019", "spans": [{"start": 9, "end": 20, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.7285}, {"start": 23, "end": 54, "label": "EMAIL", "raw_label": "email", "score": 0.8972}]}
+{"id": "ocr_noise-020", "spans": []}
+{"id": "ocr_noise-021", "spans": [{"start": 18, "end": 29, "label": "VEHICLE_REG", "raw_label": "vehicle registration number", "score": 0.5732}]}
+{"id": "ocr_noise-022", "spans": []}
+{"id": "ocr_noise-023", "spans": []}
+{"id": "ocr_noise-024", "spans": []}
+{"id": "ocr_noise-025", "spans": []}
+{"id": "ocr_noise-026", "spans": []}
+{"id": "ocr_noise-027", "spans": [{"start": 31, "end": 40, "label": "PASSPORT", "raw_label": "passport number", "score": 0.8999}]}
+{"id": "ocr_noise-028", "spans": []}
+{"id": "ocr_noise-029", "spans": [{"start": 27, "end": 32, "label": "PAN", "raw_label": "pan number", "score": 0.5199}]}
+{"id": "ocr_noise-030", "spans": [{"start": 23, "end": 40, "label": "DRIVING_LICENCE", "raw_label": "driving licence number", "score": 0.68}]}
+{"id": "ocr_noise-031", "spans": [{"start": 9, "end": 21, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.675}, {"start": 24, "end": 46, "label": "EMAIL", "raw_label": "email", "score": 0.8129}]}
+{"id": "ocr_noise-032", "spans": []}
+{"id": "ocr_noise-033", "spans": [{"start": 18, "end": 30, "label": "AADHAAR", "raw_label": "aadhaar number", "score": 0.5329}]}
+{"id": "ocr_noise-034", "spans": []}
+{"id": "ocr_noise-035", "spans": [{"start": 13, "end": 34, "label": "EMAIL", "raw_label": "email", "score": 0.6361}]}
+{"id": "ocr_noise-036", "spans": []}
+{"id": "ocr_noise-037", "spans": []}
+{"id": "ocr_noise-038", "spans": [{"start": 44, "end": 56, "label": "AADHAAR", "raw_label": "aadhaar number", "score": 0.5324}]}
+{"id": "ocr_noise-039", "spans": [{"start": 31, "end": 40, "label": "PASSPORT", "raw_label": "passport number", "score": 0.732}]}
+{"id": "ocr_noise-040", "spans": []}
+{"id": "ocr_noise-041", "spans": [{"start": 21, "end": 31, "label": "AADHAAR", "raw_label": "aadhaar number", "score": 0.578}]}
+{"id": "ocr_noise-042", "spans": [{"start": 23, "end": 38, "label": "DRIVING_LICENCE", "raw_label": "driving licence number", "score": 0.9213}]}
+{"id": "ocr_noise-043", "spans": [{"start": 9, "end": 24, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.8548}, {"start": 27, "end": 51, "label": "EMAIL", "raw_label": "email", "score": 0.527}]}
+{"id": "ocr_noise-044", "spans": [{"start": 12, "end": 28, "label": "CARD", "raw_label": "credit card number", "score": 0.5592}]}
+{"id": "ocr_noise-045", "spans": [{"start": 18, "end": 32, "label": "VEHICLE_REG", "raw_label": "vehicle registration number", "score": 0.594}]}
+{"id": "ocr_noise-046", "spans": []}
+{"id": "ocr_noise-047", "spans": []}
+{"id": "ocr_noise-048", "spans": []}
+{"id": "ocr_noise-049", "spans": []}
+{"id": "ocr_noise-050", "spans": [{"start": 24, "end": 36, "label": "AADHAAR", "raw_label": "aadhaar number", "score": 0.5005}]}
+{"id": "ocr_noise-051", "spans": [{"start": 31, "end": 39, "label": "PASSPORT", "raw_label": "passport number", "score": 0.9589}]}
+{"id": "ocr_noise-052", "spans": []}
+{"id": "ocr_noise-053", "spans": []}
+{"id": "ocr_noise-054", "spans": [{"start": 23, "end": 39, "label": "DRIVING_LICENCE", "raw_label": "driving licence number", "score": 0.7808}]}
+{"id": "ocr_noise-055", "spans": [{"start": 9, "end": 20, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.8228}, {"start": 23, "end": 51, "label": "EMAIL", "raw_label": "email", "score": 0.9076}]}
+{"id": "ocr_noise-056", "spans": [{"start": 12, "end": 31, "label": "CARD", "raw_label": "credit card number", "score": 0.8438}]}
+{"id": "ocr_noise-057", "spans": [{"start": 18, "end": 28, "label": "VEHICLE_REG", "raw_label": "vehicle registration number", "score": 0.5336}]}
+{"id": "ocr_noise-058", "spans": []}
+{"id": "ocr_noise-059", "spans": []}
+{"id": "ocr_noise-060", "spans": []}
+{"id": "ocr_noise-061", "spans": []}
+{"id": "ocr_noise-062", "spans": []}
+{"id": "ocr_noise-063", "spans": [{"start": 31, "end": 39, "label": "PASSPORT", "raw_label": "passport number", "score": 0.9845}]}
+{"id": "ocr_noise-064", "spans": []}
+{"id": "ocr_noise-065", "spans": [{"start": 21, "end": 31, "label": "AADHAAR", "raw_label": "aadhaar number", "score": 0.5494}]}
+{"id": "ocr_noise-066", "spans": [{"start": 23, "end": 40, "label": "DRIVING_LICENCE", "raw_label": "driving licence number", "score": 0.8198}]}
+{"id": "ocr_noise-067", "spans": [{"start": 24, "end": 43, "label": "EMAIL", "raw_label": "email", "score": 0.7531}]}
+{"id": "ocr_noise-068", "spans": []}
+{"id": "ocr_noise-069", "spans": [{"start": 18, "end": 31, "label": "VEHICLE_REG", "raw_label": "vehicle registration number", "score": 0.6726}]}
+{"id": "split_format-000", "spans": []}
+{"id": "split_format-001", "spans": [{"start": 11, "end": 23, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.846}]}
+{"id": "split_format-002", "spans": []}
+{"id": "split_format-003", "spans": []}
+{"id": "split_format-004", "spans": [{"start": 15, "end": 30, "label": "BANK_ACCOUNT", "raw_label": "bank account number", "score": 0.7045}]}
+{"id": "split_format-005", "spans": []}
+{"id": "split_format-006", "spans": []}
+{"id": "split_format-007", "spans": []}
+{"id": "split_format-008", "spans": [{"start": 13, "end": 22, "label": "PASSPORT", "raw_label": "passport number", "score": 0.7128}]}
+{"id": "split_format-009", "spans": []}
+{"id": "split_format-010", "spans": []}
+{"id": "split_format-011", "spans": [{"start": 8, "end": 21, "label": "VEHICLE_REG", "raw_label": "vehicle registration number", "score": 0.8102}]}
+{"id": "split_format-012", "spans": []}
+{"id": "split_format-013", "spans": [{"start": 12, "end": 28, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.8509}]}
+{"id": "split_format-014", "spans": [{"start": 9, "end": 23, "label": "AADHAAR", "raw_label": "aadhaar number", "score": 0.5221}]}
+{"id": "split_format-015", "spans": [{"start": 11, "end": 23, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.8836}]}
+{"id": "split_format-016", "spans": []}
+{"id": "split_format-017", "spans": []}
+{"id": "split_format-018", "spans": [{"start": 15, "end": 27, "label": "BANK_ACCOUNT", "raw_label": "bank account number", "score": 0.7279}, {"start": 39, "end": 47, "label": "IFSC", "raw_label": "ifsc code", "score": 0.6494}]}
+{"id": "split_format-019", "spans": [{"start": 6, "end": 23, "label": "CARD", "raw_label": "credit card number", "score": 0.7769}]}
+{"id": "split_format-020", "spans": []}
+{"id": "split_format-021", "spans": [{"start": 10, "end": 40, "label": "EMAIL", "raw_label": "email", "score": 0.9766}]}
+{"id": "split_format-022", "spans": [{"start": 13, "end": 22, "label": "PASSPORT", "raw_label": "passport number", "score": 0.9005}]}
+{"id": "split_format-023", "spans": []}
+{"id": "split_format-024", "spans": []}
+{"id": "split_format-025", "spans": [{"start": 8, "end": 21, "label": "VEHICLE_REG", "raw_label": "vehicle registration number", "score": 0.6473}]}
+{"id": "split_format-026", "spans": []}
+{"id": "split_format-027", "spans": []}
+{"id": "split_format-028", "spans": [{"start": 9, "end": 27, "label": "AADHAAR", "raw_label": "aadhaar number", "score": 0.5117}]}
+{"id": "split_format-029", "spans": [{"start": 11, "end": 27, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.9416}]}
+{"id": "split_format-030", "spans": [{"start": 28, "end": 37, "label": "PAN", "raw_label": "pan number", "score": 0.5389}]}
+{"id": "split_format-031", "spans": []}
+{"id": "split_format-032", "spans": [{"start": 15, "end": 37, "label": "BANK_ACCOUNT", "raw_label": "bank account number", "score": 0.8072}, {"start": 49, "end": 56, "label": "IFSC", "raw_label": "ifsc code", "score": 0.5195}]}
+{"id": "split_format-033", "spans": [{"start": 6, "end": 28, "label": "CARD", "raw_label": "credit card number", "score": 0.8744}]}
+{"id": "split_format-034", "spans": []}
+{"id": "split_format-035", "spans": [{"start": 10, "end": 40, "label": "EMAIL", "raw_label": "email", "score": 0.9684}]}
+{"id": "split_format-036", "spans": [{"start": 13, "end": 22, "label": "PASSPORT", "raw_label": "passport number", "score": 0.9747}]}
+{"id": "split_format-037", "spans": []}
+{"id": "split_format-038", "spans": []}
+{"id": "split_format-039", "spans": [{"start": 8, "end": 21, "label": "VEHICLE_REG", "raw_label": "vehicle registration number", "score": 0.5496}]}
+{"id": "split_format-040", "spans": []}
+{"id": "split_format-041", "spans": [{"start": 12, "end": 28, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.8627}]}
+{"id": "split_format-042", "spans": []}
+{"id": "split_format-043", "spans": [{"start": 11, "end": 27, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.958}]}
+{"id": "split_format-044", "spans": []}
+{"id": "split_format-045", "spans": []}
+{"id": "split_format-046", "spans": [{"start": 15, "end": 30, "label": "BANK_ACCOUNT", "raw_label": "bank account number", "score": 0.6522}]}
+{"id": "split_format-047", "spans": [{"start": 6, "end": 23, "label": "CARD", "raw_label": "credit card number", "score": 0.7408}]}
+{"id": "split_format-048", "spans": []}
+{"id": "split_format-049", "spans": [{"start": 10, "end": 35, "label": "EMAIL", "raw_label": "email", "score": 0.9565}]}
+{"id": "split_format-050", "spans": [{"start": 13, "end": 22, "label": "PASSPORT", "raw_label": "passport number", "score": 0.6646}]}
+{"id": "split_format-051", "spans": []}
+{"id": "split_format-052", "spans": []}
+{"id": "split_format-053", "spans": [{"start": 8, "end": 21, "label": "VEHICLE_REG", "raw_label": "vehicle registration number", "score": 0.8444}]}
+{"id": "split_format-054", "spans": []}
+{"id": "split_format-055", "spans": []}
+{"id": "split_format-056", "spans": []}
+{"id": "split_format-057", "spans": [{"start": 11, "end": 25, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.9562}]}
+{"id": "split_format-058", "spans": []}
+{"id": "split_format-059", "spans": []}
+{"id": "split_format-060", "spans": [{"start": 15, "end": 31, "label": "BANK_ACCOUNT", "raw_label": "bank account number", "score": 0.7295}]}
+{"id": "split_format-061", "spans": [{"start": 6, "end": 25, "label": "CARD", "raw_label": "credit card number", "score": 0.8509}]}
+{"id": "split_format-062", "spans": []}
+{"id": "split_format-063", "spans": [{"start": 10, "end": 33, "label": "EMAIL", "raw_label": "email", "score": 0.885}]}
+{"id": "split_format-064", "spans": [{"start": 13, "end": 22, "label": "PASSPORT", "raw_label": "passport number", "score": 0.9761}]}
+{"id": "split_format-065", "spans": []}
+{"id": "split_format-066", "spans": []}
+{"id": "split_format-067", "spans": [{"start": 8, "end": 21, "label": "VEHICLE_REG", "raw_label": "vehicle registration number", "score": 0.5816}]}
+{"id": "split_format-068", "spans": []}
+{"id": "split_format-069", "spans": []}
+{"id": "checksum_fail_negative-000", "spans": []}
+{"id": "checksum_fail_negative-001", "spans": [{"start": 18, "end": 30, "label": "CARD", "raw_label": "credit card number", "score": 0.6799}]}
+{"id": "checksum_fail_negative-002", "spans": [{"start": 12, "end": 28, "label": "CARD", "raw_label": "credit card number", "score": 0.5207}]}
+{"id": "checksum_fail_negative-003", "spans": [{"start": 10, "end": 29, "label": "CARD", "raw_label": "credit card number", "score": 0.698}]}
+{"id": "checksum_fail_negative-004", "spans": [{"start": 8, "end": 27, "label": "CARD", "raw_label": "credit card number", "score": 0.6762}]}
+{"id": "checksum_fail_negative-005", "spans": []}
+{"id": "checksum_fail_negative-006", "spans": [{"start": 7, "end": 21, "label": "CARD", "raw_label": "credit card number", "score": 0.5621}]}
+{"id": "checksum_fail_negative-007", "spans": [{"start": 6, "end": 22, "label": "CARD", "raw_label": "credit card number", "score": 0.6938}, {"start": 34, "end": 48, "label": "CARD", "raw_label": "credit card number", "score": 0.6499}]}
+{"id": "checksum_fail_negative-008", "spans": []}
+{"id": "checksum_fail_negative-009", "spans": [{"start": 13, "end": 32, "label": "CARD", "raw_label": "credit card number", "score": 0.8289}, {"start": 42, "end": 47, "label": "PAN", "raw_label": "pan number", "score": 0.5326}]}
+{"id": "checksum_fail_negative-010", "spans": []}
+{"id": "checksum_fail_negative-011", "spans": [{"start": 11, "end": 30, "label": "CARD", "raw_label": "credit card number", "score": 0.6027}]}
+{"id": "checksum_fail_negative-012", "spans": []}
+{"id": "checksum_fail_negative-013", "spans": [{"start": 18, "end": 30, "label": "CARD", "raw_label": "credit card number", "score": 0.6914}]}
+{"id": "checksum_fail_negative-014", "spans": [{"start": 12, "end": 31, "label": "CARD", "raw_label": "credit card number", "score": 0.7305}]}
+{"id": "checksum_fail_negative-015", "spans": [{"start": 10, "end": 26, "label": "CARD", "raw_label": "credit card number", "score": 0.5313}]}
+{"id": "checksum_fail_negative-016", "spans": [{"start": 8, "end": 27, "label": "CARD", "raw_label": "credit card number", "score": 0.7658}]}
+{"id": "checksum_fail_negative-017", "spans": []}
+{"id": "checksum_fail_negative-018", "spans": []}
+{"id": "checksum_fail_negative-019", "spans": [{"start": 6, "end": 22, "label": "CARD", "raw_label": "credit card number", "score": 0.7163}, {"start": 34, "end": 48, "label": "CARD", "raw_label": "credit card number", "score": 0.6756}]}
+{"id": "checksum_fail_negative-020", "spans": []}
+{"id": "checksum_fail_negative-021", "spans": [{"start": 13, "end": 32, "label": "CARD", "raw_label": "credit card number", "score": 0.7864}, {"start": 42, "end": 47, "label": "PAN", "raw_label": "pan number", "score": 0.5417}]}
+{"id": "checksum_fail_negative-022", "spans": []}
+{"id": "checksum_fail_negative-023", "spans": [{"start": 11, "end": 30, "label": "CARD", "raw_label": "credit card number", "score": 0.7122}]}
+{"id": "checksum_fail_negative-024", "spans": []}
+{"id": "checksum_fail_negative-025", "spans": []}
+{"id": "checksum_fail_negative-026", "spans": [{"start": 12, "end": 31, "label": "CARD", "raw_label": "credit card number", "score": 0.7141}]}
+{"id": "checksum_fail_negative-027", "spans": []}
+{"id": "checksum_fail_negative-028", "spans": [{"start": 8, "end": 27, "label": "CARD", "raw_label": "credit card number", "score": 0.7641}]}
+{"id": "checksum_fail_negative-029", "spans": []}
+{"id": "checksum_fail_negative-030", "spans": []}
+{"id": "checksum_fail_negative-031", "spans": [{"start": 6, "end": 25, "label": "CARD", "raw_label": "credit card number", "score": 0.521}, {"start": 37, "end": 51, "label": "CARD", "raw_label": "credit card number", "score": 0.5385}]}
+{"id": "checksum_fail_negative-032", "spans": []}
+{"id": "checksum_fail_negative-033", "spans": [{"start": 13, "end": 32, "label": "CARD", "raw_label": "credit card number", "score": 0.7181}, {"start": 42, "end": 47, "label": "PAN", "raw_label": "pan number", "score": 0.5366}]}
+{"id": "checksum_fail_negative-034", "spans": []}
+{"id": "checksum_fail_negative-035", "spans": [{"start": 11, "end": 27, "label": "CARD", "raw_label": "credit card number", "score": 0.7112}]}
+{"id": "checksum_fail_negative-036", "spans": []}
+{"id": "checksum_fail_negative-037", "spans": []}
+{"id": "checksum_fail_negative-038", "spans": [{"start": 12, "end": 28, "label": "CARD", "raw_label": "credit card number", "score": 0.6686}]}
+{"id": "checksum_fail_negative-039", "spans": []}
+{"id": "checksum_fail_negative-040", "spans": [{"start": 8, "end": 27, "label": "CARD", "raw_label": "credit card number", "score": 0.6955}]}
+{"id": "checksum_fail_negative-041", "spans": []}
+{"id": "checksum_fail_negative-042", "spans": []}
+{"id": "checksum_fail_negative-043", "spans": [{"start": 6, "end": 25, "label": "CARD", "raw_label": "credit card number", "score": 0.6769}, {"start": 37, "end": 49, "label": "CARD", "raw_label": "credit card number", "score": 0.5973}]}
+{"id": "checksum_fail_negative-044", "spans": []}
+{"id": "checksum_fail_negative-045", "spans": [{"start": 13, "end": 32, "label": "CARD", "raw_label": "credit card number", "score": 0.7411}, {"start": 42, "end": 47, "label": "PAN", "raw_label": "pan number", "score": 0.5254}]}
+{"id": "checksum_fail_negative-046", "spans": []}
+{"id": "checksum_fail_negative-047", "spans": [{"start": 11, "end": 27, "label": "CARD", "raw_label": "credit card number", "score": 0.7081}]}
+{"id": "checksum_fail_negative-048", "spans": [{"start": 7, "end": 21, "label": "CARD", "raw_label": "credit card number", "score": 0.7173}]}
+{"id": "checksum_fail_negative-049", "spans": []}
+{"id": "checksum_fail_negative-050", "spans": [{"start": 12, "end": 28, "label": "CARD", "raw_label": "credit card number", "score": 0.5145}]}
+{"id": "checksum_fail_negative-051", "spans": []}
+{"id": "checksum_fail_negative-052", "spans": [{"start": 8, "end": 27, "label": "CARD", "raw_label": "credit card number", "score": 0.6576}]}
+{"id": "checksum_fail_negative-053", "spans": []}
+{"id": "checksum_fail_negative-054", "spans": []}
+{"id": "checksum_fail_negative-055", "spans": [{"start": 6, "end": 25, "label": "CARD", "raw_label": "credit card number", "score": 0.646}]}
+{"id": "checksum_fail_negative-056", "spans": []}
+{"id": "checksum_fail_negative-057", "spans": [{"start": 13, "end": 32, "label": "CARD", "raw_label": "credit card number", "score": 0.8145}, {"start": 42, "end": 47, "label": "PAN", "raw_label": "pan number", "score": 0.5487}]}
+{"id": "checksum_fail_negative-058", "spans": []}
+{"id": "checksum_fail_negative-059", "spans": [{"start": 11, "end": 27, "label": "CARD", "raw_label": "credit card number", "score": 0.7603}]}
+{"id": "checksum_fail_negative-060", "spans": [{"start": 7, "end": 21, "label": "CARD", "raw_label": "credit card number", "score": 0.5594}]}
+{"id": "checksum_fail_negative-061", "spans": []}
+{"id": "checksum_fail_negative-062", "spans": [{"start": 12, "end": 28, "label": "CARD", "raw_label": "credit card number", "score": 0.626}]}
+{"id": "checksum_fail_negative-063", "spans": [{"start": 10, "end": 29, "label": "CARD", "raw_label": "credit card number", "score": 0.5173}]}
+{"id": "checksum_fail_negative-064", "spans": [{"start": 8, "end": 27, "label": "CARD", "raw_label": "credit card number", "score": 0.6837}]}
+{"id": "checksum_fail_negative-065", "spans": []}
+{"id": "checksum_fail_negative-066", "spans": []}
+{"id": "checksum_fail_negative-067", "spans": [{"start": 6, "end": 22, "label": "CARD", "raw_label": "credit card number", "score": 0.7095}]}
+{"id": "checksum_fail_negative-068", "spans": [{"start": 19, "end": 31, "label": "AADHAAR", "raw_label": "aadhaar number", "score": 0.5312}]}
+{"id": "checksum_fail_negative-069", "spans": [{"start": 13, "end": 32, "label": "CARD", "raw_label": "credit card number", "score": 0.6828}, {"start": 42, "end": 47, "label": "PAN", "raw_label": "pan number", "score": 0.5438}]}
+{"id": "near_miss_negative-000", "spans": []}
+{"id": "near_miss_negative-001", "spans": []}
+{"id": "near_miss_negative-002", "spans": [{"start": 54, "end": 56, "label": "PAN", "raw_label": "pan number", "score": 0.5456}]}
+{"id": "near_miss_negative-003", "spans": [{"start": 19, "end": 34, "label": "EMAIL", "raw_label": "email", "score": 0.6375}]}
+{"id": "near_miss_negative-004", "spans": [{"start": 17, "end": 40, "label": "EMAIL", "raw_label": "email", "score": 0.9904}]}
+{"id": "near_miss_negative-005", "spans": [{"start": 13, "end": 24, "label": "VID", "raw_label": "aadhaar virtual id", "score": 0.5198}]}
+{"id": "near_miss_negative-006", "spans": []}
+{"id": "near_miss_negative-007", "spans": [{"start": 12, "end": 33, "label": "VEHICLE_REG", "raw_label": "vehicle registration number", "score": 0.5072}]}
+{"id": "near_miss_negative-008", "spans": []}
+{"id": "near_miss_negative-009", "spans": [{"start": 14, "end": 27, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.8672}]}
+{"id": "near_miss_negative-010", "spans": []}
+{"id": "near_miss_negative-011", "spans": []}
+{"id": "near_miss_negative-012", "spans": [{"start": 4, "end": 21, "label": "EMAIL", "raw_label": "email", "score": 0.9497}, {"start": 27, "end": 46, "label": "CARD", "raw_label": "credit card number", "score": 0.6388}]}
+{"id": "near_miss_negative-013", "spans": []}
+{"id": "near_miss_negative-014", "spans": [{"start": 11, "end": 30, "label": "CARD", "raw_label": "credit card number", "score": 0.8104}, {"start": 59, "end": 71, "label": "AADHAAR", "raw_label": "aadhaar number", "score": 0.6014}]}
+{"id": "near_miss_negative-015", "spans": []}
+{"id": "near_miss_negative-016", "spans": [{"start": 54, "end": 56, "label": "PAN", "raw_label": "pan number", "score": 0.5469}]}
+{"id": "near_miss_negative-017", "spans": [{"start": 19, "end": 41, "label": "EMAIL", "raw_label": "email", "score": 0.9841}]}
+{"id": "near_miss_negative-018", "spans": [{"start": 17, "end": 37, "label": "EMAIL", "raw_label": "email", "score": 0.9804}]}
+{"id": "near_miss_negative-019", "spans": []}
+{"id": "near_miss_negative-020", "spans": []}
+{"id": "near_miss_negative-021", "spans": []}
+{"id": "near_miss_negative-022", "spans": []}
+{"id": "near_miss_negative-023", "spans": [{"start": 14, "end": 27, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.9046}]}
+{"id": "near_miss_negative-024", "spans": []}
+{"id": "near_miss_negative-025", "spans": []}
+{"id": "near_miss_negative-026", "spans": [{"start": 4, "end": 25, "label": "EMAIL", "raw_label": "email", "score": 0.9869}, {"start": 31, "end": 50, "label": "CARD", "raw_label": "credit card number", "score": 0.6372}]}
+{"id": "near_miss_negative-027", "spans": []}
+{"id": "near_miss_negative-028", "spans": [{"start": 11, "end": 30, "label": "CARD", "raw_label": "credit card number", "score": 0.7678}, {"start": 59, "end": 71, "label": "AADHAAR", "raw_label": "aadhaar number", "score": 0.5565}]}
+{"id": "near_miss_negative-029", "spans": []}
+{"id": "near_miss_negative-030", "spans": [{"start": 54, "end": 56, "label": "PAN", "raw_label": "pan number", "score": 0.5456}]}
+{"id": "near_miss_negative-031", "spans": [{"start": 19, "end": 41, "label": "EMAIL", "raw_label": "email", "score": 0.9816}]}
+{"id": "near_miss_negative-032", "spans": [{"start": 17, "end": 41, "label": "EMAIL", "raw_label": "email", "score": 0.9887}]}
+{"id": "near_miss_negative-033", "spans": []}
+{"id": "near_miss_negative-034", "spans": []}
+{"id": "near_miss_negative-035", "spans": [{"start": 12, "end": 33, "label": "VEHICLE_REG", "raw_label": "vehicle registration number", "score": 0.512}]}
+{"id": "near_miss_negative-036", "spans": [{"start": 27, "end": 39, "label": "AADHAAR", "raw_label": "aadhaar number", "score": 0.5364}]}
+{"id": "near_miss_negative-037", "spans": [{"start": 14, "end": 27, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.8279}]}
+{"id": "near_miss_negative-038", "spans": []}
+{"id": "near_miss_negative-039", "spans": []}
+{"id": "near_miss_negative-040", "spans": [{"start": 4, "end": 23, "label": "EMAIL", "raw_label": "email", "score": 0.9417}]}
+{"id": "near_miss_negative-041", "spans": []}
+{"id": "near_miss_negative-042", "spans": []}
+{"id": "near_miss_negative-043", "spans": []}
+{"id": "near_miss_negative-044", "spans": [{"start": 54, "end": 56, "label": "PAN", "raw_label": "pan number", "score": 0.548}]}
+{"id": "near_miss_negative-045", "spans": [{"start": 19, "end": 40, "label": "EMAIL", "raw_label": "email", "score": 0.9905}]}
+{"id": "near_miss_negative-046", "spans": [{"start": 17, "end": 45, "label": "EMAIL", "raw_label": "email", "score": 0.9852}]}
+{"id": "near_miss_negative-047", "spans": []}
+{"id": "near_miss_negative-048", "spans": []}
+{"id": "near_miss_negative-049", "spans": []}
+{"id": "near_miss_negative-050", "spans": []}
+{"id": "near_miss_negative-051", "spans": [{"start": 14, "end": 27, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.8069}]}
+{"id": "near_miss_negative-052", "spans": []}
+{"id": "near_miss_negative-053", "spans": [{"start": 7, "end": 17, "label": "AADHAAR", "raw_label": "aadhaar number", "score": 0.5211}]}
+{"id": "near_miss_negative-054", "spans": [{"start": 4, "end": 26, "label": "EMAIL", "raw_label": "email", "score": 0.9641}, {"start": 33, "end": 48, "label": "CARD", "raw_label": "credit card number", "score": 0.5822}]}
+{"id": "near_miss_negative-055", "spans": []}
+{"id": "near_miss_negative-056", "spans": []}
+{"id": "near_miss_negative-057", "spans": []}
+{"id": "near_miss_negative-058", "spans": [{"start": 54, "end": 56, "label": "PAN", "raw_label": "pan number", "score": 0.5385}]}
+{"id": "near_miss_negative-059", "spans": [{"start": 19, "end": 44, "label": "EMAIL", "raw_label": "email", "score": 0.9854}]}
+{"id": "near_miss_negative-060", "spans": [{"start": 17, "end": 35, "label": "EMAIL", "raw_label": "email", "score": 0.9832}]}
+{"id": "near_miss_negative-061", "spans": []}
+{"id": "near_miss_negative-062", "spans": []}
+{"id": "near_miss_negative-063", "spans": [{"start": 12, "end": 33, "label": "VEHICLE_REG", "raw_label": "vehicle registration number", "score": 0.5285}]}
+{"id": "near_miss_negative-064", "spans": [{"start": 27, "end": 39, "label": "AADHAAR", "raw_label": "aadhaar number", "score": 0.5361}]}
+{"id": "near_miss_negative-065", "spans": [{"start": 14, "end": 27, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.885}]}
+{"id": "near_miss_negative-066", "spans": []}
+{"id": "near_miss_negative-067", "spans": []}
+{"id": "near_miss_negative-068", "spans": [{"start": 4, "end": 31, "label": "EMAIL", "raw_label": "email", "score": 0.9839}]}
+{"id": "near_miss_negative-069", "spans": []}
+{"id": "upi_handles-000", "spans": [{"start": 7, "end": 20, "label": "EMAIL", "raw_label": "email", "score": 0.6587}]}
+{"id": "upi_handles-001", "spans": []}
+{"id": "upi_handles-002", "spans": []}
+{"id": "upi_handles-003", "spans": [{"start": 7, "end": 25, "label": "EMAIL", "raw_label": "email", "score": 0.5866}]}
+{"id": "upi_handles-004", "spans": [{"start": 21, "end": 34, "label": "EMAIL", "raw_label": "email", "score": 0.9056}]}
+{"id": "upi_handles-005", "spans": [{"start": 11, "end": 25, "label": "EMAIL", "raw_label": "email", "score": 0.7718}, {"start": 29, "end": 50, "label": "EMAIL", "raw_label": "email", "score": 0.8266}]}
+{"id": "upi_handles-006", "spans": []}
+{"id": "upi_handles-007", "spans": []}
+{"id": "upi_handles-008", "spans": [{"start": 40, "end": 59, "label": "EMAIL", "raw_label": "email", "score": 0.9898}]}
+{"id": "upi_handles-009", "spans": [{"start": 19, "end": 31, "label": "EMAIL", "raw_label": "email", "score": 0.508}]}
+{"id": "upi_handles-010", "spans": []}
+{"id": "upi_handles-011", "spans": [{"start": 19, "end": 39, "label": "EMAIL", "raw_label": "email", "score": 0.939}]}
+{"id": "upi_handles-012", "spans": []}
+{"id": "upi_handles-013", "spans": [{"start": 7, "end": 21, "label": "EMAIL", "raw_label": "email", "score": 0.8592}]}
+{"id": "upi_handles-014", "spans": [{"start": 21, "end": 36, "label": "EMAIL", "raw_label": "email", "score": 0.9141}]}
+{"id": "upi_handles-015", "spans": [{"start": 11, "end": 38, "label": "EMAIL", "raw_label": "email", "score": 0.941}, {"start": 42, "end": 58, "label": "EMAIL", "raw_label": "email", "score": 0.932}]}
+{"id": "upi_handles-016", "spans": []}
+{"id": "upi_handles-017", "spans": [{"start": 16, "end": 33, "label": "EMAIL", "raw_label": "email", "score": 0.9478}]}
+{"id": "upi_handles-018", "spans": [{"start": 14, "end": 36, "label": "EMAIL", "raw_label": "email", "score": 0.8313}, {"start": 50, "end": 72, "label": "EMAIL", "raw_label": "email", "score": 0.9831}]}
+{"id": "upi_handles-019", "spans": [{"start": 9, "end": 23, "label": "EMAIL", "raw_label": "email", "score": 0.8567}]}
+{"id": "upi_handles-020", "spans": []}
+{"id": "upi_handles-021", "spans": []}
+{"id": "upi_handles-022", "spans": []}
+{"id": "upi_handles-023", "spans": [{"start": 7, "end": 17, "label": "CARD", "raw_label": "credit card number", "score": 0.5846}]}
+{"id": "upi_handles-024", "spans": [{"start": 21, "end": 38, "label": "EMAIL", "raw_label": "email", "score": 0.8436}]}
+{"id": "upi_handles-025", "spans": [{"start": 30, "end": 48, "label": "EMAIL", "raw_label": "email", "score": 0.9471}]}
+{"id": "upi_handles-026", "spans": []}
+{"id": "upi_handles-027", "spans": [{"start": 15, "end": 34, "label": "EMAIL", "raw_label": "email", "score": 0.728}]}
+{"id": "upi_handles-028", "spans": [{"start": 14, "end": 29, "label": "EMAIL", "raw_label": "email", "score": 0.5366}, {"start": 43, "end": 69, "label": "EMAIL", "raw_label": "email", "score": 0.9347}]}
+{"id": "upi_handles-029", "spans": [{"start": 9, "end": 29, "label": "EMAIL", "raw_label": "email", "score": 0.7553}]}
+{"id": "upi_handles-030", "spans": [{"start": 7, "end": 29, "label": "EMAIL", "raw_label": "email", "score": 0.6685}]}
+{"id": "upi_handles-031", "spans": [{"start": 19, "end": 36, "label": "EMAIL", "raw_label": "email", "score": 0.9266}]}
+{"id": "upi_handles-032", "spans": []}
+{"id": "upi_handles-033", "spans": [{"start": 15, "end": 27, "label": "EMAIL", "raw_label": "email", "score": 0.8426}]}
+{"id": "upi_handles-034", "spans": [{"start": 21, "end": 37, "label": "EMAIL", "raw_label": "email", "score": 0.9755}]}
+{"id": "upi_handles-035", "spans": [{"start": 11, "end": 33, "label": "EMAIL", "raw_label": "email", "score": 0.8855}, {"start": 37, "end": 56, "label": "EMAIL", "raw_label": "email", "score": 0.9751}]}
+{"id": "upi_handles-036", "spans": []}
+{"id": "upi_handles-037", "spans": [{"start": 15, "end": 31, "label": "EMAIL", "raw_label": "email", "score": 0.9546}]}
+{"id": "upi_handles-038", "spans": [{"start": 42, "end": 59, "label": "EMAIL", "raw_label": "email", "score": 0.8582}]}
+{"id": "upi_handles-039", "spans": [{"start": 9, "end": 26, "label": "EMAIL", "raw_label": "email", "score": 0.5222}]}
+{"id": "upi_handles-040", "spans": [{"start": 7, "end": 23, "label": "EMAIL", "raw_label": "email", "score": 0.7045}]}
+{"id": "upi_handles-041", "spans": []}
+{"id": "upi_handles-042", "spans": [{"start": 8, "end": 31, "label": "EMAIL", "raw_label": "email", "score": 0.728}]}
+{"id": "upi_handles-043", "spans": [{"start": 7, "end": 25, "label": "EMAIL", "raw_label": "email", "score": 0.8651}]}
+{"id": "upi_handles-044", "spans": [{"start": 21, "end": 41, "label": "EMAIL", "raw_label": "email", "score": 0.8495}]}
+{"id": "upi_handles-045", "spans": [{"start": 11, "end": 25, "label": "EMAIL", "raw_label": "email", "score": 0.952}, {"start": 29, "end": 49, "label": "EMAIL", "raw_label": "email", "score": 0.8923}]}
+{"id": "upi_handles-046", "spans": []}
+{"id": "upi_handles-047", "spans": []}
+{"id": "upi_handles-048", "spans": [{"start": 14, "end": 30, "label": "EMAIL", "raw_label": "email", "score": 0.6666}, {"start": 44, "end": 64, "label": "EMAIL", "raw_label": "email", "score": 0.9875}]}
+{"id": "upi_handles-049", "spans": [{"start": 9, "end": 32, "label": "EMAIL", "raw_label": "email", "score": 0.547}]}
+{"id": "upi_handles-050", "spans": []}
+{"id": "upi_handles-051", "spans": [{"start": 19, "end": 37, "label": "EMAIL", "raw_label": "email", "score": 0.9692}]}
+{"id": "upi_handles-052", "spans": []}
+{"id": "upi_handles-053", "spans": []}
+{"id": "upi_handles-054", "spans": [{"start": 21, "end": 36, "label": "EMAIL", "raw_label": "email", "score": 0.8987}]}
+{"id": "upi_handles-055", "spans": [{"start": 11, "end": 30, "label": "EMAIL", "raw_label": "email", "score": 0.8974}, {"start": 34, "end": 48, "label": "EMAIL", "raw_label": "email", "score": 0.9169}]}
+{"id": "upi_handles-056", "spans": []}
+{"id": "upi_handles-057", "spans": [{"start": 16, "end": 29, "label": "EMAIL", "raw_label": "email", "score": 0.9686}]}
+{"id": "upi_handles-058", "spans": [{"start": 45, "end": 66, "label": "EMAIL", "raw_label": "email", "score": 0.9878}]}
+{"id": "upi_handles-059", "spans": []}
+{"id": "upi_handles-060", "spans": [{"start": 7, "end": 20, "label": "EMAIL", "raw_label": "email", "score": 0.648}]}
+{"id": "upi_handles-061", "spans": []}
+{"id": "upi_handles-062", "spans": [{"start": 8, "end": 23, "label": "EMAIL", "raw_label": "email", "score": 0.6841}]}
+{"id": "upi_handles-063", "spans": [{"start": 14, "end": 23, "label": "EMAIL", "raw_label": "email", "score": 0.837}]}
+{"id": "upi_handles-064", "spans": [{"start": 21, "end": 39, "label": "EMAIL", "raw_label": "email", "score": 0.6937}]}
+{"id": "upi_handles-065", "spans": [{"start": 11, "end": 27, "label": "EMAIL", "raw_label": "email", "score": 0.9331}, {"start": 31, "end": 45, "label": "EMAIL", "raw_label": "email", "score": 0.9362}]}
+{"id": "upi_handles-066", "spans": []}
+{"id": "upi_handles-067", "spans": [{"start": 17, "end": 30, "label": "EMAIL", "raw_label": "email", "score": 0.966}]}
+{"id": "upi_handles-068", "spans": [{"start": 42, "end": 63, "label": "EMAIL", "raw_label": "email", "score": 0.9907}]}
+{"id": "upi_handles-069", "spans": []}
+{"id": "ifsc_bank-000", "spans": [{"start": 28, "end": 46, "label": "BANK_ACCOUNT", "raw_label": "bank account number", "score": 0.7245}]}
+{"id": "ifsc_bank-001", "spans": [{"start": 27, "end": 39, "label": "BANK_ACCOUNT", "raw_label": "bank account number", "score": 0.8771}]}
+{"id": "ifsc_bank-002", "spans": [{"start": 44, "end": 57, "label": "CARD", "raw_label": "credit card number", "score": 0.6086}]}
+{"id": "ifsc_bank-003", "spans": [{"start": 33, "end": 43, "label": "CARD", "raw_label": "credit card number", "score": 0.5749}]}
+{"id": "ifsc_bank-004", "spans": [{"start": 27, "end": 41, "label": "BANK_ACCOUNT", "raw_label": "bank account number", "score": 0.8626}]}
+{"id": "ifsc_bank-005", "spans": [{"start": 31, "end": 45, "label": "CARD", "raw_label": "credit card number", "score": 0.7642}]}
+{"id": "ifsc_bank-006", "spans": []}
+{"id": "ifsc_bank-007", "spans": [{"start": 25, "end": 41, "label": "BANK_ACCOUNT", "raw_label": "bank account number", "score": 0.7217}, {"start": 62, "end": 73, "label": "IFSC", "raw_label": "ifsc code", "score": 0.7165}]}
+{"id": "ifsc_bank-008", "spans": [{"start": 34, "end": 50, "label": "CARD", "raw_label": "credit card number", "score": 0.6213}]}
+{"id": "ifsc_bank-009", "spans": [{"start": 27, "end": 40, "label": "BANK_ACCOUNT", "raw_label": "bank account number", "score": 0.9107}]}
+{"id": "ifsc_bank-010", "spans": [{"start": 45, "end": 61, "label": "CARD", "raw_label": "credit card number", "score": 0.7456}]}
+{"id": "ifsc_bank-011", "spans": [{"start": 33, "end": 51, "label": "CARD", "raw_label": "credit card number", "score": 0.7781}]}
+{"id": "ifsc_bank-012", "spans": [{"start": 27, "end": 37, "label": "BANK_ACCOUNT", "raw_label": "bank account number", "score": 0.8983}]}
+{"id": "ifsc_bank-013", "spans": [{"start": 31, "end": 44, "label": "CARD", "raw_label": "credit card number", "score": 0.6563}]}
+{"id": "ifsc_bank-014", "spans": [{"start": 14, "end": 26, "label": "BANK_ACCOUNT", "raw_label": "bank account number", "score": 0.8057}, {"start": 29, "end": 40, "label": "BANK_ACCOUNT", "raw_label": "bank account number", "score": 0.664}]}
+{"id": "ifsc_bank-015", "spans": [{"start": 25, "end": 34, "label": "BANK_ACCOUNT", "raw_label": "bank account number", "score": 0.789}]}
+{"id": "ifsc_bank-016", "spans": [{"start": 34, "end": 48, "label": "BANK_ACCOUNT", "raw_label": "bank account number", "score": 0.6208}]}
+{"id": "ifsc_bank-017", "spans": [{"start": 27, "end": 45, "label": "BANK_ACCOUNT", "raw_label": "bank account number", "score": 0.7711}]}
+{"id": "ifsc_bank-018", "spans": [{"start": 64, "end": 75, "label": "IFSC", "raw_label": "ifsc code", "score": 0.637}]}
+{"id": "ifsc_bank-019", "spans": [{"start": 33, "end": 45, "label": "CARD", "raw_label": "credit card number", "score": 0.5756}]}
+{"id": "ifsc_bank-020", "spans": [{"start": 27, "end": 36, "label": "BANK_ACCOUNT", "raw_label": "bank account number", "score": 0.8667}]}
+{"id": "ifsc_bank-021", "spans": [{"start": 31, "end": 47, "label": "CARD", "raw_label": "credit card number", "score": 0.796}]}
+{"id": "ifsc_bank-022", "spans": [{"start": 14, "end": 26, "label": "BANK_ACCOUNT", "raw_label": "bank account number", "score": 0.7882}]}
+{"id": "ifsc_bank-023", "spans": [{"start": 25, "end": 43, "label": "BANK_ACCOUNT", "raw_label": "bank account number", "score": 0.6711}, {"start": 64, "end": 75, "label": "AADHAAR", "raw_label": "aadhaar number", "score": 0.5563}]}
+{"id": "ifsc_bank-024", "spans": [{"start": 28, "end": 40, "label": "BANK_ACCOUNT", "raw_label": "bank account number", "score": 0.7836}]}
+{"id": "ifsc_bank-025", "spans": [{"start": 27, "end": 40, "label": "BANK_ACCOUNT", "raw_label": "bank account number", "score": 0.8487}]}
+{"id": "ifsc_bank-026", "spans": [{"start": 42, "end": 57, "label": "CARD", "raw_label": "credit card number", "score": 0.6494}, {"start": 68, "end": 79, "label": "IFSC", "raw_label": "ifsc code", "score": 0.5864}]}
+{"id": "ifsc_bank-027", "spans": [{"start": 33, "end": 47, "label": "CARD", "raw_label": "credit card number", "score": 0.7333}]}
+{"id": "ifsc_bank-028", "spans": [{"start": 27, "end": 38, "label": "BANK_ACCOUNT", "raw_label": "bank account number", "score": 0.9125}]}
+{"id": "ifsc_bank-029", "spans": [{"start": 31, "end": 42, "label": "CARD", "raw_label": "credit card number", "score": 0.615}]}
+{"id": "ifsc_bank-030", "spans": [{"start": 14, "end": 30, "label": "BANK_ACCOUNT", "raw_label": "bank account number", "score": 0.733}]}
+{"id": "ifsc_bank-031", "spans": [{"start": 25, "end": 38, "label": "BANK_ACCOUNT", "raw_label": "bank account number", "score": 0.8301}]}
+{"id": "ifsc_bank-032", "spans": [{"start": 34, "end": 47, "label": "BANK_ACCOUNT", "raw_label": "bank account number", "score": 0.6668}]}
+{"id": "ifsc_bank-033", "spans": [{"start": 27, "end": 41, "label": "BANK_ACCOUNT", "raw_label": "bank account number", "score": 0.8161}, {"start": 62, "end": 73, "label": "AADHAAR", "raw_label": "aadhaar number", "score": 0.5057}]}
+{"id": "ifsc_bank-034", "spans": [{"start": 65, "end": 76, "label": "IFSC", "raw_label": "ifsc code", "score": 0.6464}]}
+{"id": "ifsc_bank-035", "spans": []}
+{"id": "ifsc_bank-036", "spans": [{"start": 27, "end": 44, "label": "BANK_ACCOUNT", "raw_label": "bank account number", "score": 0.6233}]}
+{"id": "ifsc_bank-037", "spans": []}
+{"id": "ifsc_bank-038", "spans": [{"start": 14, "end": 23, "label": "BANK_ACCOUNT", "raw_label": "bank account number", "score": 0.7771}, {"start": 26, "end": 37, "label": "BANK_ACCOUNT", "raw_label": "bank account number", "score": 0.5695}]}
+{"id": "ifsc_bank-039", "spans": [{"start": 25, "end": 36, "label": "BANK_ACCOUNT", "raw_label": "bank account number", "score": 0.8224}]}
+{"id": "ifsc_bank-040", "spans": [{"start": 34, "end": 51, "label": "CARD", "raw_label": "credit card number", "score": 0.5422}]}
+{"id": "ifsc_bank-041", "spans": [{"start": 27, "end": 41, "label": "BANK_ACCOUNT", "raw_label": "bank account number", "score": 0.8534}]}
+{"id": "ifsc_bank-042", "spans": [{"start": 65, "end": 76, "label": "IFSC", "raw_label": "ifsc code", "score": 0.6342}]}
+{"id": "ifsc_bank-043", "spans": [{"start": 33, "end": 43, "label": "CARD", "raw_label": "credit card number", "score": 0.5942}, {"start": 57, "end": 68, "label": "UPI", "raw_label": "upi id", "score": 0.5122}]}
+{"id": "ifsc_bank-044", "spans": [{"start": 27, "end": 38, "label": "BANK_ACCOUNT", "raw_label": "bank account number", "score": 0.6454}]}
+{"id": "ifsc_bank-045", "spans": []}
+{"id": "ifsc_bank-046", "spans": [{"start": 14, "end": 27, "label": "BANK_ACCOUNT", "raw_label": "bank account number", "score": 0.8234}]}
+{"id": "ifsc_bank-047", "spans": [{"start": 25, "end": 38, "label": "BANK_ACCOUNT", "raw_label": "bank account number", "score": 0.7477}, {"start": 59, "end": 70, "label": "AADHAAR", "raw_label": "aadhaar number", "score": 0.5251}]}
+{"id": "ifsc_bank-048", "spans": [{"start": 48, "end": 59, "label": "BANK_ACCOUNT", "raw_label": "bank account number", "score": 0.5998}]}
+{"id": "ifsc_bank-049", "spans": [{"start": 27, "end": 36, "label": "BANK_ACCOUNT", "raw_label": "bank account number", "score": 0.8968}]}
+{"id": "ifsc_bank-050", "spans": [{"start": 67, "end": 78, "label": "IFSC", "raw_label": "ifsc code", "score": 0.6586}]}
+{"id": "ifsc_bank-051", "spans": [{"start": 33, "end": 51, "label": "CARD", "raw_label": "credit card number", "score": 0.8404}]}
+{"id": "ifsc_bank-052", "spans": [{"start": 27, "end": 38, "label": "BANK_ACCOUNT", "raw_label": "bank account number", "score": 0.8876}]}
+{"id": "ifsc_bank-053", "spans": [{"start": 31, "end": 45, "label": "CARD", "raw_label": "credit card number", "score": 0.7126}]}
+{"id": "ifsc_bank-054", "spans": [{"start": 14, "end": 32, "label": "BANK_ACCOUNT", "raw_label": "bank account number", "score": 0.6668}]}
+{"id": "ifsc_bank-055", "spans": [{"start": 25, "end": 40, "label": "BANK_ACCOUNT", "raw_label": "bank account number", "score": 0.7307}, {"start": 61, "end": 72, "label": "AADHAAR", "raw_label": "aadhaar number", "score": 0.5225}]}
+{"id": "ifsc_bank-056", "spans": [{"start": 30, "end": 39, "label": "BANK_ACCOUNT", "raw_label": "bank account number", "score": 0.6594}]}
+{"id": "ifsc_bank-057", "spans": [{"start": 27, "end": 43, "label": "BANK_ACCOUNT", "raw_label": "bank account number", "score": 0.8377}]}
+{"id": "ifsc_bank-058", "spans": [{"start": 70, "end": 81, "label": "IFSC", "raw_label": "ifsc code", "score": 0.6067}]}
+{"id": "ifsc_bank-059", "spans": []}
+{"id": "ifsc_bank-060", "spans": [{"start": 5, "end": 16, "label": "AADHAAR", "raw_label": "aadhaar number", "score": 0.5366}, {"start": 27, "end": 40, "label": "BANK_ACCOUNT", "raw_label": "bank account number", "score": 0.913}]}
+{"id": "ifsc_bank-061", "spans": [{"start": 31, "end": 48, "label": "CARD", "raw_label": "credit card number", "score": 0.8012}]}
+{"id": "ifsc_bank-062", "spans": [{"start": 14, "end": 26, "label": "BANK_ACCOUNT", "raw_label": "bank account number", "score": 0.773}]}
+{"id": "ifsc_bank-063", "spans": [{"start": 25, "end": 34, "label": "BANK_ACCOUNT", "raw_label": "bank account number", "score": 0.7705}]}
+{"id": "ifsc_bank-064", "spans": [{"start": 27, "end": 37, "label": "BANK_ACCOUNT", "raw_label": "bank account number", "score": 0.6727}]}
+{"id": "ifsc_bank-065", "spans": [{"start": 27, "end": 40, "label": "BANK_ACCOUNT", "raw_label": "bank account number", "score": 0.8401}]}
+{"id": "ifsc_bank-066", "spans": [{"start": 66, "end": 77, "label": "IFSC", "raw_label": "ifsc code", "score": 0.6705}]}
+{"id": "ifsc_bank-067", "spans": [{"start": 33, "end": 55, "label": "CARD", "raw_label": "credit card number", "score": 0.8608}]}
+{"id": "ifsc_bank-068", "spans": [{"start": 27, "end": 39, "label": "BANK_ACCOUNT", "raw_label": "bank account number", "score": 0.8902}]}
+{"id": "ifsc_bank-069", "spans": [{"start": 31, "end": 46, "label": "CARD", "raw_label": "credit card number", "score": 0.6667}]}
+{"id": "mixed_paragraph-000", "spans": [{"start": 37, "end": 47, "label": "PAN", "raw_label": "pan number", "score": 0.7733}, {"start": 77, "end": 88, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.9725}, {"start": 96, "end": 115, "label": "EMAIL", "raw_label": "email", "score": 0.9784}, {"start": 173, "end": 194, "label": "EMAIL", "raw_label": "email", "score": 0.9541}]}
+{"id": "mixed_paragraph-001", "spans": [{"start": 14, "end": 29, "label": "AADHAAR", "raw_label": "aadhaar number", "score": 0.5819}, {"start": 51, "end": 61, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.8531}, {"start": 75, "end": 89, "label": "EMAIL", "raw_label": "email", "score": 0.9565}, {"start": 96, "end": 109, "label": "BANK_ACCOUNT", "raw_label": "bank account number", "score": 0.8497}, {"start": 110, "end": 121, "label": "BANK_ACCOUNT", "raw_label": "bank account number", "score": 0.6116}]}
+{"id": "mixed_paragraph-002", "spans": [{"start": 25, "end": 37, "label": "VEHICLE_REG", "raw_label": "vehicle registration number", "score": 0.6103}, {"start": 66, "end": 81, "label": "DRIVING_LICENCE", "raw_label": "driving licence number", "score": 0.8901}, {"start": 90, "end": 104, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.9865}]}
+{"id": "mixed_paragraph-003", "spans": [{"start": 40, "end": 48, "label": "PASSPORT", "raw_label": "passport number", "score": 0.9886}, {"start": 55, "end": 74, "label": "CARD", "raw_label": "credit card number", "score": 0.9525}, {"start": 82, "end": 106, "label": "EMAIL", "raw_label": "email", "score": 0.9911}, {"start": 114, "end": 129, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.9852}]}
+{"id": "mixed_paragraph-004", "spans": [{"start": 51, "end": 65, "label": "AADHAAR", "raw_label": "aadhaar number", "score": 0.5978}, {"start": 74, "end": 85, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.9448}]}
+{"id": "mixed_paragraph-005", "spans": [{"start": 21, "end": 31, "label": "PAN", "raw_label": "pan number", "score": 0.5129}, {"start": 88, "end": 103, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.9083}]}
+{"id": "mixed_paragraph-006", "spans": [{"start": 26, "end": 36, "label": "AADHAAR", "raw_label": "aadhaar number", "score": 0.6404}, {"start": 108, "end": 127, "label": "CARD", "raw_label": "credit card number", "score": 0.9505}]}
+{"id": "mixed_paragraph-007", "spans": [{"start": 63, "end": 76, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.9531}, {"start": 86, "end": 103, "label": "EMAIL", "raw_label": "email", "score": 0.7905}]}
+{"id": "mixed_paragraph-008", "spans": [{"start": 35, "end": 45, "label": "PAN", "raw_label": "pan number", "score": 0.7058}, {"start": 77, "end": 91, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.9855}, {"start": 99, "end": 127, "label": "EMAIL", "raw_label": "email", "score": 0.9875}, {"start": 188, "end": 210, "label": "EMAIL", "raw_label": "email", "score": 0.9496}]}
+{"id": "mixed_paragraph-009", "spans": [{"start": 14, "end": 29, "label": "AADHAAR", "raw_label": "aadhaar number", "score": 0.5303}, {"start": 51, "end": 65, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.9738}, {"start": 105, "end": 117, "label": "BANK_ACCOUNT", "raw_label": "bank account number", "score": 0.8607}, {"start": 118, "end": 129, "label": "BANK_ACCOUNT", "raw_label": "bank account number", "score": 0.5044}]}
+{"id": "mixed_paragraph-010", "spans": [{"start": 25, "end": 37, "label": "VEHICLE_REG", "raw_label": "vehicle registration number", "score": 0.7189}, {"start": 66, "end": 82, "label": "DRIVING_LICENCE", "raw_label": "driving licence number", "score": 0.9254}, {"start": 91, "end": 102, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.7475}]}
+{"id": "mixed_paragraph-011", "spans": [{"start": 46, "end": 54, "label": "PASSPORT", "raw_label": "passport number", "score": 0.9898}, {"start": 61, "end": 80, "label": "CARD", "raw_label": "credit card number", "score": 0.9261}, {"start": 88, "end": 116, "label": "EMAIL", "raw_label": "email", "score": 0.9864}, {"start": 124, "end": 137, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.9935}]}
+{"id": "mixed_paragraph-012", "spans": [{"start": 48, "end": 62, "label": "AADHAAR", "raw_label": "aadhaar number", "score": 0.5837}, {"start": 71, "end": 84, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.969}]}
+{"id": "mixed_paragraph-013", "spans": [{"start": 21, "end": 31, "label": "AADHAAR", "raw_label": "aadhaar number", "score": 0.5143}, {"start": 88, "end": 103, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.8848}]}
+{"id": "mixed_paragraph-014", "spans": [{"start": 30, "end": 40, "label": "PAN", "raw_label": "pan number", "score": 0.6538}, {"start": 110, "end": 127, "label": "CARD", "raw_label": "credit card number", "score": 0.9092}]}
+{"id": "mixed_paragraph-015", "spans": [{"start": 46, "end": 56, "label": "VID", "raw_label": "aadhaar virtual id", "score": 0.5072}, {"start": 66, "end": 80, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.9638}, {"start": 90, "end": 107, "label": "EMAIL", "raw_label": "email", "score": 0.8954}]}
+{"id": "mixed_paragraph-016", "spans": [{"start": 43, "end": 53, "label": "PAN", "raw_label": "pan number", "score": 0.8048}, {"start": 85, "end": 96, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.9522}, {"start": 104, "end": 128, "label": "EMAIL", "raw_label": "email", "score": 0.98}, {"start": 185, "end": 203, "label": "EMAIL", "raw_label": "email", "score": 0.7105}]}
+{"id": "mixed_paragraph-017", "spans": [{"start": 14, "end": 29, "label": "AADHAAR", "raw_label": "aadhaar number", "score": 0.5544}, {"start": 51, "end": 62, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.8561}, {"start": 76, "end": 96, "label": "EMAIL", "raw_label": "email", "score": 0.7535}, {"start": 103, "end": 121, "label": "BANK_ACCOUNT", "raw_label": "bank account number", "score": 0.8165}]}
+{"id": "mixed_paragraph-018", "spans": [{"start": 70, "end": 86, "label": "DRIVING_LICENCE", "raw_label": "driving licence number", "score": 0.9193}, {"start": 95, "end": 109, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.9842}]}
+{"id": "mixed_paragraph-019", "spans": [{"start": 41, "end": 49, "label": "PASSPORT", "raw_label": "passport number", "score": 0.9908}, {"start": 56, "end": 72, "label": "CARD", "raw_label": "credit card number", "score": 0.9271}, {"start": 80, "end": 105, "label": "EMAIL", "raw_label": "email", "score": 0.983}, {"start": 113, "end": 128, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.9888}]}
+{"id": "mixed_paragraph-020", "spans": [{"start": 72, "end": 82, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.8073}]}
+{"id": "mixed_paragraph-021", "spans": [{"start": 21, "end": 31, "label": "PAN", "raw_label": "pan number", "score": 0.7854}, {"start": 87, "end": 102, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.8511}]}
+{"id": "mixed_paragraph-022", "spans": [{"start": 26, "end": 36, "label": "AADHAAR", "raw_label": "aadhaar number", "score": 0.6193}, {"start": 101, "end": 120, "label": "CARD", "raw_label": "credit card number", "score": 0.9401}]}
+{"id": "mixed_paragraph-023", "spans": [{"start": 27, "end": 41, "label": "CARD", "raw_label": "credit card number", "score": 0.57}, {"start": 89, "end": 104, "label": "EMAIL", "raw_label": "email", "score": 0.8954}]}
+{"id": "mixed_paragraph-024", "spans": [{"start": 39, "end": 49, "label": "PAN", "raw_label": "pan number", "score": 0.5877}, {"start": 81, "end": 92, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.9686}, {"start": 100, "end": 126, "label": "EMAIL", "raw_label": "email", "score": 0.9822}]}
+{"id": "mixed_paragraph-025", "spans": [{"start": 52, "end": 65, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.9587}, {"start": 104, "end": 117, "label": "BANK_ACCOUNT", "raw_label": "bank account number", "score": 0.738}, {"start": 118, "end": 129, "label": "BANK_ACCOUNT", "raw_label": "bank account number", "score": 0.7036}]}
+{"id": "mixed_paragraph-026", "spans": [{"start": 25, "end": 38, "label": "VEHICLE_REG", "raw_label": "vehicle registration number", "score": 0.7617}, {"start": 73, "end": 88, "label": "DRIVING_LICENCE", "raw_label": "driving licence number", "score": 0.8802}, {"start": 97, "end": 108, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.7945}]}
+{"id": "mixed_paragraph-027", "spans": [{"start": 44, "end": 52, "label": "PASSPORT", "raw_label": "passport number", "score": 0.987}, {"start": 59, "end": 78, "label": "CARD", "raw_label": "credit card number", "score": 0.9049}, {"start": 86, "end": 108, "label": "EMAIL", "raw_label": "email", "score": 0.9904}, {"start": 116, "end": 126, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.9702}]}
+{"id": "mixed_paragraph-028", "spans": [{"start": 31, "end": 41, "label": "VID", "raw_label": "aadhaar virtual id", "score": 0.5252}, {"start": 51, "end": 63, "label": "AADHAAR", "raw_label": "aadhaar number", "score": 0.6462}, {"start": 72, "end": 86, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.9846}]}
+{"id": "mixed_paragraph-029", "spans": [{"start": 21, "end": 31, "label": "AADHAAR", "raw_label": "aadhaar number", "score": 0.599}, {"start": 61, "end": 81, "label": "EMAIL", "raw_label": "email", "score": 0.5538}]}
+{"id": "mixed_paragraph-030", "spans": [{"start": 28, "end": 38, "label": "PAN", "raw_label": "pan number", "score": 0.6261}, {"start": 103, "end": 122, "label": "CARD", "raw_label": "credit card number", "score": 0.9181}]}
+{"id": "mixed_paragraph-031", "spans": [{"start": 24, "end": 38, "label": "CARD", "raw_label": "credit card number", "score": 0.6355}, {"start": 86, "end": 104, "label": "EMAIL", "raw_label": "email", "score": 0.9151}]}
+{"id": "mixed_paragraph-032", "spans": [{"start": 36, "end": 46, "label": "PAN", "raw_label": "pan number", "score": 0.8018}, {"start": 78, "end": 88, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.9675}, {"start": 96, "end": 122, "label": "EMAIL", "raw_label": "email", "score": 0.9874}, {"start": 182, "end": 195, "label": "EMAIL", "raw_label": "email", "score": 0.8389}]}
+{"id": "mixed_paragraph-033", "spans": [{"start": 14, "end": 29, "label": "AADHAAR", "raw_label": "aadhaar number", "score": 0.5718}, {"start": 52, "end": 65, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.9599}, {"start": 79, "end": 97, "label": "EMAIL", "raw_label": "email", "score": 0.9627}, {"start": 104, "end": 123, "label": "BANK_ACCOUNT", "raw_label": "bank account number", "score": 0.8058}]}
+{"id": "mixed_paragraph-034", "spans": [{"start": 25, "end": 35, "label": "VEHICLE_REG", "raw_label": "vehicle registration number", "score": 0.9196}, {"start": 66, "end": 82, "label": "DRIVING_LICENCE", "raw_label": "driving licence number", "score": 0.8572}, {"start": 91, "end": 101, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.8985}]}
+{"id": "mixed_paragraph-035", "spans": [{"start": 42, "end": 50, "label": "PASSPORT", "raw_label": "passport number", "score": 0.9904}, {"start": 57, "end": 76, "label": "CARD", "raw_label": "credit card number", "score": 0.9118}, {"start": 84, "end": 106, "label": "EMAIL", "raw_label": "email", "score": 0.9863}, {"start": 114, "end": 128, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.9939}]}
+{"id": "mixed_paragraph-036", "spans": [{"start": 51, "end": 63, "label": "AADHAAR", "raw_label": "aadhaar number", "score": 0.6097}, {"start": 72, "end": 85, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.979}]}
+{"id": "mixed_paragraph-037", "spans": [{"start": 21, "end": 31, "label": "AADHAAR", "raw_label": "aadhaar number", "score": 0.5362}, {"start": 87, "end": 97, "label": "PAN", "raw_label": "pan number", "score": 0.6259}]}
+{"id": "mixed_paragraph-038", "spans": [{"start": 28, "end": 38, "label": "PAN", "raw_label": "pan number", "score": 0.7627}, {"start": 69, "end": 80, "label": "AADHAAR", "raw_label": "aadhaar number", "score": 0.5249}, {"start": 105, "end": 124, "label": "CARD", "raw_label": "credit card number", "score": 0.9228}]}
+{"id": "mixed_paragraph-039", "spans": [{"start": 24, "end": 38, "label": "CARD", "raw_label": "credit card number", "score": 0.62}, {"start": 65, "end": 75, "label": "AADHAAR", "raw_label": "aadhaar number", "score": 0.5367}, {"start": 85, "end": 105, "label": "EMAIL", "raw_label": "email", "score": 0.9162}]}
+{"id": "mixed_paragraph-040", "spans": [{"start": 40, "end": 50, "label": "PAN", "raw_label": "pan number", "score": 0.8569}, {"start": 82, "end": 92, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.9705}, {"start": 100, "end": 128, "label": "EMAIL", "raw_label": "email", "score": 0.9821}]}
+{"id": "mixed_paragraph-041", "spans": [{"start": 14, "end": 29, "label": "AADHAAR", "raw_label": "aadhaar number", "score": 0.5176}, {"start": 53, "end": 66, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.9683}, {"start": 80, "end": 95, "label": "EMAIL", "raw_label": "email", "score": 0.9234}, {"start": 102, "end": 113, "label": "BANK_ACCOUNT", "raw_label": "bank account number", "score": 0.874}, {"start": 114, "end": 125, "label": "BANK_ACCOUNT", "raw_label": "bank account number", "score": 0.6661}]}
+{"id": "mixed_paragraph-042", "spans": [{"start": 25, "end": 38, "label": "VEHICLE_REG", "raw_label": "vehicle registration number", "score": 0.6707}, {"start": 74, "end": 90, "label": "DRIVING_LICENCE", "raw_label": "driving licence number", "score": 0.9144}, {"start": 99, "end": 110, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.8755}]}
+{"id": "mixed_paragraph-043", "spans": [{"start": 41, "end": 49, "label": "PASSPORT", "raw_label": "passport number", "score": 0.9893}, {"start": 56, "end": 75, "label": "CARD", "raw_label": "credit card number", "score": 0.9395}, {"start": 83, "end": 112, "label": "EMAIL", "raw_label": "email", "score": 0.9903}, {"start": 120, "end": 133, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.9912}]}
+{"id": "mixed_paragraph-044", "spans": [{"start": 50, "end": 62, "label": "AADHAAR", "raw_label": "aadhaar number", "score": 0.5985}, {"start": 71, "end": 82, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.9525}]}
+{"id": "mixed_paragraph-045", "spans": [{"start": 21, "end": 31, "label": "AADHAAR", "raw_label": "aadhaar number", "score": 0.5306}, {"start": 41, "end": 55, "label": "AADHAAR", "raw_label": "aadhaar number", "score": 0.5552}, {"start": 85, "end": 98, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.7244}]}
+{"id": "mixed_paragraph-046", "spans": [{"start": 31, "end": 41, "label": "PAN", "raw_label": "pan number", "score": 0.8461}, {"start": 106, "end": 125, "label": "CARD", "raw_label": "credit card number", "score": 0.9654}]}
+{"id": "mixed_paragraph-047", "spans": [{"start": 43, "end": 53, "label": "VID", "raw_label": "aadhaar virtual id", "score": 0.5264}, {"start": 63, "end": 74, "label": "AADHAAR", "raw_label": "aadhaar number", "score": 0.5283}, {"start": 84, "end": 107, "label": "EMAIL", "raw_label": "email", "score": 0.5686}]}
+{"id": "mixed_paragraph-048", "spans": [{"start": 35, "end": 45, "label": "PAN", "raw_label": "pan number", "score": 0.8239}, {"start": 75, "end": 88, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.9836}, {"start": 96, "end": 124, "label": "EMAIL", "raw_label": "email", "score": 0.9856}]}
+{"id": "mixed_paragraph-049", "spans": [{"start": 14, "end": 29, "label": "AADHAAR", "raw_label": "aadhaar number", "score": 0.643}, {"start": 55, "end": 69, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.9812}, {"start": 83, "end": 96, "label": "EMAIL", "raw_label": "email", "score": 0.9439}, {"start": 103, "end": 115, "label": "BANK_ACCOUNT", "raw_label": "bank account number", "score": 0.8835}, {"start": 116, "end": 127, "label": "BANK_ACCOUNT", "raw_label": "bank account number", "score": 0.6035}]}
+{"id": "mixed_paragraph-050", "spans": [{"start": 25, "end": 37, "label": "VEHICLE_REG", "raw_label": "vehicle registration number", "score": 0.6416}, {"start": 67, "end": 83, "label": "DRIVING_LICENCE", "raw_label": "driving licence number", "score": 0.8762}, {"start": 92, "end": 106, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.9855}]}
+{"id": "mixed_paragraph-051", "spans": [{"start": 46, "end": 54, "label": "PASSPORT", "raw_label": "passport number", "score": 0.9923}, {"start": 61, "end": 78, "label": "CARD", "raw_label": "credit card number", "score": 0.9479}, {"start": 86, "end": 109, "label": "EMAIL", "raw_label": "email", "score": 0.9908}, {"start": 117, "end": 127, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.9838}]}
+{"id": "mixed_paragraph-052", "spans": [{"start": 30, "end": 40, "label": "VEHICLE_REG", "raw_label": "vehicle registration number", "score": 0.6648}, {"start": 50, "end": 64, "label": "AADHAAR", "raw_label": "aadhaar number", "score": 0.5977}, {"start": 73, "end": 84, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.846}]}
+{"id": "mixed_paragraph-053", "spans": [{"start": 21, "end": 31, "label": "PAN", "raw_label": "pan number", "score": 0.6959}, {"start": 61, "end": 83, "label": "EMAIL", "raw_label": "email", "score": 0.5489}, {"start": 92, "end": 102, "label": "PAN", "raw_label": "pan number", "score": 0.6043}]}
+{"id": "mixed_paragraph-054", "spans": [{"start": 29, "end": 39, "label": "PAN", "raw_label": "pan number", "score": 0.8021}, {"start": 111, "end": 127, "label": "CARD", "raw_label": "credit card number", "score": 0.9111}]}
+{"id": "mixed_paragraph-055", "spans": [{"start": 44, "end": 54, "label": "UPI", "raw_label": "upi id", "score": 0.6137}, {"start": 85, "end": 97, "label": "EMAIL", "raw_label": "email", "score": 0.7688}]}
+{"id": "mixed_paragraph-056", "spans": [{"start": 35, "end": 45, "label": "PAN", "raw_label": "pan number", "score": 0.8062}, {"start": 55, "end": 69, "label": "AADHAAR", "raw_label": "aadhaar number", "score": 0.5013}, {"start": 77, "end": 91, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.9879}, {"start": 99, "end": 127, "label": "EMAIL", "raw_label": "email", "score": 0.9833}, {"start": 184, "end": 200, "label": "EMAIL", "raw_label": "email", "score": 0.8584}]}
+{"id": "mixed_paragraph-057", "spans": [{"start": 14, "end": 29, "label": "AADHAAR", "raw_label": "aadhaar number", "score": 0.5517}, {"start": 52, "end": 63, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.916}, {"start": 98, "end": 109, "label": "BANK_ACCOUNT", "raw_label": "bank account number", "score": 0.8651}]}
+{"id": "mixed_paragraph-058", "spans": [{"start": 25, "end": 37, "label": "VEHICLE_REG", "raw_label": "vehicle registration number", "score": 0.79}, {"start": 69, "end": 84, "label": "DRIVING_LICENCE", "raw_label": "driving licence number", "score": 0.9212}, {"start": 93, "end": 108, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.9791}]}
+{"id": "mixed_paragraph-059", "spans": [{"start": 41, "end": 49, "label": "PASSPORT", "raw_label": "passport number", "score": 0.9925}, {"start": 56, "end": 72, "label": "CARD", "raw_label": "credit card number", "score": 0.9279}, {"start": 80, "end": 111, "label": "EMAIL", "raw_label": "email", "score": 0.9901}, {"start": 119, "end": 130, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.984}]}
+{"id": "mixed_paragraph-060", "spans": [{"start": 35, "end": 45, "label": "UPI", "raw_label": "upi id", "score": 0.5179}, {"start": 55, "end": 69, "label": "AADHAAR", "raw_label": "aadhaar number", "score": 0.5968}, {"start": 78, "end": 88, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.863}]}
+{"id": "mixed_paragraph-061", "spans": [{"start": 21, "end": 31, "label": "AADHAAR", "raw_label": "aadhaar number", "score": 0.5715}, {"start": 90, "end": 104, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.68}]}
+{"id": "mixed_paragraph-062", "spans": [{"start": 31, "end": 41, "label": "AADHAAR", "raw_label": "aadhaar number", "score": 0.6446}, {"start": 108, "end": 127, "label": "CARD", "raw_label": "credit card number", "score": 0.9319}]}
+{"id": "mixed_paragraph-063", "spans": [{"start": 24, "end": 38, "label": "CARD", "raw_label": "credit card number", "score": 0.5335}, {"start": 85, "end": 104, "label": "EMAIL", "raw_label": "email", "score": 0.8729}]}
+{"id": "mixed_paragraph-064", "spans": [{"start": 39, "end": 49, "label": "PAN", "raw_label": "pan number", "score": 0.7708}, {"start": 59, "end": 71, "label": "AADHAAR", "raw_label": "aadhaar number", "score": 0.5932}, {"start": 79, "end": 94, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.9848}, {"start": 102, "end": 128, "label": "EMAIL", "raw_label": "email", "score": 0.9806}, {"start": 140, "end": 155, "label": "CARD", "raw_label": "credit card number", "score": 0.5032}, {"start": 190, "end": 206, "label": "EMAIL", "raw_label": "email", "score": 0.8782}]}
+{"id": "mixed_paragraph-065", "spans": [{"start": 14, "end": 29, "label": "AADHAAR", "raw_label": "aadhaar number", "score": 0.5631}, {"start": 50, "end": 60, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.8339}, {"start": 95, "end": 109, "label": "BANK_ACCOUNT", "raw_label": "bank account number", "score": 0.787}]}
+{"id": "mixed_paragraph-066", "spans": [{"start": 25, "end": 37, "label": "VEHICLE_REG", "raw_label": "vehicle registration number", "score": 0.9062}, {"start": 68, "end": 84, "label": "DRIVING_LICENCE", "raw_label": "driving licence number", "score": 0.8225}, {"start": 93, "end": 103, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.6983}]}
+{"id": "mixed_paragraph-067", "spans": [{"start": 40, "end": 48, "label": "PASSPORT", "raw_label": "passport number", "score": 0.9891}, {"start": 55, "end": 74, "label": "CARD", "raw_label": "credit card number", "score": 0.9375}, {"start": 82, "end": 109, "label": "EMAIL", "raw_label": "email", "score": 0.9869}, {"start": 117, "end": 128, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.9794}]}
+{"id": "mixed_paragraph-068", "spans": [{"start": 49, "end": 63, "label": "AADHAAR", "raw_label": "aadhaar number", "score": 0.5614}, {"start": 72, "end": 87, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.9757}]}
+{"id": "mixed_paragraph-069", "spans": [{"start": 21, "end": 31, "label": "AADHAAR", "raw_label": "aadhaar number", "score": 0.5461}, {"start": 84, "end": 97, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.7436}]}
+{"id": "llm_prompt-000", "spans": [{"start": 91, "end": 101, "label": "PAN", "raw_label": "pan number", "score": 0.7222}, {"start": 153, "end": 163, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.9365}]}
+{"id": "llm_prompt-001", "spans": [{"start": 93, "end": 104, "label": "BANK_ACCOUNT", "raw_label": "bank account number", "score": 0.8711}]}
+{"id": "llm_prompt-002", "spans": [{"start": 54, "end": 73, "label": "CARD", "raw_label": "credit card number", "score": 0.975}, {"start": 105, "end": 128, "label": "EMAIL", "raw_label": "email", "score": 0.9835}]}
+{"id": "llm_prompt-003", "spans": [{"start": 42, "end": 50, "label": "PASSPORT", "raw_label": "passport number", "score": 0.9949}, {"start": 70, "end": 80, "label": "VOTER_ID", "raw_label": "voter id number", "score": 0.9182}]}
+{"id": "llm_prompt-004", "spans": [{"start": 40, "end": 54, "label": "EMAIL", "raw_label": "email", "score": 0.6944}]}
+{"id": "llm_prompt-005", "spans": [{"start": 50, "end": 65, "label": "AADHAAR", "raw_label": "aadhaar number", "score": 0.5828}, {"start": 77, "end": 87, "label": "PAN", "raw_label": "pan number", "score": 0.8592}]}
+{"id": "llm_prompt-006", "spans": [{"start": 42, "end": 55, "label": "VEHICLE_REG", "raw_label": "vehicle registration number", "score": 0.7884}, {"start": 68, "end": 84, "label": "DRIVING_LICENCE", "raw_label": "driving licence number", "score": 0.8292}]}
+{"id": "llm_prompt-007", "spans": [{"start": 50, "end": 61, "label": "VID", "raw_label": "aadhaar virtual id", "score": 0.6923}, {"start": 65, "end": 81, "label": "CARD", "raw_label": "credit card number", "score": 0.6093}, {"start": 95, "end": 105, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.7336}]}
+{"id": "llm_prompt-008", "spans": [{"start": 78, "end": 89, "label": "IFSC", "raw_label": "ifsc code", "score": 0.8196}]}
+{"id": "llm_prompt-009", "spans": [{"start": 45, "end": 55, "label": "PAN", "raw_label": "pan number", "score": 0.8415}, {"start": 68, "end": 80, "label": "AADHAAR", "raw_label": "aadhaar number", "score": 0.5019}]}
+{"id": "llm_prompt-010", "spans": [{"start": 91, "end": 101, "label": "PAN", "raw_label": "pan number", "score": 0.8551}, {"start": 153, "end": 168, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.9906}]}
+{"id": "llm_prompt-011", "spans": [{"start": 66, "end": 89, "label": "EMAIL", "raw_label": "email", "score": 0.6942}, {"start": 99, "end": 114, "label": "BANK_ACCOUNT", "raw_label": "bank account number", "score": 0.7327}]}
+{"id": "llm_prompt-012", "spans": [{"start": 54, "end": 73, "label": "CARD", "raw_label": "credit card number", "score": 0.9525}, {"start": 105, "end": 130, "label": "EMAIL", "raw_label": "email", "score": 0.989}]}
+{"id": "llm_prompt-013", "spans": [{"start": 42, "end": 50, "label": "PASSPORT", "raw_label": "passport number", "score": 0.9949}, {"start": 70, "end": 80, "label": "VOTER_ID", "raw_label": "voter id number", "score": 0.8908}]}
+{"id": "llm_prompt-014", "spans": [{"start": 35, "end": 56, "label": "EMAIL", "raw_label": "email", "score": 0.7467}]}
+{"id": "llm_prompt-015", "spans": [{"start": 50, "end": 65, "label": "AADHAAR", "raw_label": "aadhaar number", "score": 0.5591}, {"start": 77, "end": 87, "label": "PAN", "raw_label": "pan number", "score": 0.8232}]}
+{"id": "llm_prompt-016", "spans": [{"start": 42, "end": 54, "label": "VEHICLE_REG", "raw_label": "vehicle registration number", "score": 0.8074}, {"start": 67, "end": 82, "label": "DRIVING_LICENCE", "raw_label": "driving licence number", "score": 0.6783}]}
+{"id": "llm_prompt-017", "spans": [{"start": 50, "end": 61, "label": "VID", "raw_label": "aadhaar virtual id", "score": 0.6942}, {"start": 65, "end": 84, "label": "CARD", "raw_label": "credit card number", "score": 0.7043}, {"start": 98, "end": 109, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.7904}]}
+{"id": "llm_prompt-018", "spans": [{"start": 80, "end": 91, "label": "IFSC", "raw_label": "ifsc code", "score": 0.5457}]}
+{"id": "llm_prompt-019", "spans": [{"start": 45, "end": 55, "label": "PAN", "raw_label": "pan number", "score": 0.8613}]}
+{"id": "llm_prompt-020", "spans": [{"start": 91, "end": 101, "label": "PAN", "raw_label": "pan number", "score": 0.7695}, {"start": 117, "end": 131, "label": "AADHAAR", "raw_label": "aadhaar number", "score": 0.568}, {"start": 153, "end": 166, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.9919}]}
+{"id": "llm_prompt-021", "spans": [{"start": 66, "end": 83, "label": "EMAIL", "raw_label": "email", "score": 0.9681}, {"start": 93, "end": 104, "label": "BANK_ACCOUNT", "raw_label": "bank account number", "score": 0.8054}]}
+{"id": "llm_prompt-022", "spans": [{"start": 54, "end": 71, "label": "CARD", "raw_label": "credit card number", "score": 0.9606}, {"start": 103, "end": 132, "label": "EMAIL", "raw_label": "email", "score": 0.9708}]}
+{"id": "llm_prompt-023", "spans": [{"start": 42, "end": 50, "label": "PASSPORT", "raw_label": "passport number", "score": 0.9945}, {"start": 70, "end": 80, "label": "VOTER_ID", "raw_label": "voter id number", "score": 0.8697}]}
+{"id": "llm_prompt-024", "spans": [{"start": 99, "end": 109, "label": "AADHAAR", "raw_label": "aadhaar number", "score": 0.5456}]}
+{"id": "llm_prompt-025", "spans": [{"start": 50, "end": 65, "label": "AADHAAR", "raw_label": "aadhaar number", "score": 0.5769}, {"start": 77, "end": 87, "label": "PAN", "raw_label": "pan number", "score": 0.8257}]}
+{"id": "llm_prompt-026", "spans": [{"start": 42, "end": 54, "label": "VEHICLE_REG", "raw_label": "vehicle registration number", "score": 0.8446}, {"start": 67, "end": 82, "label": "DRIVING_LICENCE", "raw_label": "driving licence number", "score": 0.7848}]}
+{"id": "llm_prompt-027", "spans": [{"start": 53, "end": 64, "label": "VID", "raw_label": "aadhaar virtual id", "score": 0.6819}, {"start": 68, "end": 84, "label": "CARD", "raw_label": "credit card number", "score": 0.6247}, {"start": 98, "end": 108, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.6975}]}
+{"id": "llm_prompt-028", "spans": [{"start": 81, "end": 92, "label": "IFSC", "raw_label": "ifsc code", "score": 0.5454}]}
+{"id": "llm_prompt-029", "spans": [{"start": 45, "end": 55, "label": "PAN", "raw_label": "pan number", "score": 0.8614}]}
+{"id": "llm_prompt-030", "spans": [{"start": 89, "end": 99, "label": "PAN", "raw_label": "pan number", "score": 0.7546}, {"start": 151, "end": 162, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.9206}]}
+{"id": "llm_prompt-031", "spans": [{"start": 67, "end": 89, "label": "EMAIL", "raw_label": "email", "score": 0.9603}, {"start": 99, "end": 112, "label": "BANK_ACCOUNT", "raw_label": "bank account number", "score": 0.858}]}
+{"id": "llm_prompt-032", "spans": [{"start": 54, "end": 70, "label": "CARD", "raw_label": "credit card number", "score": 0.9725}, {"start": 102, "end": 122, "label": "EMAIL", "raw_label": "email", "score": 0.9872}]}
+{"id": "llm_prompt-033", "spans": [{"start": 42, "end": 50, "label": "PASSPORT", "raw_label": "passport number", "score": 0.9962}, {"start": 70, "end": 80, "label": "VOTER_ID", "raw_label": "voter id number", "score": 0.8356}]}
+{"id": "llm_prompt-034", "spans": [{"start": 40, "end": 56, "label": "EMAIL", "raw_label": "email", "score": 0.7284}, {"start": 93, "end": 107, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.9272}]}
+{"id": "llm_prompt-035", "spans": [{"start": 50, "end": 65, "label": "AADHAAR", "raw_label": "aadhaar number", "score": 0.5582}, {"start": 77, "end": 87, "label": "PAN", "raw_label": "pan number", "score": 0.7961}]}
+{"id": "llm_prompt-036", "spans": [{"start": 42, "end": 52, "label": "VEHICLE_REG", "raw_label": "vehicle registration number", "score": 0.8953}, {"start": 65, "end": 81, "label": "DRIVING_LICENCE", "raw_label": "driving licence number", "score": 0.8227}]}
+{"id": "llm_prompt-037", "spans": [{"start": 49, "end": 60, "label": "VID", "raw_label": "aadhaar virtual id", "score": 0.6876}, {"start": 94, "end": 108, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.9778}]}
+{"id": "llm_prompt-038", "spans": [{"start": 83, "end": 94, "label": "IFSC", "raw_label": "ifsc code", "score": 0.8734}]}
+{"id": "llm_prompt-039", "spans": [{"start": 45, "end": 55, "label": "PAN", "raw_label": "pan number", "score": 0.8951}, {"start": 68, "end": 80, "label": "AADHAAR", "raw_label": "aadhaar number", "score": 0.5132}]}
+{"id": "llm_prompt-040", "spans": [{"start": 91, "end": 101, "label": "PAN", "raw_label": "pan number", "score": 0.8446}, {"start": 151, "end": 162, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.9782}]}
+{"id": "llm_prompt-041", "spans": [{"start": 68, "end": 82, "label": "EMAIL", "raw_label": "email", "score": 0.9346}, {"start": 92, "end": 101, "label": "BANK_ACCOUNT", "raw_label": "bank account number", "score": 0.8344}]}
+{"id": "llm_prompt-042", "spans": [{"start": 54, "end": 73, "label": "CARD", "raw_label": "credit card number", "score": 0.9633}, {"start": 105, "end": 129, "label": "EMAIL", "raw_label": "email", "score": 0.9816}]}
+{"id": "llm_prompt-043", "spans": [{"start": 42, "end": 50, "label": "PASSPORT", "raw_label": "passport number", "score": 0.9954}, {"start": 70, "end": 80, "label": "VOTER_ID", "raw_label": "voter id number", "score": 0.8991}]}
+{"id": "llm_prompt-044", "spans": [{"start": 93, "end": 103, "label": "AADHAAR", "raw_label": "aadhaar number", "score": 0.5289}]}
+{"id": "llm_prompt-045", "spans": [{"start": 77, "end": 87, "label": "PAN", "raw_label": "pan number", "score": 0.841}]}
+{"id": "llm_prompt-046", "spans": [{"start": 42, "end": 55, "label": "VEHICLE_REG", "raw_label": "vehicle registration number", "score": 0.8077}, {"start": 68, "end": 83, "label": "DRIVING_LICENCE", "raw_label": "driving licence number", "score": 0.5634}]}
+{"id": "llm_prompt-047", "spans": [{"start": 52, "end": 63, "label": "VID", "raw_label": "aadhaar virtual id", "score": 0.6959}, {"start": 67, "end": 83, "label": "CARD", "raw_label": "credit card number", "score": 0.7159}, {"start": 97, "end": 107, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.7672}]}
+{"id": "llm_prompt-048", "spans": [{"start": 81, "end": 92, "label": "IFSC", "raw_label": "ifsc code", "score": 0.8624}]}
+{"id": "llm_prompt-049", "spans": [{"start": 45, "end": 55, "label": "PAN", "raw_label": "pan number", "score": 0.747}]}
+{"id": "llm_prompt-050", "spans": [{"start": 91, "end": 101, "label": "PAN", "raw_label": "pan number", "score": 0.6263}, {"start": 117, "end": 131, "label": "AADHAAR", "raw_label": "aadhaar number", "score": 0.5818}, {"start": 153, "end": 166, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.9905}]}
+{"id": "llm_prompt-051", "spans": [{"start": 68, "end": 80, "label": "EMAIL", "raw_label": "email", "score": 0.8453}, {"start": 90, "end": 101, "label": "BANK_ACCOUNT", "raw_label": "bank account number", "score": 0.8864}]}
+{"id": "llm_prompt-052", "spans": [{"start": 54, "end": 73, "label": "CARD", "raw_label": "credit card number", "score": 0.9648}, {"start": 105, "end": 125, "label": "EMAIL", "raw_label": "email", "score": 0.9551}]}
+{"id": "llm_prompt-053", "spans": [{"start": 42, "end": 50, "label": "PASSPORT", "raw_label": "passport number", "score": 0.9944}, {"start": 70, "end": 80, "label": "VOTER_ID", "raw_label": "voter id number", "score": 0.9001}]}
+{"id": "llm_prompt-054", "spans": [{"start": 35, "end": 59, "label": "EMAIL", "raw_label": "email", "score": 0.612}]}
+{"id": "llm_prompt-055", "spans": [{"start": 50, "end": 65, "label": "AADHAAR", "raw_label": "aadhaar number", "score": 0.5124}, {"start": 77, "end": 87, "label": "PAN", "raw_label": "pan number", "score": 0.8624}]}
+{"id": "llm_prompt-056", "spans": [{"start": 42, "end": 55, "label": "VEHICLE_REG", "raw_label": "vehicle registration number", "score": 0.7384}, {"start": 68, "end": 84, "label": "DRIVING_LICENCE", "raw_label": "driving licence number", "score": 0.7912}]}
+{"id": "llm_prompt-057", "spans": [{"start": 49, "end": 60, "label": "VID", "raw_label": "aadhaar virtual id", "score": 0.687}, {"start": 64, "end": 80, "label": "CARD", "raw_label": "credit card number", "score": 0.5294}, {"start": 94, "end": 105, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.9068}]}
+{"id": "llm_prompt-058", "spans": [{"start": 56, "end": 67, "label": "BANK_ACCOUNT", "raw_label": "bank account number", "score": 0.6111}, {"start": 78, "end": 89, "label": "IFSC", "raw_label": "ifsc code", "score": 0.753}]}
+{"id": "llm_prompt-059", "spans": [{"start": 45, "end": 55, "label": "PAN", "raw_label": "pan number", "score": 0.771}]}
+{"id": "llm_prompt-060", "spans": [{"start": 91, "end": 101, "label": "PAN", "raw_label": "pan number", "score": 0.6852}, {"start": 117, "end": 131, "label": "AADHAAR", "raw_label": "aadhaar number", "score": 0.545}, {"start": 153, "end": 166, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.9919}]}
+{"id": "llm_prompt-061", "spans": [{"start": 66, "end": 83, "label": "EMAIL", "raw_label": "email", "score": 0.8917}, {"start": 93, "end": 111, "label": "BANK_ACCOUNT", "raw_label": "bank account number", "score": 0.7725}]}
+{"id": "llm_prompt-062", "spans": [{"start": 54, "end": 73, "label": "CARD", "raw_label": "credit card number", "score": 0.9535}, {"start": 105, "end": 133, "label": "EMAIL", "raw_label": "email", "score": 0.9869}]}
+{"id": "llm_prompt-063", "spans": [{"start": 42, "end": 50, "label": "PASSPORT", "raw_label": "passport number", "score": 0.9956}, {"start": 70, "end": 80, "label": "VOTER_ID", "raw_label": "voter id number", "score": 0.8817}]}
+{"id": "llm_prompt-064", "spans": [{"start": 40, "end": 58, "label": "EMAIL", "raw_label": "email", "score": 0.6503}]}
+{"id": "llm_prompt-065", "spans": [{"start": 77, "end": 87, "label": "PAN", "raw_label": "pan number", "score": 0.73}]}
+{"id": "llm_prompt-066", "spans": [{"start": 42, "end": 55, "label": "VEHICLE_REG", "raw_label": "vehicle registration number", "score": 0.8813}, {"start": 68, "end": 84, "label": "DRIVING_LICENCE", "raw_label": "driving licence number", "score": 0.6311}]}
+{"id": "llm_prompt-067", "spans": [{"start": 51, "end": 62, "label": "VID", "raw_label": "aadhaar virtual id", "score": 0.6947}, {"start": 66, "end": 82, "label": "CARD", "raw_label": "credit card number", "score": 0.5561}, {"start": 96, "end": 107, "label": "IN_PHONE", "raw_label": "phone number", "score": 0.8812}]}
+{"id": "llm_prompt-068", "spans": [{"start": 56, "end": 69, "label": "BANK_ACCOUNT", "raw_label": "bank account number", "score": 0.5037}, {"start": 80, "end": 91, "label": "IFSC", "raw_label": "ifsc code", "score": 0.6884}]}
+{"id": "llm_prompt-069", "spans": [{"start": 45, "end": 55, "label": "PAN", "raw_label": "pan number", "score": 0.8661}]}

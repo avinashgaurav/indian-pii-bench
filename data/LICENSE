@@ -1,0 +1,5 @@
+The dataset in this folder (cases.jsonl) is licensed under the Creative Commons Attribution 4.0 International
+License (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
+
+All data is synthetic. No real person's data is included. Aadhaar, VID, PAN, GSTIN, card and other numbers were
+made by a seeded random generator (scripts/generate.py) and were never issued to anyone.

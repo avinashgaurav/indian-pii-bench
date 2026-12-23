@@ -1,0 +1,54 @@
+{
+  "regex-baseline": {
+    "cases": 840,
+    "seconds": 0.0,
+    "date": "2026-12-23",
+    "supported": null
+  },
+  "taintwall": {
+    "cases": 840,
+    "seconds": 0.2,
+    "date": "2026-12-23",
+    "supported": [
+      "AADHAAR",
+      "VID",
+      "PAN",
+      "IFSC",
+      "UPI",
+      "BANK_ACCOUNT",
+      "CARD"
+    ]
+  },
+  "indimask": {
+    "cases": 840,
+    "seconds": 0.2,
+    "date": "2026-12-23",
+    "supported": null
+  },
+  "presidio": {
+    "cases": 840,
+    "seconds": 15.4,
+    "date": "2026-12-23",
+    "supported": [
+      "AADHAAR",
+      "PAN",
+      "GSTIN",
+      "VOTER_ID",
+      "PASSPORT",
+      "VEHICLE_REG",
+      "EMAIL",
+      "IN_PHONE",
+      "CARD"
+    ]
+  },
+  "gliner-multi-pii": {
+    "cases": 840,
+    "seconds": 297.4,
+    "date": "2026-12-23"
+  },
+  "gliner-knowledgator-pii": {
+    "cases": 840,
+    "seconds": 463.4,
+    "date": "2026-12-23"
+  }
+}

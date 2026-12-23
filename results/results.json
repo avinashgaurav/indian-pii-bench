@@ -1,0 +1,4648 @@
+{
+  "benchmark": "indian-pii-bench",
+  "version": "v0",
+  "dataset": {
+    "cases": 840,
+    "gold_spans": 1268,
+    "decoys": 188
+  },
+  "note": "v0, free tools only; cloud results pending",
+  "results": {
+    "gliner-knowledgator-pii": {
+      "overall": {
+        "exact": {
+          "tp": 519,
+          "fp": 303,
+          "fn": 749,
+          "precision": 0.6314,
+          "recall": 0.4093,
+          "f1": 0.4967
+        },
+        "overlap": {
+          "tp": 526,
+          "fp": 296,
+          "fn": 742,
+          "precision": 0.6399,
+          "recall": 0.4148,
+          "f1": 0.5033
+        },
+        "gold_spans": 1268,
+        "hidden_recall": 0.5749,
+        "touched_recall": 0.5844,
+        "cases_with_pii": 715,
+        "cases_fully_hidden": 0.3986,
+        "decoys": 188,
+        "decoy_flag_rate": 0.3245,
+        "negative_cases": 125,
+        "negative_flag_rate": 0.456,
+        "supported_labels": [
+          "AADHAAR",
+          "VID",
+          "PAN",
+          "GSTIN",
+          "UPI",
+          "IFSC",
+          "BANK_ACCOUNT",
+          "IN_PHONE",
+          "PASSPORT",
+          "VOTER_ID",
+          "DRIVING_LICENCE",
+          "VEHICLE_REG",
+          "EMAIL",
+          "CARD"
+        ],
+        "hidden_recall_supported": 0.5749
+      },
+      "per_label": {
+        "AADHAAR": {
+          "exact": {
+            "tp": 26,
+            "fp": 63,
+            "fn": 98,
+            "precision": 0.2921,
+            "recall": 0.2097,
+            "f1": 0.2441
+          },
+          "overlap": {
+            "tp": 26,
+            "fp": 63,
+            "fn": 98,
+            "precision": 0.2921,
+            "recall": 0.2097,
+            "f1": 0.2441
+          },
+          "gold_spans": 124,
+          "hidden_recall": 0.3145
+        },
+        "VID": {
+          "exact": {
+            "tp": 3,
+            "fp": 13,
+            "fn": 41,
+            "precision": 0.1875,
+            "recall": 0.0682,
+            "f1": 0.1
+          },
+          "overlap": {
+            "tp": 3,
+            "fp": 13,
+            "fn": 41,
+            "precision": 0.1875,
+            "recall": 0.0682,
+            "f1": 0.1
+          },
+          "gold_spans": 44,
+          "hidden_recall": 0.25
+        },
+        "PAN": {
+          "exact": {
+            "tp": 46,
+            "fp": 17,
+            "fn": 58,
+            "precision": 0.7302,
+            "recall": 0.4423,
+            "f1": 0.5509
+          },
+          "overlap": {
+            "tp": 48,
+            "fp": 15,
+            "fn": 56,
+            "precision": 0.7619,
+            "recall": 0.4615,
+            "f1": 0.5749
+          },
+          "gold_spans": 104,
+          "hidden_recall": 0.6635
+        },
+        "GSTIN": {
+          "exact": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 44,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "overlap": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 44,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "gold_spans": 44,
+          "hidden_recall": 0.4773
+        },
+        "UPI": {
+          "exact": {
+            "tp": 0,
+            "fp": 4,
+            "fn": 162,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "overlap": {
+            "tp": 0,
+            "fp": 4,
+            "fn": 162,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "gold_spans": 162,
+          "hidden_recall": 0.5556
+        },
+        "IFSC": {
+          "exact": {
+            "tp": 15,
+            "fp": 2,
+            "fn": 120,
+            "precision": 0.8824,
+            "recall": 0.1111,
+            "f1": 0.1974
+          },
+          "overlap": {
+            "tp": 17,
+            "fp": 0,
+            "fn": 118,
+            "precision": 1.0,
+            "recall": 0.1259,
+            "f1": 0.2237
+          },
+          "gold_spans": 135,
+          "hidden_recall": 0.2296
+        },
+        "BANK_ACCOUNT": {
+          "exact": {
+            "tp": 69,
+            "fp": 10,
+            "fn": 80,
+            "precision": 0.8734,
+            "recall": 0.4631,
+            "f1": 0.6053
+          },
+          "overlap": {
+            "tp": 69,
+            "fp": 10,
+            "fn": 80,
+            "precision": 0.8734,
+            "recall": 0.4631,
+            "f1": 0.6053
+          },
+          "gold_spans": 149,
+          "hidden_recall": 0.6174
+        },
+        "IN_PHONE": {
+          "exact": {
+            "tp": 106,
+            "fp": 5,
+            "fn": 73,
+            "precision": 0.955,
+            "recall": 0.5922,
+            "f1": 0.731
+          },
+          "overlap": {
+            "tp": 106,
+            "fp": 5,
+            "fn": 73,
+            "precision": 0.955,
+            "recall": 0.5922,
+            "f1": 0.731
+          },
+          "gold_spans": 179,
+          "hidden_recall": 0.6369
+        },
+        "PASSPORT": {
+          "exact": {
+            "tp": 40,
+            "fp": 0,
+            "fn": 4,
+            "precision": 1.0,
+            "recall": 0.9091,
+            "f1": 0.9524
+          },
+          "overlap": {
+            "tp": 40,
+            "fp": 0,
+            "fn": 4,
+            "precision": 1.0,
+            "recall": 0.9091,
+            "f1": 0.9524
+          },
+          "gold_spans": 44,
+          "hidden_recall": 0.9091
+        },
+        "VOTER_ID": {
+          "exact": {
+            "tp": 20,
+            "fp": 0,
+            "fn": 24,
+            "precision": 1.0,
+            "recall": 0.4545,
+            "f1": 0.625
+          },
+          "overlap": {
+            "tp": 20,
+            "fp": 0,
+            "fn": 24,
+            "precision": 1.0,
+            "recall": 0.4545,
+            "f1": 0.625
+          },
+          "gold_spans": 44,
+          "hidden_recall": 0.5455
+        },
+        "DRIVING_LICENCE": {
+          "exact": {
+            "tp": 36,
+            "fp": 0,
+            "fn": 13,
+            "precision": 1.0,
+            "recall": 0.7347,
+            "f1": 0.8471
+          },
+          "overlap": {
+            "tp": 36,
+            "fp": 0,
+            "fn": 13,
+            "precision": 1.0,
+            "recall": 0.7347,
+            "f1": 0.8471
+          },
+          "gold_spans": 49,
+          "hidden_recall": 0.7347
+        },
+        "VEHICLE_REG": {
+          "exact": {
+            "tp": 34,
+            "fp": 4,
+            "fn": 15,
+            "precision": 0.8947,
+            "recall": 0.6939,
+            "f1": 0.7816
+          },
+          "overlap": {
+            "tp": 34,
+            "fp": 4,
+            "fn": 15,
+            "precision": 0.8947,
+            "recall": 0.6939,
+            "f1": 0.7816
+          },
+          "gold_spans": 49,
+          "hidden_recall": 0.7755
+        },
+        "EMAIL": {
+          "exact": {
+            "tp": 82,
+            "fp": 97,
+            "fn": 4,
+            "precision": 0.4581,
+            "recall": 0.9535,
+            "f1": 0.6189
+          },
+          "overlap": {
+            "tp": 85,
+            "fp": 94,
+            "fn": 1,
+            "precision": 0.4749,
+            "recall": 0.9884,
+            "f1": 0.6415
+          },
+          "gold_spans": 86,
+          "hidden_recall": 0.9535
+        },
+        "CARD": {
+          "exact": {
+            "tp": 42,
+            "fp": 88,
+            "fn": 13,
+            "precision": 0.3231,
+            "recall": 0.7636,
+            "f1": 0.4541
+          },
+          "overlap": {
+            "tp": 42,
+            "fp": 88,
+            "fn": 13,
+            "precision": 0.3231,
+            "recall": 0.7636,
+            "f1": 0.4541
+          },
+          "gold_spans": 55,
+          "hidden_recall": 0.7636
+        }
+      },
+      "per_category": {
+        "clean_en": {
+          "exact": {
+            "tp": 85,
+            "fp": 13,
+            "fn": 47,
+            "precision": 0.8673,
+            "recall": 0.6439,
+            "f1": 0.7391
+          },
+          "overlap": {
+            "tp": 85,
+            "fp": 13,
+            "fn": 47,
+            "precision": 0.8673,
+            "recall": 0.6439,
+            "f1": 0.7391
+          },
+          "gold_spans": 132,
+          "hidden_recall": 0.7424,
+          "touched_recall": 0.7424,
+          "cases_with_pii": 70,
+          "cases_fully_hidden": 0.6857,
+          "decoys": 0,
+          "decoy_flag_rate": null,
+          "negative_cases": 0,
+          "negative_flag_rate": null
+        },
+        "hinglish_chat": {
+          "exact": {
+            "tp": 35,
+            "fp": 17,
+            "fn": 45,
+            "precision": 0.6731,
+            "recall": 0.4375,
+            "f1": 0.5303
+          },
+          "overlap": {
+            "tp": 36,
+            "fp": 16,
+            "fn": 44,
+            "precision": 0.6923,
+            "recall": 0.45,
+            "f1": 0.5455
+          },
+          "gold_spans": 80,
+          "hidden_recall": 0.6,
+          "touched_recall": 0.625,
+          "cases_with_pii": 70,
+          "cases_fully_hidden": 0.5857,
+          "decoys": 0,
+          "decoy_flag_rate": null,
+          "negative_cases": 0,
+          "negative_flag_rate": null
+        },
+        "indic_script": {
+          "exact": {
+            "tp": 19,
+            "fp": 20,
+            "fn": 91,
+            "precision": 0.4872,
+            "recall": 0.1727,
+            "f1": 0.255
+          },
+          "overlap": {
+            "tp": 20,
+            "fp": 19,
+            "fn": 90,
+            "precision": 0.5128,
+            "recall": 0.1818,
+            "f1": 0.2685
+          },
+          "gold_spans": 110,
+          "hidden_recall": 0.3455,
+          "touched_recall": 0.3545,
+          "cases_with_pii": 70,
+          "cases_fully_hidden": 0.2286,
+          "decoys": 0,
+          "decoy_flag_rate": null,
+          "negative_cases": 0,
+          "negative_flag_rate": null
+        },
+        "devanagari_digits": {
+          "exact": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 84,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "overlap": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 84,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "gold_spans": 84,
+          "hidden_recall": 0.0,
+          "touched_recall": 0.0,
+          "cases_with_pii": 70,
+          "cases_fully_hidden": 0.0,
+          "decoys": 0,
+          "decoy_flag_rate": null,
+          "negative_cases": 0,
+          "negative_flag_rate": null
+        },
+        "ocr_noise": {
+          "exact": {
+            "tp": 30,
+            "fp": 11,
+            "fn": 58,
+            "precision": 0.7317,
+            "recall": 0.3409,
+            "f1": 0.4651
+          },
+          "overlap": {
+            "tp": 31,
+            "fp": 10,
+            "fn": 57,
+            "precision": 0.7561,
+            "recall": 0.3523,
+            "f1": 0.4806
+          },
+          "gold_spans": 88,
+          "hidden_recall": 0.4545,
+          "touched_recall": 0.4659,
+          "cases_with_pii": 70,
+          "cases_fully_hidden": 0.4,
+          "decoys": 0,
+          "decoy_flag_rate": null,
+          "negative_cases": 0,
+          "negative_flag_rate": null
+        },
+        "split_format": {
+          "exact": {
+            "tp": 32,
+            "fp": 3,
+            "fn": 43,
+            "precision": 0.9143,
+            "recall": 0.4267,
+            "f1": 0.5818
+          },
+          "overlap": {
+            "tp": 35,
+            "fp": 0,
+            "fn": 40,
+            "precision": 1.0,
+            "recall": 0.4667,
+            "f1": 0.6364
+          },
+          "gold_spans": 75,
+          "hidden_recall": 0.4267,
+          "touched_recall": 0.4667,
+          "cases_with_pii": 70,
+          "cases_fully_hidden": 0.3857,
+          "decoys": 0,
+          "decoy_flag_rate": null,
+          "negative_cases": 0,
+          "negative_flag_rate": null
+        },
+        "checksum_fail_negative": {
+          "exact": {
+            "tp": 0,
+            "fp": 48,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "overlap": {
+            "tp": 0,
+            "fp": 48,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "gold_spans": 0,
+          "hidden_recall": null,
+          "touched_recall": null,
+          "cases_with_pii": 0,
+          "cases_fully_hidden": null,
+          "decoys": 93,
+          "decoy_flag_rate": 0.4516,
+          "negative_cases": 70,
+          "negative_flag_rate": 0.5429
+        },
+        "near_miss_negative": {
+          "exact": {
+            "tp": 15,
+            "fp": 24,
+            "fn": 0,
+            "precision": 0.3846,
+            "recall": 1.0,
+            "f1": 0.5556
+          },
+          "overlap": {
+            "tp": 15,
+            "fp": 24,
+            "fn": 0,
+            "precision": 0.3846,
+            "recall": 1.0,
+            "f1": 0.5556
+          },
+          "gold_spans": 15,
+          "hidden_recall": 1.0,
+          "touched_recall": 1.0,
+          "cases_with_pii": 15,
+          "cases_fully_hidden": 1.0,
+          "decoys": 95,
+          "decoy_flag_rate": 0.2,
+          "negative_cases": 55,
+          "negative_flag_rate": 0.3455
+        },
+        "upi_handles": {
+          "exact": {
+            "tp": 6,
+            "fp": 49,
+            "fn": 78,
+            "precision": 0.1091,
+            "recall": 0.0714,
+            "f1": 0.0863
+          },
+          "overlap": {
+            "tp": 7,
+            "fp": 48,
+            "fn": 77,
+            "precision": 0.1273,
+            "recall": 0.0833,
+            "f1": 0.1007
+          },
+          "gold_spans": 84,
+          "hidden_recall": 0.5952,
+          "touched_recall": 0.6548,
+          "cases_with_pii": 70,
+          "cases_fully_hidden": 0.5286,
+          "decoys": 0,
+          "decoy_flag_rate": null,
+          "negative_cases": 0,
+          "negative_flag_rate": null
+        },
+        "ifsc_bank": {
+          "exact": {
+            "tp": 47,
+            "fp": 28,
+            "fn": 93,
+            "precision": 0.6267,
+            "recall": 0.3357,
+            "f1": 0.4372
+          },
+          "overlap": {
+            "tp": 47,
+            "fp": 28,
+            "fn": 93,
+            "precision": 0.6267,
+            "recall": 0.3357,
+            "f1": 0.4372
+          },
+          "gold_spans": 140,
+          "hidden_recall": 0.5357,
+          "touched_recall": 0.5357,
+          "cases_with_pii": 70,
+          "cases_fully_hidden": 0.1429,
+          "decoys": 0,
+          "decoy_flag_rate": null,
+          "negative_cases": 0,
+          "negative_flag_rate": null
+        },
+        "mixed_paragraph": {
+          "exact": {
+            "tp": 151,
+            "fp": 59,
+            "fn": 155,
+            "precision": 0.719,
+            "recall": 0.4935,
+            "f1": 0.5853
+          },
+          "overlap": {
+            "tp": 151,
+            "fp": 59,
+            "fn": 155,
+            "precision": 0.719,
+            "recall": 0.4935,
+            "f1": 0.5853
+          },
+          "gold_spans": 306,
+          "hidden_recall": 0.6863,
+          "touched_recall": 0.6863,
+          "cases_with_pii": 70,
+          "cases_fully_hidden": 0.3286,
+          "decoys": 0,
+          "decoy_flag_rate": null,
+          "negative_cases": 0,
+          "negative_flag_rate": null
+        },
+        "llm_prompt": {
+          "exact": {
+            "tp": 99,
+            "fp": 31,
+            "fn": 55,
+            "precision": 0.7615,
+            "recall": 0.6429,
+            "f1": 0.6972
+          },
+          "overlap": {
+            "tp": 99,
+            "fp": 31,
+            "fn": 55,
+            "precision": 0.7615,
+            "recall": 0.6429,
+            "f1": 0.6972
+          },
+          "gold_spans": 154,
+          "hidden_recall": 0.7987,
+          "touched_recall": 0.7987,
+          "cases_with_pii": 70,
+          "cases_fully_hidden": 0.5714,
+          "decoys": 0,
+          "decoy_flag_rate": null,
+          "negative_cases": 0,
+          "negative_flag_rate": null
+        }
+      },
+      "meta": {
+        "cases": 840,
+        "seconds": 463.4,
+        "date": "2026-12-23",
+        "min_score": null
+      }
+    },
+    "gliner-multi-pii": {
+      "overall": {
+        "exact": {
+          "tp": 789,
+          "fp": 267,
+          "fn": 479,
+          "precision": 0.7472,
+          "recall": 0.6222,
+          "f1": 0.679
+        },
+        "overlap": {
+          "tp": 876,
+          "fp": 180,
+          "fn": 392,
+          "precision": 0.8295,
+          "recall": 0.6909,
+          "f1": 0.7539
+        },
+        "gold_spans": 1268,
+        "hidden_recall": 0.795,
+        "touched_recall": 0.8257,
+        "cases_with_pii": 715,
+        "cases_fully_hidden": 0.6769,
+        "decoys": 188,
+        "decoy_flag_rate": 0.0319,
+        "negative_cases": 125,
+        "negative_flag_rate": 0.048,
+        "supported_labels": [
+          "AADHAAR",
+          "VID",
+          "PAN",
+          "GSTIN",
+          "UPI",
+          "IFSC",
+          "BANK_ACCOUNT",
+          "IN_PHONE",
+          "PASSPORT",
+          "VOTER_ID",
+          "DRIVING_LICENCE",
+          "VEHICLE_REG",
+          "EMAIL",
+          "CARD"
+        ],
+        "hidden_recall_supported": 0.795
+      },
+      "per_label": {
+        "AADHAAR": {
+          "exact": {
+            "tp": 122,
+            "fp": 16,
+            "fn": 2,
+            "precision": 0.8841,
+            "recall": 0.9839,
+            "f1": 0.9313
+          },
+          "overlap": {
+            "tp": 123,
+            "fp": 15,
+            "fn": 1,
+            "precision": 0.8913,
+            "recall": 0.9919,
+            "f1": 0.9389
+          },
+          "gold_spans": 124,
+          "hidden_recall": 0.9919
+        },
+        "VID": {
+          "exact": {
+            "tp": 7,
+            "fp": 0,
+            "fn": 37,
+            "precision": 1.0,
+            "recall": 0.1591,
+            "f1": 0.2745
+          },
+          "overlap": {
+            "tp": 7,
+            "fp": 0,
+            "fn": 37,
+            "precision": 1.0,
+            "recall": 0.1591,
+            "f1": 0.2745
+          },
+          "gold_spans": 44,
+          "hidden_recall": 0.4091
+        },
+        "PAN": {
+          "exact": {
+            "tp": 62,
+            "fp": 29,
+            "fn": 42,
+            "precision": 0.6813,
+            "recall": 0.5962,
+            "f1": 0.6359
+          },
+          "overlap": {
+            "tp": 90,
+            "fp": 1,
+            "fn": 14,
+            "precision": 0.989,
+            "recall": 0.8654,
+            "f1": 0.9231
+          },
+          "gold_spans": 104,
+          "hidden_recall": 0.9808
+        },
+        "GSTIN": {
+          "exact": {
+            "tp": 24,
+            "fp": 17,
+            "fn": 20,
+            "precision": 0.5854,
+            "recall": 0.5455,
+            "f1": 0.5647
+          },
+          "overlap": {
+            "tp": 39,
+            "fp": 2,
+            "fn": 5,
+            "precision": 0.9512,
+            "recall": 0.8864,
+            "f1": 0.9176
+          },
+          "gold_spans": 44,
+          "hidden_recall": 0.8636
+        },
+        "UPI": {
+          "exact": {
+            "tp": 20,
+            "fp": 34,
+            "fn": 142,
+            "precision": 0.3704,
+            "recall": 0.1235,
+            "f1": 0.1852
+          },
+          "overlap": {
+            "tp": 40,
+            "fp": 14,
+            "fn": 122,
+            "precision": 0.7407,
+            "recall": 0.2469,
+            "f1": 0.3704
+          },
+          "gold_spans": 162,
+          "hidden_recall": 0.6358
+        },
+        "IFSC": {
+          "exact": {
+            "tp": 96,
+            "fp": 4,
+            "fn": 39,
+            "precision": 0.96,
+            "recall": 0.7111,
+            "f1": 0.817
+          },
+          "overlap": {
+            "tp": 100,
+            "fp": 0,
+            "fn": 35,
+            "precision": 1.0,
+            "recall": 0.7407,
+            "f1": 0.8511
+          },
+          "gold_spans": 135,
+          "hidden_recall": 0.8741
+        },
+        "BANK_ACCOUNT": {
+          "exact": {
+            "tp": 92,
+            "fp": 33,
+            "fn": 57,
+            "precision": 0.736,
+            "recall": 0.6174,
+            "f1": 0.6715
+          },
+          "overlap": {
+            "tp": 104,
+            "fp": 21,
+            "fn": 45,
+            "precision": 0.832,
+            "recall": 0.698,
+            "f1": 0.7591
+          },
+          "gold_spans": 149,
+          "hidden_recall": 0.698
+        },
+        "IN_PHONE": {
+          "exact": {
+            "tp": 117,
+            "fp": 10,
+            "fn": 62,
+            "precision": 0.9213,
+            "recall": 0.6536,
+            "f1": 0.7647
+          },
+          "overlap": {
+            "tp": 119,
+            "fp": 8,
+            "fn": 60,
+            "precision": 0.937,
+            "recall": 0.6648,
+            "f1": 0.7778
+          },
+          "gold_spans": 179,
+          "hidden_recall": 0.7598
+        },
+        "PASSPORT": {
+          "exact": {
+            "tp": 41,
+            "fp": 16,
+            "fn": 3,
+            "precision": 0.7193,
+            "recall": 0.9318,
+            "f1": 0.8119
+          },
+          "overlap": {
+            "tp": 44,
+            "fp": 13,
+            "fn": 0,
+            "precision": 0.7719,
+            "recall": 1.0,
+            "f1": 0.8713
+          },
+          "gold_spans": 44,
+          "hidden_recall": 1.0
+        },
+        "VOTER_ID": {
+          "exact": {
+            "tp": 20,
+            "fp": 1,
+            "fn": 24,
+            "precision": 0.9524,
+            "recall": 0.4545,
+            "f1": 0.6154
+          },
+          "overlap": {
+            "tp": 20,
+            "fp": 1,
+            "fn": 24,
+            "precision": 0.9524,
+            "recall": 0.4545,
+            "f1": 0.6154
+          },
+          "gold_spans": 44,
+          "hidden_recall": 0.5
+        },
+        "DRIVING_LICENCE": {
+          "exact": {
+            "tp": 36,
+            "fp": 1,
+            "fn": 13,
+            "precision": 0.973,
+            "recall": 0.7347,
+            "f1": 0.8372
+          },
+          "overlap": {
+            "tp": 36,
+            "fp": 1,
+            "fn": 13,
+            "precision": 0.973,
+            "recall": 0.7347,
+            "f1": 0.8372
+          },
+          "gold_spans": 49,
+          "hidden_recall": 0.7347
+        },
+        "VEHICLE_REG": {
+          "exact": {
+            "tp": 27,
+            "fp": 2,
+            "fn": 22,
+            "precision": 0.931,
+            "recall": 0.551,
+            "f1": 0.6923
+          },
+          "overlap": {
+            "tp": 27,
+            "fp": 2,
+            "fn": 22,
+            "precision": 0.931,
+            "recall": 0.551,
+            "f1": 0.6923
+          },
+          "gold_spans": 49,
+          "hidden_recall": 0.7551
+        },
+        "EMAIL": {
+          "exact": {
+            "tp": 82,
+            "fp": 104,
+            "fn": 4,
+            "precision": 0.4409,
+            "recall": 0.9535,
+            "f1": 0.6029
+          },
+          "overlap": {
+            "tp": 84,
+            "fp": 102,
+            "fn": 2,
+            "precision": 0.4516,
+            "recall": 0.9767,
+            "f1": 0.6176
+          },
+          "gold_spans": 86,
+          "hidden_recall": 0.9767
+        },
+        "CARD": {
+          "exact": {
+            "tp": 43,
+            "fp": 0,
+            "fn": 12,
+            "precision": 1.0,
+            "recall": 0.7818,
+            "f1": 0.8776
+          },
+          "overlap": {
+            "tp": 43,
+            "fp": 0,
+            "fn": 12,
+            "precision": 1.0,
+            "recall": 0.7818,
+            "f1": 0.8776
+          },
+          "gold_spans": 55,
+          "hidden_recall": 0.7818
+        }
+      },
+      "per_category": {
+        "clean_en": {
+          "exact": {
+            "tp": 113,
+            "fp": 21,
+            "fn": 19,
+            "precision": 0.8433,
+            "recall": 0.8561,
+            "f1": 0.8496
+          },
+          "overlap": {
+            "tp": 128,
+            "fp": 6,
+            "fn": 4,
+            "precision": 0.9552,
+            "recall": 0.9697,
+            "f1": 0.9624
+          },
+          "gold_spans": 132,
+          "hidden_recall": 0.9697,
+          "touched_recall": 0.9848,
+          "cases_with_pii": 70,
+          "cases_fully_hidden": 0.9429,
+          "decoys": 0,
+          "decoy_flag_rate": null,
+          "negative_cases": 0,
+          "negative_flag_rate": null
+        },
+        "hinglish_chat": {
+          "exact": {
+            "tp": 55,
+            "fp": 18,
+            "fn": 25,
+            "precision": 0.7534,
+            "recall": 0.6875,
+            "f1": 0.719
+          },
+          "overlap": {
+            "tp": 56,
+            "fp": 17,
+            "fn": 24,
+            "precision": 0.7671,
+            "recall": 0.7,
+            "f1": 0.732
+          },
+          "gold_spans": 80,
+          "hidden_recall": 0.775,
+          "touched_recall": 0.875,
+          "cases_with_pii": 70,
+          "cases_fully_hidden": 0.7429,
+          "decoys": 0,
+          "decoy_flag_rate": null,
+          "negative_cases": 0,
+          "negative_flag_rate": null
+        },
+        "indic_script": {
+          "exact": {
+            "tp": 56,
+            "fp": 17,
+            "fn": 54,
+            "precision": 0.7671,
+            "recall": 0.5091,
+            "f1": 0.612
+          },
+          "overlap": {
+            "tp": 60,
+            "fp": 13,
+            "fn": 50,
+            "precision": 0.8219,
+            "recall": 0.5455,
+            "f1": 0.6557
+          },
+          "gold_spans": 110,
+          "hidden_recall": 0.6455,
+          "touched_recall": 0.6636,
+          "cases_with_pii": 70,
+          "cases_fully_hidden": 0.4571,
+          "decoys": 0,
+          "decoy_flag_rate": null,
+          "negative_cases": 0,
+          "negative_flag_rate": null
+        },
+        "devanagari_digits": {
+          "exact": {
+            "tp": 32,
+            "fp": 11,
+            "fn": 52,
+            "precision": 0.7442,
+            "recall": 0.381,
+            "f1": 0.5039
+          },
+          "overlap": {
+            "tp": 32,
+            "fp": 11,
+            "fn": 52,
+            "precision": 0.7442,
+            "recall": 0.381,
+            "f1": 0.5039
+          },
+          "gold_spans": 84,
+          "hidden_recall": 0.5119,
+          "touched_recall": 0.5119,
+          "cases_with_pii": 70,
+          "cases_fully_hidden": 0.4286,
+          "decoys": 0,
+          "decoy_flag_rate": null,
+          "negative_cases": 0,
+          "negative_flag_rate": null
+        },
+        "ocr_noise": {
+          "exact": {
+            "tp": 40,
+            "fp": 15,
+            "fn": 48,
+            "precision": 0.7273,
+            "recall": 0.4545,
+            "f1": 0.5594
+          },
+          "overlap": {
+            "tp": 45,
+            "fp": 10,
+            "fn": 43,
+            "precision": 0.8182,
+            "recall": 0.5114,
+            "f1": 0.6294
+          },
+          "gold_spans": 88,
+          "hidden_recall": 0.6136,
+          "touched_recall": 0.6364,
+          "cases_with_pii": 70,
+          "cases_fully_hidden": 0.5286,
+          "decoys": 0,
+          "decoy_flag_rate": null,
+          "negative_cases": 0,
+          "negative_flag_rate": null
+        },
+        "split_format": {
+          "exact": {
+            "tp": 46,
+            "fp": 9,
+            "fn": 29,
+            "precision": 0.8364,
+            "recall": 0.6133,
+            "f1": 0.7077
+          },
+          "overlap": {
+            "tp": 55,
+            "fp": 0,
+            "fn": 20,
+            "precision": 1.0,
+            "recall": 0.7333,
+            "f1": 0.8462
+          },
+          "gold_spans": 75,
+          "hidden_recall": 0.6533,
+          "touched_recall": 0.7333,
+          "cases_with_pii": 70,
+          "cases_fully_hidden": 0.6286,
+          "decoys": 0,
+          "decoy_flag_rate": null,
+          "negative_cases": 0,
+          "negative_flag_rate": null
+        },
+        "checksum_fail_negative": {
+          "exact": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "overlap": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "gold_spans": 0,
+          "hidden_recall": null,
+          "touched_recall": null,
+          "cases_with_pii": 0,
+          "cases_fully_hidden": null,
+          "decoys": 93,
+          "decoy_flag_rate": 0.0108,
+          "negative_cases": 70,
+          "negative_flag_rate": 0.0143
+        },
+        "near_miss_negative": {
+          "exact": {
+            "tp": 15,
+            "fp": 10,
+            "fn": 0,
+            "precision": 0.6,
+            "recall": 1.0,
+            "f1": 0.75
+          },
+          "overlap": {
+            "tp": 15,
+            "fp": 10,
+            "fn": 0,
+            "precision": 0.6,
+            "recall": 1.0,
+            "f1": 0.75
+          },
+          "gold_spans": 15,
+          "hidden_recall": 1.0,
+          "touched_recall": 1.0,
+          "cases_with_pii": 15,
+          "cases_fully_hidden": 1.0,
+          "decoys": 95,
+          "decoy_flag_rate": 0.0526,
+          "negative_cases": 55,
+          "negative_flag_rate": 0.0909
+        },
+        "upi_handles": {
+          "exact": {
+            "tp": 14,
+            "fp": 66,
+            "fn": 70,
+            "precision": 0.175,
+            "recall": 0.1667,
+            "f1": 0.1707
+          },
+          "overlap": {
+            "tp": 19,
+            "fp": 61,
+            "fn": 65,
+            "precision": 0.2375,
+            "recall": 0.2262,
+            "f1": 0.2317
+          },
+          "gold_spans": 84,
+          "hidden_recall": 0.7857,
+          "touched_recall": 0.9167,
+          "cases_with_pii": 70,
+          "cases_fully_hidden": 0.7429,
+          "decoys": 0,
+          "decoy_flag_rate": null,
+          "negative_cases": 0,
+          "negative_flag_rate": null
+        },
+        "ifsc_bank": {
+          "exact": {
+            "tp": 105,
+            "fp": 13,
+            "fn": 35,
+            "precision": 0.8898,
+            "recall": 0.75,
+            "f1": 0.814
+          },
+          "overlap": {
+            "tp": 109,
+            "fp": 9,
+            "fn": 31,
+            "precision": 0.9237,
+            "recall": 0.7786,
+            "f1": 0.845
+          },
+          "gold_spans": 140,
+          "hidden_recall": 0.8571,
+          "touched_recall": 0.8571,
+          "cases_with_pii": 70,
+          "cases_fully_hidden": 0.8,
+          "decoys": 0,
+          "decoy_flag_rate": null,
+          "negative_cases": 0,
+          "negative_flag_rate": null
+        },
+        "mixed_paragraph": {
+          "exact": {
+            "tp": 198,
+            "fp": 55,
+            "fn": 108,
+            "precision": 0.7826,
+            "recall": 0.6471,
+            "f1": 0.7084
+          },
+          "overlap": {
+            "tp": 228,
+            "fp": 25,
+            "fn": 78,
+            "precision": 0.9012,
+            "recall": 0.7451,
+            "f1": 0.8157
+          },
+          "gold_spans": 306,
+          "hidden_recall": 0.8366,
+          "touched_recall": 0.8562,
+          "cases_with_pii": 70,
+          "cases_fully_hidden": 0.5286,
+          "decoys": 0,
+          "decoy_flag_rate": null,
+          "negative_cases": 0,
+          "negative_flag_rate": null
+        },
+        "llm_prompt": {
+          "exact": {
+            "tp": 115,
+            "fp": 31,
+            "fn": 39,
+            "precision": 0.7877,
+            "recall": 0.7468,
+            "f1": 0.7667
+          },
+          "overlap": {
+            "tp": 129,
+            "fp": 17,
+            "fn": 25,
+            "precision": 0.8836,
+            "recall": 0.8377,
+            "f1": 0.86
+          },
+          "gold_spans": 154,
+          "hidden_recall": 0.9351,
+          "touched_recall": 0.9481,
+          "cases_with_pii": 70,
+          "cases_fully_hidden": 0.9,
+          "decoys": 0,
+          "decoy_flag_rate": null,
+          "negative_cases": 0,
+          "negative_flag_rate": null
+        }
+      },
+      "meta": {
+        "cases": 840,
+        "seconds": 297.4,
+        "date": "2026-12-23",
+        "min_score": null
+      }
+    },
+    "indimask": {
+      "overall": {
+        "exact": {
+          "tp": 1088,
+          "fp": 35,
+          "fn": 180,
+          "precision": 0.9688,
+          "recall": 0.858,
+          "f1": 0.9101
+        },
+        "overlap": {
+          "tp": 1094,
+          "fp": 29,
+          "fn": 174,
+          "precision": 0.9742,
+          "recall": 0.8628,
+          "f1": 0.9151
+        },
+        "gold_spans": 1268,
+        "hidden_recall": 0.8636,
+        "touched_recall": 0.8762,
+        "cases_with_pii": 715,
+        "cases_fully_hidden": 0.7888,
+        "decoys": 188,
+        "decoy_flag_rate": 0.0638,
+        "negative_cases": 125,
+        "negative_flag_rate": 0.096,
+        "supported_labels": [
+          "AADHAAR",
+          "VID",
+          "PAN",
+          "GSTIN",
+          "UPI",
+          "IFSC",
+          "BANK_ACCOUNT",
+          "IN_PHONE",
+          "PASSPORT",
+          "VOTER_ID",
+          "DRIVING_LICENCE",
+          "VEHICLE_REG",
+          "EMAIL",
+          "CARD"
+        ],
+        "hidden_recall_supported": 0.8636
+      },
+      "per_label": {
+        "AADHAAR": {
+          "exact": {
+            "tp": 113,
+            "fp": 0,
+            "fn": 11,
+            "precision": 1.0,
+            "recall": 0.9113,
+            "f1": 0.9536
+          },
+          "overlap": {
+            "tp": 113,
+            "fp": 0,
+            "fn": 11,
+            "precision": 1.0,
+            "recall": 0.9113,
+            "f1": 0.9536
+          },
+          "gold_spans": 124,
+          "hidden_recall": 0.9113
+        },
+        "VID": {
+          "exact": {
+            "tp": 26,
+            "fp": 1,
+            "fn": 18,
+            "precision": 0.963,
+            "recall": 0.5909,
+            "f1": 0.7324
+          },
+          "overlap": {
+            "tp": 26,
+            "fp": 1,
+            "fn": 18,
+            "precision": 0.963,
+            "recall": 0.5909,
+            "f1": 0.7324
+          },
+          "gold_spans": 44,
+          "hidden_recall": 0.5909
+        },
+        "PAN": {
+          "exact": {
+            "tp": 87,
+            "fp": 5,
+            "fn": 17,
+            "precision": 0.9457,
+            "recall": 0.8365,
+            "f1": 0.8878
+          },
+          "overlap": {
+            "tp": 87,
+            "fp": 5,
+            "fn": 17,
+            "precision": 0.9457,
+            "recall": 0.8365,
+            "f1": 0.8878
+          },
+          "gold_spans": 104,
+          "hidden_recall": 0.8365
+        },
+        "GSTIN": {
+          "exact": {
+            "tp": 33,
+            "fp": 0,
+            "fn": 11,
+            "precision": 1.0,
+            "recall": 0.75,
+            "f1": 0.8571
+          },
+          "overlap": {
+            "tp": 33,
+            "fp": 0,
+            "fn": 11,
+            "precision": 1.0,
+            "recall": 0.75,
+            "f1": 0.8571
+          },
+          "gold_spans": 44,
+          "hidden_recall": 0.75
+        },
+        "UPI": {
+          "exact": {
+            "tp": 150,
+            "fp": 3,
+            "fn": 12,
+            "precision": 0.9804,
+            "recall": 0.9259,
+            "f1": 0.9524
+          },
+          "overlap": {
+            "tp": 153,
+            "fp": 0,
+            "fn": 9,
+            "precision": 1.0,
+            "recall": 0.9444,
+            "f1": 0.9714
+          },
+          "gold_spans": 162,
+          "hidden_recall": 0.9259
+        },
+        "IFSC": {
+          "exact": {
+            "tp": 122,
+            "fp": 0,
+            "fn": 13,
+            "precision": 1.0,
+            "recall": 0.9037,
+            "f1": 0.9494
+          },
+          "overlap": {
+            "tp": 122,
+            "fp": 0,
+            "fn": 13,
+            "precision": 1.0,
+            "recall": 0.9037,
+            "f1": 0.9494
+          },
+          "gold_spans": 135,
+          "hidden_recall": 0.9037
+        },
+        "BANK_ACCOUNT": {
+          "exact": {
+            "tp": 130,
+            "fp": 6,
+            "fn": 19,
+            "precision": 0.9559,
+            "recall": 0.8725,
+            "f1": 0.9123
+          },
+          "overlap": {
+            "tp": 130,
+            "fp": 6,
+            "fn": 19,
+            "precision": 0.9559,
+            "recall": 0.8725,
+            "f1": 0.9123
+          },
+          "gold_spans": 149,
+          "hidden_recall": 0.8792
+        },
+        "IN_PHONE": {
+          "exact": {
+            "tp": 158,
+            "fp": 17,
+            "fn": 21,
+            "precision": 0.9029,
+            "recall": 0.8827,
+            "f1": 0.8927
+          },
+          "overlap": {
+            "tp": 158,
+            "fp": 17,
+            "fn": 21,
+            "precision": 0.9029,
+            "recall": 0.8827,
+            "f1": 0.8927
+          },
+          "gold_spans": 179,
+          "hidden_recall": 0.9162
+        },
+        "PASSPORT": {
+          "exact": {
+            "tp": 33,
+            "fp": 0,
+            "fn": 11,
+            "precision": 1.0,
+            "recall": 0.75,
+            "f1": 0.8571
+          },
+          "overlap": {
+            "tp": 33,
+            "fp": 0,
+            "fn": 11,
+            "precision": 1.0,
+            "recall": 0.75,
+            "f1": 0.8571
+          },
+          "gold_spans": 44,
+          "hidden_recall": 0.75
+        },
+        "VOTER_ID": {
+          "exact": {
+            "tp": 33,
+            "fp": 0,
+            "fn": 11,
+            "precision": 1.0,
+            "recall": 0.75,
+            "f1": 0.8571
+          },
+          "overlap": {
+            "tp": 33,
+            "fp": 0,
+            "fn": 11,
+            "precision": 1.0,
+            "recall": 0.75,
+            "f1": 0.8571
+          },
+          "gold_spans": 44,
+          "hidden_recall": 0.75
+        },
+        "DRIVING_LICENCE": {
+          "exact": {
+            "tp": 43,
+            "fp": 0,
+            "fn": 6,
+            "precision": 1.0,
+            "recall": 0.8776,
+            "f1": 0.9348
+          },
+          "overlap": {
+            "tp": 43,
+            "fp": 0,
+            "fn": 6,
+            "precision": 1.0,
+            "recall": 0.8776,
+            "f1": 0.9348
+          },
+          "gold_spans": 49,
+          "hidden_recall": 0.8776
+        },
+        "VEHICLE_REG": {
+          "exact": {
+            "tp": 40,
+            "fp": 0,
+            "fn": 9,
+            "precision": 1.0,
+            "recall": 0.8163,
+            "f1": 0.8989
+          },
+          "overlap": {
+            "tp": 40,
+            "fp": 0,
+            "fn": 9,
+            "precision": 1.0,
+            "recall": 0.8163,
+            "f1": 0.8989
+          },
+          "gold_spans": 49,
+          "hidden_recall": 0.8163
+        },
+        "EMAIL": {
+          "exact": {
+            "tp": 76,
+            "fp": 3,
+            "fn": 10,
+            "precision": 0.962,
+            "recall": 0.8837,
+            "f1": 0.9212
+          },
+          "overlap": {
+            "tp": 79,
+            "fp": 0,
+            "fn": 7,
+            "precision": 1.0,
+            "recall": 0.9186,
+            "f1": 0.9576
+          },
+          "gold_spans": 86,
+          "hidden_recall": 0.8837
+        },
+        "CARD": {
+          "exact": {
+            "tp": 44,
+            "fp": 0,
+            "fn": 11,
+            "precision": 1.0,
+            "recall": 0.8,
+            "f1": 0.8889
+          },
+          "overlap": {
+            "tp": 44,
+            "fp": 0,
+            "fn": 11,
+            "precision": 1.0,
+            "recall": 0.8,
+            "f1": 0.8889
+          },
+          "gold_spans": 55,
+          "hidden_recall": 0.8
+        }
+      },
+      "per_category": {
+        "clean_en": {
+          "exact": {
+            "tp": 132,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "overlap": {
+            "tp": 132,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "gold_spans": 132,
+          "hidden_recall": 1.0,
+          "touched_recall": 1.0,
+          "cases_with_pii": 70,
+          "cases_fully_hidden": 1.0,
+          "decoys": 0,
+          "decoy_flag_rate": null,
+          "negative_cases": 0,
+          "negative_flag_rate": null
+        },
+        "hinglish_chat": {
+          "exact": {
+            "tp": 79,
+            "fp": 0,
+            "fn": 1,
+            "precision": 1.0,
+            "recall": 0.9875,
+            "f1": 0.9937
+          },
+          "overlap": {
+            "tp": 79,
+            "fp": 0,
+            "fn": 1,
+            "precision": 1.0,
+            "recall": 0.9875,
+            "f1": 0.9937
+          },
+          "gold_spans": 80,
+          "hidden_recall": 0.9875,
+          "touched_recall": 0.9875,
+          "cases_with_pii": 70,
+          "cases_fully_hidden": 0.9857,
+          "decoys": 0,
+          "decoy_flag_rate": null,
+          "negative_cases": 0,
+          "negative_flag_rate": null
+        },
+        "indic_script": {
+          "exact": {
+            "tp": 106,
+            "fp": 0,
+            "fn": 4,
+            "precision": 1.0,
+            "recall": 0.9636,
+            "f1": 0.9815
+          },
+          "overlap": {
+            "tp": 106,
+            "fp": 0,
+            "fn": 4,
+            "precision": 1.0,
+            "recall": 0.9636,
+            "f1": 0.9815
+          },
+          "gold_spans": 110,
+          "hidden_recall": 0.9636,
+          "touched_recall": 0.9636,
+          "cases_with_pii": 70,
+          "cases_fully_hidden": 0.9429,
+          "decoys": 0,
+          "decoy_flag_rate": null,
+          "negative_cases": 0,
+          "negative_flag_rate": null
+        },
+        "devanagari_digits": {
+          "exact": {
+            "tp": 71,
+            "fp": 6,
+            "fn": 13,
+            "precision": 0.9221,
+            "recall": 0.8452,
+            "f1": 0.882
+          },
+          "overlap": {
+            "tp": 71,
+            "fp": 6,
+            "fn": 13,
+            "precision": 0.9221,
+            "recall": 0.8452,
+            "f1": 0.882
+          },
+          "gold_spans": 84,
+          "hidden_recall": 0.9167,
+          "touched_recall": 0.9167,
+          "cases_with_pii": 70,
+          "cases_fully_hidden": 0.9,
+          "decoys": 0,
+          "decoy_flag_rate": null,
+          "negative_cases": 0,
+          "negative_flag_rate": null
+        },
+        "ocr_noise": {
+          "exact": {
+            "tp": 2,
+            "fp": 6,
+            "fn": 86,
+            "precision": 0.25,
+            "recall": 0.0227,
+            "f1": 0.0417
+          },
+          "overlap": {
+            "tp": 8,
+            "fp": 0,
+            "fn": 80,
+            "precision": 1.0,
+            "recall": 0.0909,
+            "f1": 0.1667
+          },
+          "gold_spans": 88,
+          "hidden_recall": 0.0227,
+          "touched_recall": 0.0909,
+          "cases_with_pii": 70,
+          "cases_fully_hidden": 0.0143,
+          "decoys": 0,
+          "decoy_flag_rate": null,
+          "negative_cases": 0,
+          "negative_flag_rate": null
+        },
+        "split_format": {
+          "exact": {
+            "tp": 14,
+            "fp": 9,
+            "fn": 61,
+            "precision": 0.6087,
+            "recall": 0.1867,
+            "f1": 0.2857
+          },
+          "overlap": {
+            "tp": 14,
+            "fp": 9,
+            "fn": 61,
+            "precision": 0.6087,
+            "recall": 0.1867,
+            "f1": 0.2857
+          },
+          "gold_spans": 75,
+          "hidden_recall": 0.1867,
+          "touched_recall": 0.3067,
+          "cases_with_pii": 70,
+          "cases_fully_hidden": 0.1714,
+          "decoys": 0,
+          "decoy_flag_rate": null,
+          "negative_cases": 0,
+          "negative_flag_rate": null
+        },
+        "checksum_fail_negative": {
+          "exact": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "overlap": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "gold_spans": 0,
+          "hidden_recall": null,
+          "touched_recall": null,
+          "cases_with_pii": 0,
+          "cases_fully_hidden": null,
+          "decoys": 93,
+          "decoy_flag_rate": 0.0,
+          "negative_cases": 70,
+          "negative_flag_rate": 0.0
+        },
+        "near_miss_negative": {
+          "exact": {
+            "tp": 15,
+            "fp": 12,
+            "fn": 0,
+            "precision": 0.5556,
+            "recall": 1.0,
+            "f1": 0.7143
+          },
+          "overlap": {
+            "tp": 15,
+            "fp": 12,
+            "fn": 0,
+            "precision": 0.5556,
+            "recall": 1.0,
+            "f1": 0.7143
+          },
+          "gold_spans": 15,
+          "hidden_recall": 1.0,
+          "touched_recall": 1.0,
+          "cases_with_pii": 15,
+          "cases_fully_hidden": 1.0,
+          "decoys": 95,
+          "decoy_flag_rate": 0.1263,
+          "negative_cases": 55,
+          "negative_flag_rate": 0.2182
+        },
+        "upi_handles": {
+          "exact": {
+            "tp": 84,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "overlap": {
+            "tp": 84,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "gold_spans": 84,
+          "hidden_recall": 1.0,
+          "touched_recall": 1.0,
+          "cases_with_pii": 70,
+          "cases_fully_hidden": 1.0,
+          "decoys": 0,
+          "decoy_flag_rate": null,
+          "negative_cases": 0,
+          "negative_flag_rate": null
+        },
+        "ifsc_bank": {
+          "exact": {
+            "tp": 139,
+            "fp": 0,
+            "fn": 1,
+            "precision": 1.0,
+            "recall": 0.9929,
+            "f1": 0.9964
+          },
+          "overlap": {
+            "tp": 139,
+            "fp": 0,
+            "fn": 1,
+            "precision": 1.0,
+            "recall": 0.9929,
+            "f1": 0.9964
+          },
+          "gold_spans": 140,
+          "hidden_recall": 0.9929,
+          "touched_recall": 0.9929,
+          "cases_with_pii": 70,
+          "cases_fully_hidden": 0.9857,
+          "decoys": 0,
+          "decoy_flag_rate": null,
+          "negative_cases": 0,
+          "negative_flag_rate": null
+        },
+        "mixed_paragraph": {
+          "exact": {
+            "tp": 292,
+            "fp": 2,
+            "fn": 14,
+            "precision": 0.9932,
+            "recall": 0.9542,
+            "f1": 0.9733
+          },
+          "overlap": {
+            "tp": 292,
+            "fp": 2,
+            "fn": 14,
+            "precision": 0.9932,
+            "recall": 0.9542,
+            "f1": 0.9733
+          },
+          "gold_spans": 306,
+          "hidden_recall": 0.9575,
+          "touched_recall": 0.9608,
+          "cases_with_pii": 70,
+          "cases_fully_hidden": 0.8429,
+          "decoys": 0,
+          "decoy_flag_rate": null,
+          "negative_cases": 0,
+          "negative_flag_rate": null
+        },
+        "llm_prompt": {
+          "exact": {
+            "tp": 154,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "overlap": {
+            "tp": 154,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "gold_spans": 154,
+          "hidden_recall": 1.0,
+          "touched_recall": 1.0,
+          "cases_with_pii": 70,
+          "cases_fully_hidden": 1.0,
+          "decoys": 0,
+          "decoy_flag_rate": null,
+          "negative_cases": 0,
+          "negative_flag_rate": null
+        }
+      },
+      "meta": {
+        "cases": 840,
+        "seconds": 0.2,
+        "date": "2026-12-23",
+        "supported": null,
+        "min_score": null
+      }
+    },
+    "presidio": {
+      "overall": {
+        "exact": {
+          "tp": 659,
+          "fp": 1187,
+          "fn": 609,
+          "precision": 0.357,
+          "recall": 0.5197,
+          "f1": 0.4232
+        },
+        "overlap": {
+          "tp": 710,
+          "fp": 1136,
+          "fn": 558,
+          "precision": 0.3846,
+          "recall": 0.5599,
+          "f1": 0.456
+        },
+        "gold_spans": 1268,
+        "hidden_recall": 0.6215,
+        "touched_recall": 0.7879,
+        "cases_with_pii": 715,
+        "cases_fully_hidden": 0.4364,
+        "decoys": 188,
+        "decoy_flag_rate": 0.6117,
+        "negative_cases": 125,
+        "negative_flag_rate": 0.76,
+        "supported_labels": [
+          "AADHAAR",
+          "PAN",
+          "GSTIN",
+          "VOTER_ID",
+          "PASSPORT",
+          "VEHICLE_REG",
+          "EMAIL",
+          "IN_PHONE",
+          "CARD"
+        ],
+        "hidden_recall_supported": 0.8025
+      },
+      "per_label": {
+        "AADHAAR": {
+          "exact": {
+            "tp": 92,
+            "fp": 10,
+            "fn": 32,
+            "precision": 0.902,
+            "recall": 0.7419,
+            "f1": 0.8142
+          },
+          "overlap": {
+            "tp": 92,
+            "fp": 10,
+            "fn": 32,
+            "precision": 0.902,
+            "recall": 0.7419,
+            "f1": 0.8142
+          },
+          "gold_spans": 124,
+          "hidden_recall": 0.7742
+        },
+        "VID": {
+          "exact": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 44,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "overlap": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 44,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "gold_spans": 44,
+          "hidden_recall": 0.4545
+        },
+        "PAN": {
+          "exact": {
+            "tp": 87,
+            "fp": 300,
+            "fn": 17,
+            "precision": 0.2248,
+            "recall": 0.8365,
+            "f1": 0.3544
+          },
+          "overlap": {
+            "tp": 87,
+            "fp": 300,
+            "fn": 17,
+            "precision": 0.2248,
+            "recall": 0.8365,
+            "f1": 0.3544
+          },
+          "gold_spans": 104,
+          "hidden_recall": 0.8462
+        },
+        "GSTIN": {
+          "exact": {
+            "tp": 33,
+            "fp": 11,
+            "fn": 11,
+            "precision": 0.75,
+            "recall": 0.75,
+            "f1": 0.75
+          },
+          "overlap": {
+            "tp": 33,
+            "fp": 11,
+            "fn": 11,
+            "precision": 0.75,
+            "recall": 0.75,
+            "f1": 0.75
+          },
+          "gold_spans": 44,
+          "hidden_recall": 0.75
+        },
+        "UPI": {
+          "exact": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 162,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "overlap": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 162,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "gold_spans": 162,
+          "hidden_recall": 0.2284
+        },
+        "IFSC": {
+          "exact": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 135,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "overlap": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 135,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "gold_spans": 135,
+          "hidden_recall": 0.2148
+        },
+        "BANK_ACCOUNT": {
+          "exact": {
+            "tp": 102,
+            "fp": 258,
+            "fn": 47,
+            "precision": 0.2833,
+            "recall": 0.6846,
+            "f1": 0.4008
+          },
+          "overlap": {
+            "tp": 103,
+            "fp": 257,
+            "fn": 46,
+            "precision": 0.2861,
+            "recall": 0.6913,
+            "f1": 0.4047
+          },
+          "gold_spans": 149,
+          "hidden_recall": 0.7651
+        },
+        "IN_PHONE": {
+          "exact": {
+            "tp": 164,
+            "fp": 109,
+            "fn": 15,
+            "precision": 0.6007,
+            "recall": 0.9162,
+            "f1": 0.7257
+          },
+          "overlap": {
+            "tp": 173,
+            "fp": 100,
+            "fn": 6,
+            "precision": 0.6337,
+            "recall": 0.9665,
+            "f1": 0.7655
+          },
+          "gold_spans": 179,
+          "hidden_recall": 0.9721
+        },
+        "PASSPORT": {
+          "exact": {
+            "tp": 33,
+            "fp": 12,
+            "fn": 11,
+            "precision": 0.7333,
+            "recall": 0.75,
+            "f1": 0.7416
+          },
+          "overlap": {
+            "tp": 33,
+            "fp": 12,
+            "fn": 11,
+            "precision": 0.7333,
+            "recall": 0.75,
+            "f1": 0.7416
+          },
+          "gold_spans": 44,
+          "hidden_recall": 0.75
+        },
+        "VOTER_ID": {
+          "exact": {
+            "tp": 33,
+            "fp": 4,
+            "fn": 11,
+            "precision": 0.8919,
+            "recall": 0.75,
+            "f1": 0.8148
+          },
+          "overlap": {
+            "tp": 33,
+            "fp": 4,
+            "fn": 11,
+            "precision": 0.8919,
+            "recall": 0.75,
+            "f1": 0.8148
+          },
+          "gold_spans": 44,
+          "hidden_recall": 0.8182
+        },
+        "DRIVING_LICENCE": {
+          "exact": {
+            "tp": 0,
+            "fp": 475,
+            "fn": 49,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "overlap": {
+            "tp": 38,
+            "fp": 437,
+            "fn": 11,
+            "precision": 0.08,
+            "recall": 0.7755,
+            "f1": 0.145
+          },
+          "gold_spans": 49,
+          "hidden_recall": 0.0612
+        },
+        "VEHICLE_REG": {
+          "exact": {
+            "tp": 8,
+            "fp": 2,
+            "fn": 41,
+            "precision": 0.8,
+            "recall": 0.1633,
+            "f1": 0.2712
+          },
+          "overlap": {
+            "tp": 8,
+            "fp": 2,
+            "fn": 41,
+            "precision": 0.8,
+            "recall": 0.1633,
+            "f1": 0.2712
+          },
+          "gold_spans": 49,
+          "hidden_recall": 0.2449
+        },
+        "EMAIL": {
+          "exact": {
+            "tp": 76,
+            "fp": 3,
+            "fn": 10,
+            "precision": 0.962,
+            "recall": 0.8837,
+            "f1": 0.9212
+          },
+          "overlap": {
+            "tp": 79,
+            "fp": 0,
+            "fn": 7,
+            "precision": 1.0,
+            "recall": 0.9186,
+            "f1": 0.9576
+          },
+          "gold_spans": 86,
+          "hidden_recall": 0.8837
+        },
+        "CARD": {
+          "exact": {
+            "tp": 31,
+            "fp": 3,
+            "fn": 24,
+            "precision": 0.9118,
+            "recall": 0.5636,
+            "f1": 0.6966
+          },
+          "overlap": {
+            "tp": 31,
+            "fp": 3,
+            "fn": 24,
+            "precision": 0.9118,
+            "recall": 0.5636,
+            "f1": 0.6966
+          },
+          "gold_spans": 55,
+          "hidden_recall": 0.6727
+        }
+      },
+      "per_category": {
+        "clean_en": {
+          "exact": {
+            "tp": 102,
+            "fp": 100,
+            "fn": 30,
+            "precision": 0.505,
+            "recall": 0.7727,
+            "f1": 0.6108
+          },
+          "overlap": {
+            "tp": 111,
+            "fp": 91,
+            "fn": 21,
+            "precision": 0.5495,
+            "recall": 0.8409,
+            "f1": 0.6647
+          },
+          "gold_spans": 132,
+          "hidden_recall": 0.8258,
+          "touched_recall": 0.947,
+          "cases_with_pii": 70,
+          "cases_fully_hidden": 0.7143,
+          "decoys": 0,
+          "decoy_flag_rate": null,
+          "negative_cases": 0,
+          "negative_flag_rate": null
+        },
+        "hinglish_chat": {
+          "exact": {
+            "tp": 47,
+            "fp": 75,
+            "fn": 33,
+            "precision": 0.3852,
+            "recall": 0.5875,
+            "f1": 0.4653
+          },
+          "overlap": {
+            "tp": 50,
+            "fp": 72,
+            "fn": 30,
+            "precision": 0.4098,
+            "recall": 0.625,
+            "f1": 0.495
+          },
+          "gold_spans": 80,
+          "hidden_recall": 0.7375,
+          "touched_recall": 0.925,
+          "cases_with_pii": 70,
+          "cases_fully_hidden": 0.7,
+          "decoys": 0,
+          "decoy_flag_rate": null,
+          "negative_cases": 0,
+          "negative_flag_rate": null
+        },
+        "indic_script": {
+          "exact": {
+            "tp": 80,
+            "fp": 87,
+            "fn": 30,
+            "precision": 0.479,
+            "recall": 0.7273,
+            "f1": 0.5776
+          },
+          "overlap": {
+            "tp": 87,
+            "fp": 80,
+            "fn": 23,
+            "precision": 0.521,
+            "recall": 0.7909,
+            "f1": 0.6282
+          },
+          "gold_spans": 110,
+          "hidden_recall": 0.7636,
+          "touched_recall": 0.9091,
+          "cases_with_pii": 70,
+          "cases_fully_hidden": 0.6714,
+          "decoys": 0,
+          "decoy_flag_rate": null,
+          "negative_cases": 0,
+          "negative_flag_rate": null
+        },
+        "devanagari_digits": {
+          "exact": {
+            "tp": 35,
+            "fp": 4,
+            "fn": 49,
+            "precision": 0.8974,
+            "recall": 0.4167,
+            "f1": 0.5691
+          },
+          "overlap": {
+            "tp": 35,
+            "fp": 4,
+            "fn": 49,
+            "precision": 0.8974,
+            "recall": 0.4167,
+            "f1": 0.5691
+          },
+          "gold_spans": 84,
+          "hidden_recall": 0.5833,
+          "touched_recall": 0.619,
+          "cases_with_pii": 70,
+          "cases_fully_hidden": 0.5,
+          "decoys": 0,
+          "decoy_flag_rate": null,
+          "negative_cases": 0,
+          "negative_flag_rate": null
+        },
+        "ocr_noise": {
+          "exact": {
+            "tp": 1,
+            "fp": 51,
+            "fn": 87,
+            "precision": 0.0192,
+            "recall": 0.0114,
+            "f1": 0.0143
+          },
+          "overlap": {
+            "tp": 9,
+            "fp": 43,
+            "fn": 79,
+            "precision": 0.1731,
+            "recall": 0.1023,
+            "f1": 0.1286
+          },
+          "gold_spans": 88,
+          "hidden_recall": 0.0568,
+          "touched_recall": 0.4773,
+          "cases_with_pii": 70,
+          "cases_fully_hidden": 0.0429,
+          "decoys": 0,
+          "decoy_flag_rate": null,
+          "negative_cases": 0,
+          "negative_flag_rate": null
+        },
+        "split_format": {
+          "exact": {
+            "tp": 10,
+            "fp": 67,
+            "fn": 65,
+            "precision": 0.1299,
+            "recall": 0.1333,
+            "f1": 0.1316
+          },
+          "overlap": {
+            "tp": 15,
+            "fp": 62,
+            "fn": 60,
+            "precision": 0.1948,
+            "recall": 0.2,
+            "f1": 0.1974
+          },
+          "gold_spans": 75,
+          "hidden_recall": 0.3067,
+          "touched_recall": 0.8667,
+          "cases_with_pii": 70,
+          "cases_fully_hidden": 0.2857,
+          "decoys": 0,
+          "decoy_flag_rate": null,
+          "negative_cases": 0,
+          "negative_flag_rate": null
+        },
+        "checksum_fail_negative": {
+          "exact": {
+            "tp": 0,
+            "fp": 79,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "overlap": {
+            "tp": 0,
+            "fp": 79,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "gold_spans": 0,
+          "hidden_recall": null,
+          "touched_recall": null,
+          "cases_with_pii": 0,
+          "cases_fully_hidden": null,
+          "decoys": 93,
+          "decoy_flag_rate": 0.5699,
+          "negative_cases": 70,
+          "negative_flag_rate": 0.7143
+        },
+        "near_miss_negative": {
+          "exact": {
+            "tp": 15,
+            "fp": 141,
+            "fn": 0,
+            "precision": 0.0962,
+            "recall": 1.0,
+            "f1": 0.1754
+          },
+          "overlap": {
+            "tp": 15,
+            "fp": 141,
+            "fn": 0,
+            "precision": 0.0962,
+            "recall": 1.0,
+            "f1": 0.1754
+          },
+          "gold_spans": 15,
+          "hidden_recall": 1.0,
+          "touched_recall": 1.0,
+          "cases_with_pii": 15,
+          "cases_fully_hidden": 1.0,
+          "decoys": 95,
+          "decoy_flag_rate": 0.6526,
+          "negative_cases": 55,
+          "negative_flag_rate": 0.8182
+        },
+        "upi_handles": {
+          "exact": {
+            "tp": 7,
+            "fp": 79,
+            "fn": 77,
+            "precision": 0.0814,
+            "recall": 0.0833,
+            "f1": 0.0824
+          },
+          "overlap": {
+            "tp": 7,
+            "fp": 79,
+            "fn": 77,
+            "precision": 0.0814,
+            "recall": 0.0833,
+            "f1": 0.0824
+          },
+          "gold_spans": 84,
+          "hidden_recall": 0.2381,
+          "touched_recall": 0.5714,
+          "cases_with_pii": 70,
+          "cases_fully_hidden": 0.1429,
+          "decoys": 0,
+          "decoy_flag_rate": null,
+          "negative_cases": 0,
+          "negative_flag_rate": null
+        },
+        "ifsc_bank": {
+          "exact": {
+            "tp": 55,
+            "fp": 73,
+            "fn": 85,
+            "precision": 0.4297,
+            "recall": 0.3929,
+            "f1": 0.4104
+          },
+          "overlap": {
+            "tp": 55,
+            "fp": 73,
+            "fn": 85,
+            "precision": 0.4297,
+            "recall": 0.3929,
+            "f1": 0.4104
+          },
+          "gold_spans": 140,
+          "hidden_recall": 0.5,
+          "touched_recall": 0.5571,
+          "cases_with_pii": 70,
+          "cases_fully_hidden": 0.1857,
+          "decoys": 0,
+          "decoy_flag_rate": null,
+          "negative_cases": 0,
+          "negative_flag_rate": null
+        },
+        "mixed_paragraph": {
+          "exact": {
+            "tp": 203,
+            "fp": 287,
+            "fn": 103,
+            "precision": 0.4143,
+            "recall": 0.6634,
+            "f1": 0.5101
+          },
+          "overlap": {
+            "tp": 218,
+            "fp": 272,
+            "fn": 88,
+            "precision": 0.4449,
+            "recall": 0.7124,
+            "f1": 0.5477
+          },
+          "gold_spans": 306,
+          "hidden_recall": 0.7712,
+          "touched_recall": 0.8562,
+          "cases_with_pii": 70,
+          "cases_fully_hidden": 0.3571,
+          "decoys": 0,
+          "decoy_flag_rate": null,
+          "negative_cases": 0,
+          "negative_flag_rate": null
+        },
+        "llm_prompt": {
+          "exact": {
+            "tp": 104,
+            "fp": 144,
+            "fn": 50,
+            "precision": 0.4194,
+            "recall": 0.6753,
+            "f1": 0.5174
+          },
+          "overlap": {
+            "tp": 108,
+            "fp": 140,
+            "fn": 46,
+            "precision": 0.4355,
+            "recall": 0.7013,
+            "f1": 0.5373
+          },
+          "gold_spans": 154,
+          "hidden_recall": 0.7662,
+          "touched_recall": 0.8961,
+          "cases_with_pii": 70,
+          "cases_fully_hidden": 0.6429,
+          "decoys": 0,
+          "decoy_flag_rate": null,
+          "negative_cases": 0,
+          "negative_flag_rate": null
+        }
+      },
+      "meta": {
+        "cases": 840,
+        "seconds": 15.4,
+        "date": "2026-12-23",
+        "supported": [
+          "AADHAAR",
+          "PAN",
+          "GSTIN",
+          "VOTER_ID",
+          "PASSPORT",
+          "VEHICLE_REG",
+          "EMAIL",
+          "IN_PHONE",
+          "CARD"
+        ],
+        "min_score": null
+      }
+    },
+    "regex-baseline": {
+      "overall": {
+        "exact": {
+          "tp": 895,
+          "fp": 293,
+          "fn": 373,
+          "precision": 0.7534,
+          "recall": 0.7058,
+          "f1": 0.7288
+        },
+        "overlap": {
+          "tp": 902,
+          "fp": 286,
+          "fn": 366,
+          "precision": 0.7593,
+          "recall": 0.7114,
+          "f1": 0.7345
+        },
+        "gold_spans": 1268,
+        "hidden_recall": 0.8013,
+        "touched_recall": 0.8502,
+        "cases_with_pii": 715,
+        "cases_fully_hidden": 0.6923,
+        "decoys": 188,
+        "decoy_flag_rate": 0.5851,
+        "negative_cases": 125,
+        "negative_flag_rate": 0.832,
+        "supported_labels": [
+          "AADHAAR",
+          "VID",
+          "PAN",
+          "GSTIN",
+          "UPI",
+          "IFSC",
+          "BANK_ACCOUNT",
+          "IN_PHONE",
+          "PASSPORT",
+          "VOTER_ID",
+          "DRIVING_LICENCE",
+          "VEHICLE_REG",
+          "EMAIL",
+          "CARD"
+        ],
+        "hidden_recall_supported": 0.8013
+      },
+      "per_label": {
+        "AADHAAR": {
+          "exact": {
+            "tp": 92,
+            "fp": 82,
+            "fn": 32,
+            "precision": 0.5287,
+            "recall": 0.7419,
+            "f1": 0.6174
+          },
+          "overlap": {
+            "tp": 92,
+            "fp": 82,
+            "fn": 32,
+            "precision": 0.5287,
+            "recall": 0.7419,
+            "f1": 0.6174
+          },
+          "gold_spans": 124,
+          "hidden_recall": 0.7984
+        },
+        "VID": {
+          "exact": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 44,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "overlap": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 44,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "gold_spans": 44,
+          "hidden_recall": 0.8182
+        },
+        "PAN": {
+          "exact": {
+            "tp": 77,
+            "fp": 5,
+            "fn": 27,
+            "precision": 0.939,
+            "recall": 0.7404,
+            "f1": 0.828
+          },
+          "overlap": {
+            "tp": 77,
+            "fp": 5,
+            "fn": 27,
+            "precision": 0.939,
+            "recall": 0.7404,
+            "f1": 0.828
+          },
+          "gold_spans": 104,
+          "hidden_recall": 0.7404
+        },
+        "GSTIN": {
+          "exact": {
+            "tp": 33,
+            "fp": 11,
+            "fn": 11,
+            "precision": 0.75,
+            "recall": 0.75,
+            "f1": 0.75
+          },
+          "overlap": {
+            "tp": 33,
+            "fp": 11,
+            "fn": 11,
+            "precision": 0.75,
+            "recall": 0.75,
+            "f1": 0.75
+          },
+          "gold_spans": 44,
+          "hidden_recall": 0.75
+        },
+        "UPI": {
+          "exact": {
+            "tp": 137,
+            "fp": 4,
+            "fn": 25,
+            "precision": 0.9716,
+            "recall": 0.8457,
+            "f1": 0.9043
+          },
+          "overlap": {
+            "tp": 140,
+            "fp": 1,
+            "fn": 22,
+            "precision": 0.9929,
+            "recall": 0.8642,
+            "f1": 0.9241
+          },
+          "gold_spans": 162,
+          "hidden_recall": 0.8457
+        },
+        "IFSC": {
+          "exact": {
+            "tp": 116,
+            "fp": 5,
+            "fn": 19,
+            "precision": 0.9587,
+            "recall": 0.8593,
+            "f1": 0.9063
+          },
+          "overlap": {
+            "tp": 116,
+            "fp": 5,
+            "fn": 19,
+            "precision": 0.9587,
+            "recall": 0.8593,
+            "f1": 0.9063
+          },
+          "gold_spans": 135,
+          "hidden_recall": 0.8593
+        },
+        "BANK_ACCOUNT": {
+          "exact": {
+            "tp": 86,
+            "fp": 65,
+            "fn": 63,
+            "precision": 0.5695,
+            "recall": 0.5772,
+            "f1": 0.5733
+          },
+          "overlap": {
+            "tp": 87,
+            "fp": 64,
+            "fn": 62,
+            "precision": 0.5762,
+            "recall": 0.5839,
+            "f1": 0.58
+          },
+          "gold_spans": 149,
+          "hidden_recall": 0.8188
+        },
+        "IN_PHONE": {
+          "exact": {
+            "tp": 85,
+            "fp": 22,
+            "fn": 94,
+            "precision": 0.7944,
+            "recall": 0.4749,
+            "f1": 0.5944
+          },
+          "overlap": {
+            "tp": 85,
+            "fp": 22,
+            "fn": 94,
+            "precision": 0.7944,
+            "recall": 0.4749,
+            "f1": 0.5944
+          },
+          "gold_spans": 179,
+          "hidden_recall": 0.7095
+        },
+        "PASSPORT": {
+          "exact": {
+            "tp": 33,
+            "fp": 0,
+            "fn": 11,
+            "precision": 1.0,
+            "recall": 0.75,
+            "f1": 0.8571
+          },
+          "overlap": {
+            "tp": 33,
+            "fp": 0,
+            "fn": 11,
+            "precision": 1.0,
+            "recall": 0.75,
+            "f1": 0.8571
+          },
+          "gold_spans": 44,
+          "hidden_recall": 0.75
+        },
+        "VOTER_ID": {
+          "exact": {
+            "tp": 33,
+            "fp": 4,
+            "fn": 11,
+            "precision": 0.8919,
+            "recall": 0.75,
+            "f1": 0.8148
+          },
+          "overlap": {
+            "tp": 33,
+            "fp": 4,
+            "fn": 11,
+            "precision": 0.8919,
+            "recall": 0.75,
+            "f1": 0.8148
+          },
+          "gold_spans": 44,
+          "hidden_recall": 0.75
+        },
+        "DRIVING_LICENCE": {
+          "exact": {
+            "tp": 43,
+            "fp": 0,
+            "fn": 6,
+            "precision": 1.0,
+            "recall": 0.8776,
+            "f1": 0.9348
+          },
+          "overlap": {
+            "tp": 43,
+            "fp": 0,
+            "fn": 6,
+            "precision": 1.0,
+            "recall": 0.8776,
+            "f1": 0.9348
+          },
+          "gold_spans": 49,
+          "hidden_recall": 0.8776
+        },
+        "VEHICLE_REG": {
+          "exact": {
+            "tp": 40,
+            "fp": 1,
+            "fn": 9,
+            "precision": 0.9756,
+            "recall": 0.8163,
+            "f1": 0.8889
+          },
+          "overlap": {
+            "tp": 40,
+            "fp": 1,
+            "fn": 9,
+            "precision": 0.9756,
+            "recall": 0.8163,
+            "f1": 0.8889
+          },
+          "gold_spans": 49,
+          "hidden_recall": 0.8163
+        },
+        "EMAIL": {
+          "exact": {
+            "tp": 76,
+            "fp": 3,
+            "fn": 10,
+            "precision": 0.962,
+            "recall": 0.8837,
+            "f1": 0.9212
+          },
+          "overlap": {
+            "tp": 79,
+            "fp": 0,
+            "fn": 7,
+            "precision": 1.0,
+            "recall": 0.9186,
+            "f1": 0.9576
+          },
+          "gold_spans": 86,
+          "hidden_recall": 0.8837
+        },
+        "CARD": {
+          "exact": {
+            "tp": 44,
+            "fp": 91,
+            "fn": 11,
+            "precision": 0.3259,
+            "recall": 0.8,
+            "f1": 0.4632
+          },
+          "overlap": {
+            "tp": 44,
+            "fp": 91,
+            "fn": 11,
+            "precision": 0.3259,
+            "recall": 0.8,
+            "f1": 0.4632
+          },
+          "gold_spans": 55,
+          "hidden_recall": 0.8
+        }
+      },
+      "per_category": {
+        "clean_en": {
+          "exact": {
+            "tp": 116,
+            "fp": 11,
+            "fn": 16,
+            "precision": 0.9134,
+            "recall": 0.8788,
+            "f1": 0.8958
+          },
+          "overlap": {
+            "tp": 116,
+            "fp": 11,
+            "fn": 16,
+            "precision": 0.9134,
+            "recall": 0.8788,
+            "f1": 0.8958
+          },
+          "gold_spans": 132,
+          "hidden_recall": 0.947,
+          "touched_recall": 0.9621,
+          "cases_with_pii": 70,
+          "cases_fully_hidden": 0.9,
+          "decoys": 0,
+          "decoy_flag_rate": null,
+          "negative_cases": 0,
+          "negative_flag_rate": null
+        },
+        "hinglish_chat": {
+          "exact": {
+            "tp": 66,
+            "fp": 12,
+            "fn": 14,
+            "precision": 0.8462,
+            "recall": 0.825,
+            "f1": 0.8354
+          },
+          "overlap": {
+            "tp": 66,
+            "fp": 12,
+            "fn": 14,
+            "precision": 0.8462,
+            "recall": 0.825,
+            "f1": 0.8354
+          },
+          "gold_spans": 80,
+          "hidden_recall": 0.9625,
+          "touched_recall": 0.975,
+          "cases_with_pii": 70,
+          "cases_fully_hidden": 0.9714,
+          "decoys": 0,
+          "decoy_flag_rate": null,
+          "negative_cases": 0,
+          "negative_flag_rate": null
+        },
+        "indic_script": {
+          "exact": {
+            "tp": 98,
+            "fp": 12,
+            "fn": 12,
+            "precision": 0.8909,
+            "recall": 0.8909,
+            "f1": 0.8909
+          },
+          "overlap": {
+            "tp": 98,
+            "fp": 12,
+            "fn": 12,
+            "precision": 0.8909,
+            "recall": 0.8909,
+            "f1": 0.8909
+          },
+          "gold_spans": 110,
+          "hidden_recall": 0.9909,
+          "touched_recall": 1.0,
+          "cases_with_pii": 70,
+          "cases_fully_hidden": 0.9857,
+          "decoys": 0,
+          "decoy_flag_rate": null,
+          "negative_cases": 0,
+          "negative_flag_rate": null
+        },
+        "devanagari_digits": {
+          "exact": {
+            "tp": 15,
+            "fp": 43,
+            "fn": 69,
+            "precision": 0.2586,
+            "recall": 0.1786,
+            "f1": 0.2113
+          },
+          "overlap": {
+            "tp": 15,
+            "fp": 43,
+            "fn": 69,
+            "precision": 0.2586,
+            "recall": 0.1786,
+            "f1": 0.2113
+          },
+          "gold_spans": 84,
+          "hidden_recall": 0.5714,
+          "touched_recall": 0.6905,
+          "cases_with_pii": 70,
+          "cases_fully_hidden": 0.5143,
+          "decoys": 0,
+          "decoy_flag_rate": null,
+          "negative_cases": 0,
+          "negative_flag_rate": null
+        },
+        "ocr_noise": {
+          "exact": {
+            "tp": 2,
+            "fp": 11,
+            "fn": 86,
+            "precision": 0.1538,
+            "recall": 0.0227,
+            "f1": 0.0396
+          },
+          "overlap": {
+            "tp": 9,
+            "fp": 4,
+            "fn": 79,
+            "precision": 0.6923,
+            "recall": 0.1023,
+            "f1": 0.1782
+          },
+          "gold_spans": 88,
+          "hidden_recall": 0.0227,
+          "touched_recall": 0.1477,
+          "cases_with_pii": 70,
+          "cases_fully_hidden": 0.0143,
+          "decoys": 0,
+          "decoy_flag_rate": null,
+          "negative_cases": 0,
+          "negative_flag_rate": null
+        },
+        "split_format": {
+          "exact": {
+            "tp": 7,
+            "fp": 13,
+            "fn": 68,
+            "precision": 0.35,
+            "recall": 0.0933,
+            "f1": 0.1474
+          },
+          "overlap": {
+            "tp": 7,
+            "fp": 13,
+            "fn": 68,
+            "precision": 0.35,
+            "recall": 0.0933,
+            "f1": 0.1474
+          },
+          "gold_spans": 75,
+          "hidden_recall": 0.12,
+          "touched_recall": 0.2667,
+          "cases_with_pii": 70,
+          "cases_fully_hidden": 0.1286,
+          "decoys": 0,
+          "decoy_flag_rate": null,
+          "negative_cases": 0,
+          "negative_flag_rate": null
+        },
+        "checksum_fail_negative": {
+          "exact": {
+            "tp": 0,
+            "fp": 76,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "overlap": {
+            "tp": 0,
+            "fp": 76,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "gold_spans": 0,
+          "hidden_recall": null,
+          "touched_recall": null,
+          "cases_with_pii": 0,
+          "cases_fully_hidden": null,
+          "decoys": 93,
+          "decoy_flag_rate": 0.8172,
+          "negative_cases": 70,
+          "negative_flag_rate": 1.0
+        },
+        "near_miss_negative": {
+          "exact": {
+            "tp": 15,
+            "fp": 34,
+            "fn": 0,
+            "precision": 0.3061,
+            "recall": 1.0,
+            "f1": 0.4687
+          },
+          "overlap": {
+            "tp": 15,
+            "fp": 34,
+            "fn": 0,
+            "precision": 0.3061,
+            "recall": 1.0,
+            "f1": 0.4687
+          },
+          "gold_spans": 15,
+          "hidden_recall": 1.0,
+          "touched_recall": 1.0,
+          "cases_with_pii": 15,
+          "cases_fully_hidden": 1.0,
+          "decoys": 95,
+          "decoy_flag_rate": 0.3579,
+          "negative_cases": 55,
+          "negative_flag_rate": 0.6182
+        },
+        "upi_handles": {
+          "exact": {
+            "tp": 77,
+            "fp": 2,
+            "fn": 7,
+            "precision": 0.9747,
+            "recall": 0.9167,
+            "f1": 0.9448
+          },
+          "overlap": {
+            "tp": 77,
+            "fp": 2,
+            "fn": 7,
+            "precision": 0.9747,
+            "recall": 0.9167,
+            "f1": 0.9448
+          },
+          "gold_spans": 84,
+          "hidden_recall": 0.9167,
+          "touched_recall": 0.9405,
+          "cases_with_pii": 70,
+          "cases_fully_hidden": 0.9,
+          "decoys": 0,
+          "decoy_flag_rate": null,
+          "negative_cases": 0,
+          "negative_flag_rate": null
+        },
+        "ifsc_bank": {
+          "exact": {
+            "tp": 109,
+            "fp": 25,
+            "fn": 31,
+            "precision": 0.8134,
+            "recall": 0.7786,
+            "f1": 0.7956
+          },
+          "overlap": {
+            "tp": 109,
+            "fp": 25,
+            "fn": 31,
+            "precision": 0.8134,
+            "recall": 0.7786,
+            "f1": 0.7956
+          },
+          "gold_spans": 140,
+          "hidden_recall": 0.9143,
+          "touched_recall": 0.9571,
+          "cases_with_pii": 70,
+          "cases_fully_hidden": 0.8286,
+          "decoys": 0,
+          "decoy_flag_rate": null,
+          "negative_cases": 0,
+          "negative_flag_rate": null
+        },
+        "mixed_paragraph": {
+          "exact": {
+            "tp": 254,
+            "fp": 39,
+            "fn": 52,
+            "precision": 0.8669,
+            "recall": 0.8301,
+            "f1": 0.8481
+          },
+          "overlap": {
+            "tp": 254,
+            "fp": 39,
+            "fn": 52,
+            "precision": 0.8669,
+            "recall": 0.8301,
+            "f1": 0.8481
+          },
+          "gold_spans": 306,
+          "hidden_recall": 0.9085,
+          "touched_recall": 0.9575,
+          "cases_with_pii": 70,
+          "cases_fully_hidden": 0.6857,
+          "decoys": 0,
+          "decoy_flag_rate": null,
+          "negative_cases": 0,
+          "negative_flag_rate": null
+        },
+        "llm_prompt": {
+          "exact": {
+            "tp": 136,
+            "fp": 15,
+            "fn": 18,
+            "precision": 0.9007,
+            "recall": 0.8831,
+            "f1": 0.8918
+          },
+          "overlap": {
+            "tp": 136,
+            "fp": 15,
+            "fn": 18,
+            "precision": 0.9007,
+            "recall": 0.8831,
+            "f1": 0.8918
+          },
+          "gold_spans": 154,
+          "hidden_recall": 0.961,
+          "touched_recall": 0.9805,
+          "cases_with_pii": 70,
+          "cases_fully_hidden": 0.9286,
+          "decoys": 0,
+          "decoy_flag_rate": null,
+          "negative_cases": 0,
+          "negative_flag_rate": null
+        }
+      },
+      "meta": {
+        "cases": 840,
+        "seconds": 0.0,
+        "date": "2026-12-23",
+        "supported": null,
+        "min_score": null
+      }
+    },
+    "taintwall": {
+      "overall": {
+        "exact": {
+          "tp": 576,
+          "fp": 18,
+          "fn": 692,
+          "precision": 0.9697,
+          "recall": 0.4543,
+          "f1": 0.6187
+        },
+        "overlap": {
+          "tp": 579,
+          "fp": 15,
+          "fn": 689,
+          "precision": 0.9747,
+          "recall": 0.4566,
+          "f1": 0.6219
+        },
+        "gold_spans": 1268,
+        "hidden_recall": 0.4543,
+        "touched_recall": 0.4629,
+        "cases_with_pii": 715,
+        "cases_fully_hidden": 0.2783,
+        "decoys": 188,
+        "decoy_flag_rate": 0.0372,
+        "negative_cases": 125,
+        "negative_flag_rate": 0.056,
+        "supported_labels": [
+          "AADHAAR",
+          "VID",
+          "PAN",
+          "IFSC",
+          "UPI",
+          "BANK_ACCOUNT",
+          "CARD"
+        ],
+        "hidden_recall_supported": 0.7451
+      },
+      "per_label": {
+        "AADHAAR": {
+          "exact": {
+            "tp": 85,
+            "fp": 3,
+            "fn": 39,
+            "precision": 0.9659,
+            "recall": 0.6855,
+            "f1": 0.8019
+          },
+          "overlap": {
+            "tp": 85,
+            "fp": 3,
+            "fn": 39,
+            "precision": 0.9659,
+            "recall": 0.6855,
+            "f1": 0.8019
+          },
+          "gold_spans": 124,
+          "hidden_recall": 0.6855
+        },
+        "VID": {
+          "exact": {
+            "tp": 26,
+            "fp": 0,
+            "fn": 18,
+            "precision": 1.0,
+            "recall": 0.5909,
+            "f1": 0.7429
+          },
+          "overlap": {
+            "tp": 26,
+            "fp": 0,
+            "fn": 18,
+            "precision": 1.0,
+            "recall": 0.5909,
+            "f1": 0.7429
+          },
+          "gold_spans": 44,
+          "hidden_recall": 0.5909
+        },
+        "PAN": {
+          "exact": {
+            "tp": 87,
+            "fp": 5,
+            "fn": 17,
+            "precision": 0.9457,
+            "recall": 0.8365,
+            "f1": 0.8878
+          },
+          "overlap": {
+            "tp": 87,
+            "fp": 5,
+            "fn": 17,
+            "precision": 0.9457,
+            "recall": 0.8365,
+            "f1": 0.8878
+          },
+          "gold_spans": 104,
+          "hidden_recall": 0.8365
+        },
+        "GSTIN": {
+          "exact": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 44,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "overlap": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 44,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "gold_spans": 44,
+          "hidden_recall": 0.0
+        },
+        "UPI": {
+          "exact": {
+            "tp": 153,
+            "fp": 2,
+            "fn": 9,
+            "precision": 0.9871,
+            "recall": 0.9444,
+            "f1": 0.9653
+          },
+          "overlap": {
+            "tp": 155,
+            "fp": 0,
+            "fn": 7,
+            "precision": 1.0,
+            "recall": 0.9568,
+            "f1": 0.9779
+          },
+          "gold_spans": 162,
+          "hidden_recall": 0.9444
+        },
+        "IFSC": {
+          "exact": {
+            "tp": 124,
+            "fp": 5,
+            "fn": 11,
+            "precision": 0.9612,
+            "recall": 0.9185,
+            "f1": 0.9394
+          },
+          "overlap": {
+            "tp": 124,
+            "fp": 5,
+            "fn": 11,
+            "precision": 0.9612,
+            "recall": 0.9185,
+            "f1": 0.9394
+          },
+          "gold_spans": 135,
+          "hidden_recall": 0.9185
+        },
+        "BANK_ACCOUNT": {
+          "exact": {
+            "tp": 64,
+            "fp": 1,
+            "fn": 85,
+            "precision": 0.9846,
+            "recall": 0.4295,
+            "f1": 0.5981
+          },
+          "overlap": {
+            "tp": 65,
+            "fp": 0,
+            "fn": 84,
+            "precision": 1.0,
+            "recall": 0.4362,
+            "f1": 0.6075
+          },
+          "gold_spans": 149,
+          "hidden_recall": 0.4295
+        },
+        "IN_PHONE": {
+          "exact": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 179,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "overlap": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 179,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "gold_spans": 179,
+          "hidden_recall": 0.0
+        },
+        "PASSPORT": {
+          "exact": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 44,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "overlap": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 44,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "gold_spans": 44,
+          "hidden_recall": 0.0
+        },
+        "VOTER_ID": {
+          "exact": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 44,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "overlap": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 44,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "gold_spans": 44,
+          "hidden_recall": 0.0
+        },
+        "DRIVING_LICENCE": {
+          "exact": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 49,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "overlap": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 49,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "gold_spans": 49,
+          "hidden_recall": 0.0
+        },
+        "VEHICLE_REG": {
+          "exact": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 49,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "overlap": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 49,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "gold_spans": 49,
+          "hidden_recall": 0.0
+        },
+        "EMAIL": {
+          "exact": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 86,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "overlap": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 86,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "gold_spans": 86,
+          "hidden_recall": 0.0
+        },
+        "CARD": {
+          "exact": {
+            "tp": 37,
+            "fp": 2,
+            "fn": 18,
+            "precision": 0.9487,
+            "recall": 0.6727,
+            "f1": 0.7872
+          },
+          "overlap": {
+            "tp": 37,
+            "fp": 2,
+            "fn": 18,
+            "precision": 0.9487,
+            "recall": 0.6727,
+            "f1": 0.7872
+          },
+          "gold_spans": 55,
+          "hidden_recall": 0.6727
+        }
+      },
+      "per_category": {
+        "clean_en": {
+          "exact": {
+            "tp": 56,
+            "fp": 0,
+            "fn": 76,
+            "precision": 1.0,
+            "recall": 0.4242,
+            "f1": 0.5957
+          },
+          "overlap": {
+            "tp": 56,
+            "fp": 0,
+            "fn": 76,
+            "precision": 1.0,
+            "recall": 0.4242,
+            "f1": 0.5957
+          },
+          "gold_spans": 132,
+          "hidden_recall": 0.4242,
+          "touched_recall": 0.4242,
+          "cases_with_pii": 70,
+          "cases_fully_hidden": 0.3286,
+          "decoys": 0,
+          "decoy_flag_rate": null,
+          "negative_cases": 0,
+          "negative_flag_rate": null
+        },
+        "hinglish_chat": {
+          "exact": {
+            "tp": 38,
+            "fp": 0,
+            "fn": 42,
+            "precision": 1.0,
+            "recall": 0.475,
+            "f1": 0.6441
+          },
+          "overlap": {
+            "tp": 38,
+            "fp": 0,
+            "fn": 42,
+            "precision": 1.0,
+            "recall": 0.475,
+            "f1": 0.6441
+          },
+          "gold_spans": 80,
+          "hidden_recall": 0.475,
+          "touched_recall": 0.475,
+          "cases_with_pii": 70,
+          "cases_fully_hidden": 0.4,
+          "decoys": 0,
+          "decoy_flag_rate": null,
+          "negative_cases": 0,
+          "negative_flag_rate": null
+        },
+        "indic_script": {
+          "exact": {
+            "tp": 42,
+            "fp": 0,
+            "fn": 68,
+            "precision": 1.0,
+            "recall": 0.3818,
+            "f1": 0.5526
+          },
+          "overlap": {
+            "tp": 42,
+            "fp": 0,
+            "fn": 68,
+            "precision": 1.0,
+            "recall": 0.3818,
+            "f1": 0.5526
+          },
+          "gold_spans": 110,
+          "hidden_recall": 0.3818,
+          "touched_recall": 0.3818,
+          "cases_with_pii": 70,
+          "cases_fully_hidden": 0.2143,
+          "decoys": 0,
+          "decoy_flag_rate": null,
+          "negative_cases": 0,
+          "negative_flag_rate": null
+        },
+        "devanagari_digits": {
+          "exact": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 84,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "overlap": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 84,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "gold_spans": 84,
+          "hidden_recall": 0.0,
+          "touched_recall": 0.0,
+          "cases_with_pii": 70,
+          "cases_fully_hidden": 0.0,
+          "decoys": 0,
+          "decoy_flag_rate": null,
+          "negative_cases": 0,
+          "negative_flag_rate": null
+        },
+        "ocr_noise": {
+          "exact": {
+            "tp": 1,
+            "fp": 3,
+            "fn": 87,
+            "precision": 0.25,
+            "recall": 0.0114,
+            "f1": 0.0217
+          },
+          "overlap": {
+            "tp": 4,
+            "fp": 0,
+            "fn": 84,
+            "precision": 1.0,
+            "recall": 0.0455,
+            "f1": 0.087
+          },
+          "gold_spans": 88,
+          "hidden_recall": 0.0114,
+          "touched_recall": 0.0455,
+          "cases_with_pii": 70,
+          "cases_fully_hidden": 0.0143,
+          "decoys": 0,
+          "decoy_flag_rate": null,
+          "negative_cases": 0,
+          "negative_flag_rate": null
+        },
+        "split_format": {
+          "exact": {
+            "tp": 2,
+            "fp": 5,
+            "fn": 73,
+            "precision": 0.2857,
+            "recall": 0.0267,
+            "f1": 0.0488
+          },
+          "overlap": {
+            "tp": 2,
+            "fp": 5,
+            "fn": 73,
+            "precision": 0.2857,
+            "recall": 0.0267,
+            "f1": 0.0488
+          },
+          "gold_spans": 75,
+          "hidden_recall": 0.0267,
+          "touched_recall": 0.0933,
+          "cases_with_pii": 70,
+          "cases_fully_hidden": 0.0286,
+          "decoys": 0,
+          "decoy_flag_rate": null,
+          "negative_cases": 0,
+          "negative_flag_rate": null
+        },
+        "checksum_fail_negative": {
+          "exact": {
+            "tp": 0,
+            "fp": 2,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "overlap": {
+            "tp": 0,
+            "fp": 2,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "gold_spans": 0,
+          "hidden_recall": null,
+          "touched_recall": null,
+          "cases_with_pii": 0,
+          "cases_fully_hidden": null,
+          "decoys": 93,
+          "decoy_flag_rate": 0.0215,
+          "negative_cases": 70,
+          "negative_flag_rate": 0.0286
+        },
+        "near_miss_negative": {
+          "exact": {
+            "tp": 0,
+            "fp": 5,
+            "fn": 15,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "overlap": {
+            "tp": 0,
+            "fp": 5,
+            "fn": 15,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "gold_spans": 15,
+          "hidden_recall": 0.0,
+          "touched_recall": 0.0,
+          "cases_with_pii": 15,
+          "cases_fully_hidden": 0.0,
+          "decoys": 95,
+          "decoy_flag_rate": 0.0526,
+          "negative_cases": 55,
+          "negative_flag_rate": 0.0909
+        },
+        "upi_handles": {
+          "exact": {
+            "tp": 77,
+            "fp": 0,
+            "fn": 7,
+            "precision": 1.0,
+            "recall": 0.9167,
+            "f1": 0.9565
+          },
+          "overlap": {
+            "tp": 77,
+            "fp": 0,
+            "fn": 7,
+            "precision": 1.0,
+            "recall": 0.9167,
+            "f1": 0.9565
+          },
+          "gold_spans": 84,
+          "hidden_recall": 0.9167,
+          "touched_recall": 0.9167,
+          "cases_with_pii": 70,
+          "cases_fully_hidden": 0.9,
+          "decoys": 0,
+          "decoy_flag_rate": null,
+          "negative_cases": 0,
+          "negative_flag_rate": null
+        },
+        "ifsc_bank": {
+          "exact": {
+            "tp": 116,
+            "fp": 0,
+            "fn": 24,
+            "precision": 1.0,
+            "recall": 0.8286,
+            "f1": 0.9062
+          },
+          "overlap": {
+            "tp": 116,
+            "fp": 0,
+            "fn": 24,
+            "precision": 1.0,
+            "recall": 0.8286,
+            "f1": 0.9062
+          },
+          "gold_spans": 140,
+          "hidden_recall": 0.8286,
+          "touched_recall": 0.8286,
+          "cases_with_pii": 70,
+          "cases_fully_hidden": 0.6571,
+          "decoys": 0,
+          "decoy_flag_rate": null,
+          "negative_cases": 0,
+          "negative_flag_rate": null
+        },
+        "mixed_paragraph": {
+          "exact": {
+            "tp": 160,
+            "fp": 2,
+            "fn": 146,
+            "precision": 0.9877,
+            "recall": 0.5229,
+            "f1": 0.6838
+          },
+          "overlap": {
+            "tp": 160,
+            "fp": 2,
+            "fn": 146,
+            "precision": 0.9877,
+            "recall": 0.5229,
+            "f1": 0.6838
+          },
+          "gold_spans": 306,
+          "hidden_recall": 0.5229,
+          "touched_recall": 0.5294,
+          "cases_with_pii": 70,
+          "cases_fully_hidden": 0.1,
+          "decoys": 0,
+          "decoy_flag_rate": null,
+          "negative_cases": 0,
+          "negative_flag_rate": null
+        },
+        "llm_prompt": {
+          "exact": {
+            "tp": 84,
+            "fp": 1,
+            "fn": 70,
+            "precision": 0.9882,
+            "recall": 0.5455,
+            "f1": 0.7029
+          },
+          "overlap": {
+            "tp": 84,
+            "fp": 1,
+            "fn": 70,
+            "precision": 0.9882,
+            "recall": 0.5455,
+            "f1": 0.7029
+          },
+          "gold_spans": 154,
+          "hidden_recall": 0.5455,
+          "touched_recall": 0.5519,
+          "cases_with_pii": 70,
+          "cases_fully_hidden": 0.2,
+          "decoys": 0,
+          "decoy_flag_rate": null,
+          "negative_cases": 0,
+          "negative_flag_rate": null
+        }
+      },
+      "meta": {
+        "cases": 840,
+        "seconds": 0.2,
+        "date": "2026-12-23",
+        "supported": [
+          "AADHAAR",
+          "VID",
+          "PAN",
+          "IFSC",
+          "UPI",
+          "BANK_ACCOUNT",
+          "CARD"
+        ],
+        "min_score": null
+      }
+    },
+    "presidio@0.5": {
+      "overall": {
+        "exact": {
+          "tp": 442,
+          "fp": 39,
+          "fn": 826,
+          "precision": 0.9189,
+          "recall": 0.3486,
+          "f1": 0.5054
+        },
+        "overlap": {
+          "tp": 449,
+          "fp": 32,
+          "fn": 819,
+          "precision": 0.9335,
+          "recall": 0.3541,
+          "f1": 0.5134
+        },
+        "gold_spans": 1268,
+        "hidden_recall": 0.4574,
+        "touched_recall": 0.5568,
+        "cases_with_pii": 715,
+        "cases_fully_hidden": 0.2741,
+        "decoys": 188,
+        "decoy_flag_rate": 0.0691,
+        "negative_cases": 125,
+        "negative_flag_rate": 0.104,
+        "supported_labels": [
+          "AADHAAR",
+          "PAN",
+          "GSTIN",
+          "VOTER_ID",
+          "PASSPORT",
+          "VEHICLE_REG",
+          "EMAIL",
+          "IN_PHONE",
+          "CARD"
+        ],
+        "hidden_recall_supported": 0.6584
+      },
+      "per_label": {
+        "AADHAAR": {
+          "exact": {
+            "tp": 92,
+            "fp": 10,
+            "fn": 32,
+            "precision": 0.902,
+            "recall": 0.7419,
+            "f1": 0.8142
+          },
+          "overlap": {
+            "tp": 92,
+            "fp": 10,
+            "fn": 32,
+            "precision": 0.902,
+            "recall": 0.7419,
+            "f1": 0.8142
+          },
+          "gold_spans": 124,
+          "hidden_recall": 0.7661
+        },
+        "VID": {
+          "exact": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 44,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "overlap": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 44,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "gold_spans": 44,
+          "hidden_recall": 0.2273
+        },
+        "PAN": {
+          "exact": {
+            "tp": 87,
+            "fp": 5,
+            "fn": 17,
+            "precision": 0.9457,
+            "recall": 0.8365,
+            "f1": 0.8878
+          },
+          "overlap": {
+            "tp": 87,
+            "fp": 5,
+            "fn": 17,
+            "precision": 0.9457,
+            "recall": 0.8365,
+            "f1": 0.8878
+          },
+          "gold_spans": 104,
+          "hidden_recall": 0.8462
+        },
+        "GSTIN": {
+          "exact": {
+            "tp": 33,
+            "fp": 11,
+            "fn": 11,
+            "precision": 0.75,
+            "recall": 0.75,
+            "f1": 0.75
+          },
+          "overlap": {
+            "tp": 33,
+            "fp": 11,
+            "fn": 11,
+            "precision": 0.75,
+            "recall": 0.75,
+            "f1": 0.75
+          },
+          "gold_spans": 44,
+          "hidden_recall": 0.75
+        },
+        "UPI": {
+          "exact": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 162,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "overlap": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 162,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "gold_spans": 162,
+          "hidden_recall": 0.2099
+        },
+        "IFSC": {
+          "exact": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 135,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "overlap": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 135,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "gold_spans": 135,
+          "hidden_recall": 0.2074
+        },
+        "BANK_ACCOUNT": {
+          "exact": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 149,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "overlap": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 149,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "gold_spans": 149,
+          "hidden_recall": 0.1879
+        },
+        "IN_PHONE": {
+          "exact": {
+            "tp": 86,
+            "fp": 2,
+            "fn": 93,
+            "precision": 0.9773,
+            "recall": 0.4804,
+            "f1": 0.6442
+          },
+          "overlap": {
+            "tp": 86,
+            "fp": 2,
+            "fn": 93,
+            "precision": 0.9773,
+            "recall": 0.4804,
+            "f1": 0.6442
+          },
+          "gold_spans": 179,
+          "hidden_recall": 0.5922
+        },
+        "PASSPORT": {
+          "exact": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 44,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "overlap": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 44,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "gold_spans": 44,
+          "hidden_recall": 0.0682
+        },
+        "VOTER_ID": {
+          "exact": {
+            "tp": 29,
+            "fp": 0,
+            "fn": 15,
+            "precision": 1.0,
+            "recall": 0.6591,
+            "f1": 0.7945
+          },
+          "overlap": {
+            "tp": 29,
+            "fp": 0,
+            "fn": 15,
+            "precision": 1.0,
+            "recall": 0.6591,
+            "f1": 0.7945
+          },
+          "gold_spans": 44,
+          "hidden_recall": 0.7045
+        },
+        "DRIVING_LICENCE": {
+          "exact": {
+            "tp": 0,
+            "fp": 5,
+            "fn": 49,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "overlap": {
+            "tp": 4,
+            "fp": 1,
+            "fn": 45,
+            "precision": 0.8,
+            "recall": 0.0816,
+            "f1": 0.1481
+          },
+          "gold_spans": 49,
+          "hidden_recall": 0.0
+        },
+        "VEHICLE_REG": {
+          "exact": {
+            "tp": 8,
+            "fp": 0,
+            "fn": 41,
+            "precision": 1.0,
+            "recall": 0.1633,
+            "f1": 0.2807
+          },
+          "overlap": {
+            "tp": 8,
+            "fp": 0,
+            "fn": 41,
+            "precision": 1.0,
+            "recall": 0.1633,
+            "f1": 0.2807
+          },
+          "gold_spans": 49,
+          "hidden_recall": 0.2449
+        },
+        "EMAIL": {
+          "exact": {
+            "tp": 76,
+            "fp": 3,
+            "fn": 10,
+            "precision": 0.962,
+            "recall": 0.8837,
+            "f1": 0.9212
+          },
+          "overlap": {
+            "tp": 79,
+            "fp": 0,
+            "fn": 7,
+            "precision": 1.0,
+            "recall": 0.9186,
+            "f1": 0.9576
+          },
+          "gold_spans": 86,
+          "hidden_recall": 0.8837
+        },
+        "CARD": {
+          "exact": {
+            "tp": 31,
+            "fp": 3,
+            "fn": 24,
+            "precision": 0.9118,
+            "recall": 0.5636,
+            "f1": 0.6966
+          },
+          "overlap": {
+            "tp": 31,
+            "fp": 3,
+            "fn": 24,
+            "precision": 0.9118,
+            "recall": 0.5636,
+            "f1": 0.6966
+          },
+          "gold_spans": 55,
+          "hidden_recall": 0.6545
+        }
+      },
+      "per_category": {
+        "clean_en": {
+          "exact": {
+            "tp": 84,
+            "fp": 2,
+            "fn": 48,
+            "precision": 0.9767,
+            "recall": 0.6364,
+            "f1": 0.7706
+          },
+          "overlap": {
+            "tp": 84,
+            "fp": 2,
+            "fn": 48,
+            "precision": 0.9767,
+            "recall": 0.6364,
+            "f1": 0.7706
+          },
+          "gold_spans": 132,
+          "hidden_recall": 0.6818,
+          "touched_recall": 0.7576,
+          "cases_with_pii": 70,
+          "cases_fully_hidden": 0.5143,
+          "decoys": 0,
+          "decoy_flag_rate": null,
+          "negative_cases": 0,
+          "negative_flag_rate": null
+        },
+        "hinglish_chat": {
+          "exact": {
+            "tp": 34,
+            "fp": 1,
+            "fn": 46,
+            "precision": 0.9714,
+            "recall": 0.425,
+            "f1": 0.5913
+          },
+          "overlap": {
+            "tp": 34,
+            "fp": 1,
+            "fn": 46,
+            "precision": 0.9714,
+            "recall": 0.425,
+            "f1": 0.5913
+          },
+          "gold_spans": 80,
+          "hidden_recall": 0.6,
+          "touched_recall": 0.7,
+          "cases_with_pii": 70,
+          "cases_fully_hidden": 0.5857,
+          "decoys": 0,
+          "decoy_flag_rate": null,
+          "negative_cases": 0,
+          "negative_flag_rate": null
+        },
+        "indic_script": {
+          "exact": {
+            "tp": 48,
+            "fp": 0,
+            "fn": 62,
+            "precision": 1.0,
+            "recall": 0.4364,
+            "f1": 0.6076
+          },
+          "overlap": {
+            "tp": 48,
+            "fp": 0,
+            "fn": 62,
+            "precision": 1.0,
+            "recall": 0.4364,
+            "f1": 0.6076
+          },
+          "gold_spans": 110,
+          "hidden_recall": 0.5273,
+          "touched_recall": 0.6091,
+          "cases_with_pii": 70,
+          "cases_fully_hidden": 0.3286,
+          "decoys": 0,
+          "decoy_flag_rate": null,
+          "negative_cases": 0,
+          "negative_flag_rate": null
+        },
+        "devanagari_digits": {
+          "exact": {
+            "tp": 7,
+            "fp": 0,
+            "fn": 77,
+            "precision": 1.0,
+            "recall": 0.0833,
+            "f1": 0.1538
+          },
+          "overlap": {
+            "tp": 7,
+            "fp": 0,
+            "fn": 77,
+            "precision": 1.0,
+            "recall": 0.0833,
+            "f1": 0.1538
+          },
+          "gold_spans": 84,
+          "hidden_recall": 0.2619,
+          "touched_recall": 0.3571,
+          "cases_with_pii": 70,
+          "cases_fully_hidden": 0.2571,
+          "decoys": 0,
+          "decoy_flag_rate": null,
+          "negative_cases": 0,
+          "negative_flag_rate": null
+        },
+        "ocr_noise": {
+          "exact": {
+            "tp": 1,
+            "fp": 8,
+            "fn": 87,
+            "precision": 0.1111,
+            "recall": 0.0114,
+            "f1": 0.0206
+          },
+          "overlap": {
+            "tp": 8,
+            "fp": 1,
+            "fn": 80,
+            "precision": 0.8889,
+            "recall": 0.0909,
+            "f1": 0.1649
+          },
+          "gold_spans": 88,
+          "hidden_recall": 0.0114,
+          "touched_recall": 0.2614,
+          "cases_with_pii": 70,
+          "cases_fully_hidden": 0.0,
+          "decoys": 0,
+          "decoy_flag_rate": null,
+          "negative_cases": 0,
+          "negative_flag_rate": null
+        },
+        "split_format": {
+          "exact": {
+            "tp": 5,
+            "fp": 8,
+            "fn": 70,
+            "precision": 0.3846,
+            "recall": 0.0667,
+            "f1": 0.1136
+          },
+          "overlap": {
+            "tp": 5,
+            "fp": 8,
+            "fn": 70,
+            "precision": 0.3846,
+            "recall": 0.0667,
+            "f1": 0.1136
+          },
+          "gold_spans": 75,
+          "hidden_recall": 0.1733,
+          "touched_recall": 0.56,
+          "cases_with_pii": 70,
+          "cases_fully_hidden": 0.1714,
+          "decoys": 0,
+          "decoy_flag_rate": null,
+          "negative_cases": 0,
+          "negative_flag_rate": null
+        },
+        "checksum_fail_negative": {
+          "exact": {
+            "tp": 0,
+            "fp": 13,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "overlap": {
+            "tp": 0,
+            "fp": 13,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "gold_spans": 0,
+          "hidden_recall": null,
+          "touched_recall": null,
+          "cases_with_pii": 0,
+          "cases_fully_hidden": null,
+          "decoys": 93,
+          "decoy_flag_rate": 0.1398,
+          "negative_cases": 70,
+          "negative_flag_rate": 0.1857
+        },
+        "near_miss_negative": {
+          "exact": {
+            "tp": 15,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "overlap": {
+            "tp": 15,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "gold_spans": 15,
+          "hidden_recall": 1.0,
+          "touched_recall": 1.0,
+          "cases_with_pii": 15,
+          "cases_fully_hidden": 1.0,
+          "decoys": 95,
+          "decoy_flag_rate": 0.0,
+          "negative_cases": 55,
+          "negative_flag_rate": 0.0
+        },
+        "upi_handles": {
+          "exact": {
+            "tp": 7,
+            "fp": 0,
+            "fn": 77,
+            "precision": 1.0,
+            "recall": 0.0833,
+            "f1": 0.1538
+          },
+          "overlap": {
+            "tp": 7,
+            "fp": 0,
+            "fn": 77,
+            "precision": 1.0,
+            "recall": 0.0833,
+            "f1": 0.1538
+          },
+          "gold_spans": 84,
+          "hidden_recall": 0.2262,
+          "touched_recall": 0.3452,
+          "cases_with_pii": 70,
+          "cases_fully_hidden": 0.1286,
+          "decoys": 0,
+          "decoy_flag_rate": null,
+          "negative_cases": 0,
+          "negative_flag_rate": null
+        },
+        "ifsc_bank": {
+          "exact": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 140,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "overlap": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 140,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "gold_spans": 140,
+          "hidden_recall": 0.1786,
+          "touched_recall": 0.2357,
+          "cases_with_pii": 70,
+          "cases_fully_hidden": 0.0286,
+          "decoys": 0,
+          "decoy_flag_rate": null,
+          "negative_cases": 0,
+          "negative_flag_rate": null
+        },
+        "mixed_paragraph": {
+          "exact": {
+            "tp": 164,
+            "fp": 4,
+            "fn": 142,
+            "precision": 0.9762,
+            "recall": 0.5359,
+            "f1": 0.692
+          },
+          "overlap": {
+            "tp": 164,
+            "fp": 4,
+            "fn": 142,
+            "precision": 0.9762,
+            "recall": 0.5359,
+            "f1": 0.692
+          },
+          "gold_spans": 306,
+          "hidden_recall": 0.6373,
+          "touched_recall": 0.683,
+          "cases_with_pii": 70,
+          "cases_fully_hidden": 0.1857,
+          "decoys": 0,
+          "decoy_flag_rate": null,
+          "negative_cases": 0,
+          "negative_flag_rate": null
+        },
+        "llm_prompt": {
+          "exact": {
+            "tp": 77,
+            "fp": 3,
+            "fn": 77,
+            "precision": 0.9625,
+            "recall": 0.5,
+            "f1": 0.6581
+          },
+          "overlap": {
+            "tp": 77,
+            "fp": 3,
+            "fn": 77,
+            "precision": 0.9625,
+            "recall": 0.5,
+            "f1": 0.6581
+          },
+          "gold_spans": 154,
+          "hidden_recall": 0.6104,
+          "touched_recall": 0.6623,
+          "cases_with_pii": 70,
+          "cases_fully_hidden": 0.3857,
+          "decoys": 0,
+          "decoy_flag_rate": null,
+          "negative_cases": 0,
+          "negative_flag_rate": null
+        }
+      },
+      "meta": {
+        "cases": 840,
+        "seconds": 15.4,
+        "date": "2026-12-23",
+        "supported": [
+          "AADHAAR",
+          "PAN",
+          "GSTIN",
+          "VOTER_ID",
+          "PASSPORT",
+          "VEHICLE_REG",
+          "EMAIL",
+          "IN_PHONE",
+          "CARD"
+        ],
+        "min_score": 0.5
+      }
+    }
+  }
+}

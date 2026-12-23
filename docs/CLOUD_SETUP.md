@@ -45,8 +45,9 @@ Note: DetectPiiEntities supports only English and Spanish. We send every case as
    ```
 6. Confirm the India infoType names still exist (lists types, inspects no content):
    `.venv/bin/python -m bench.adapters.google_dlp`. If any name is reported missing, edit `INFO_TYPES` in
-   `bench/adapters/google_dlp.py`. I could not confirm `INDIA_PASSPORT` and `INDIA_GST_INDIVIDUAL` from the docs
-   on 2026-12-23; the API returns an error for an unknown name, so this check matters.
+   `bench/adapters/google_dlp.py`. The infoTypes reference listed INDIA_AADHAAR_INDIVIDUAL, INDIA_GST_INDIVIDUAL,
+   INDIA_PAN_INDIVIDUAL and INDIA_PASSPORT on 2026-12-23. The API returns an error for an unknown name, so run
+   this check anyway.
 
 ## Azure AI Language (PII)
 
@@ -59,7 +60,10 @@ Note: DetectPiiEntities supports only English and Spanish. We send every case as
    export AZURE_LANGUAGE_KEY=...
    ```
 
-Note: Azure's India categories (PAN, Aadhaar) are mapped by keyword (`permanentaccount`,
+Price: Azure's public page hides the PII rate; the $1 per 1,000 records used by `bench.cost` is UNVERIFIED.
+Check the Azure pricing calculator for your region.
+
+Note: Azure's India categories (`INPermanentAccount`, `INUniqueIdentificationNumber`) are mapped by keyword (`permanentaccount`,
 `uniqueidentification`), so small renames on Azure's side still map. Check the first run's raw labels in
 `results/predictions/azure-language.jsonl`.
 

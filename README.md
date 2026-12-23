@@ -60,8 +60,9 @@ against fake clients, but not run. They skip unless credentials are set and `--y
 dry run: `python -m bench.cost`. Setup steps: [docs/CLOUD_SETUP.md](docs/CLOUD_SETUP.md).
 
 Estimated cost for one pass over the dataset (prices read 2026-12-23, estimates only): AWS about $0.25
-(2,520 units at $0.0001), Google about $0.0002 (63 KB at $3/GB), Azure about $0.84 (840 records at $1 per 1,000,
-rate not confirmed). Each fits inside the provider's free tier.
+(2,520 units at $0.0001, 3-unit minimum per request), Google about $0.0024 (840 requests at the 1 KB minimum,
+$3/GiB), Azure about $0.84 (840 records at $1 per 1,000; Azure's price is UNVERIFIED, the page hides it). Each
+fits inside the provider's free tier.
 Sources: [AWS](https://aws.amazon.com/comprehend/pricing/),
 [Google](https://cloud.google.com/sensitive-data-protection/pricing),
 [Azure](https://azure.microsoft.com/en-us/pricing/details/cognitive-services/language-service/).

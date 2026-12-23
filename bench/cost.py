@@ -19,10 +19,12 @@ from .run import load_cases
 AWS_PER_UNIT = 0.0001
 AWS_MIN_UNITS = 3
 AWS_FREE_UNITS = 50_000  # free tier: 50K units per API per month (first 12 months for new accounts)
-# Google: content inspection, first 1 GB per month free, then $3.00 per GB.
+# Google: content inspection, first 1 GiB per month free, then $3.00 per GiB, 1 KB minimum per request.
 GCP_PER_GB = 3.00
 GCP_FREE_GB = 1.0
-# Azure: PII detection, 1 text record = up to 1,000 characters, 5,000 records free per month (F0).
+GCP_MIN_BYTES = 1024
+# Azure: PII detection, 1 text record = up to 1,000 characters, 5,000 records free per month (F0; whether PII
+# shares that allowance is unclear on the page).
 # The Standard price per 1,000 records is shown masked on the public page; $1.00 is the long-standing list price
 # and is UNVERIFIED here. Use the Azure pricing calculator for your region.
 AZURE_PER_1000 = 1.00
@@ -32,9 +34,9 @@ AZURE_FREE_RECORDS = 5_000
 def estimate(texts: list[str], runs: int = 1) -> dict:
     chars = [len(t) for t in texts]
     aws_units = sum(max(AWS_MIN_UNITS, math.ceil(c / 100)) for c in chars) * runs
-    gcp_bytes = sum(len(t.encode("utf-8")) for t in texts) * runs
+    gcp_bytes = sum(max(GCP_MIN_BYTES, len(t.encode("utf-8"))) for t in texts) * runs
     az_records = sum(max(1, math.ceil(c / 1000)) for c in chars) * runs
-    gcp_gb = gcp_bytes / 1e9
+    gcp_gb = gcp_bytes / 2**30
     return {
         "requests": len(texts) * runs,
         "aws": {"units": aws_units, "list_usd": round(aws_units * AWS_PER_UNIT, 4),
@@ -54,7 +56,7 @@ def main():
     e = estimate(texts, a.runs)
     print(f"ESTIMATE for {e['requests']} requests ({len(texts)} cases x {a.runs} run(s)); prices as of 2026-12-23")
     print(f"  AWS Comprehend  {e['aws']['units']:>8} units    list ${e['aws']['list_usd']:.2f}   after free tier ${e['aws']['after_free_tier_usd']:.2f}")
-    print(f"  Google DLP      {e['google']['bytes']:>8} bytes    list ${e['google']['list_usd']:.4f}  after free tier ${e['google']['after_free_tier_usd']:.2f}")
+    print(f"  Google DLP      {e['google']['bytes']:>8} billable bytes   list ${e['google']['list_usd']:.4f}  after free tier ${e['google']['after_free_tier_usd']:.2f}")
     print(f"  Azure Language  {e['azure']['text_records']:>8} records  list ${e['azure']['list_usd']:.2f}   after free tier ${e['azure']['after_free_tier_usd']:.2f}  (Azure rate unverified)")
 
 

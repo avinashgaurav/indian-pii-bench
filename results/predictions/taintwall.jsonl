@@ -140,14 +140,14 @@
 {"id": "hinglish_chat-069", "spans": []}
 {"id": "indic_script-000", "spans": [{"start": 15, "end": 29, "label": "AADHAAR", "raw_label": "aadhaar", "score": null}, {"start": 40, "end": 50, "label": "PAN", "raw_label": "pan", "score": null}]}
 {"id": "indic_script-001", "spans": [{"start": 6, "end": 24, "label": "UPI", "raw_label": "upi", "score": null}]}
-{"id": "indic_script-002", "spans": [{"start": 39, "end": 50, "label": "IFSC", "raw_label": "ifsc", "score": null}]}
+{"id": "indic_script-002", "spans": [{"start": 12, "end": 24, "label": "BANK_ACCOUNT", "raw_label": "account", "score": null}, {"start": 39, "end": 50, "label": "IFSC", "raw_label": "ifsc", "score": null}]}
 {"id": "indic_script-003", "spans": []}
 {"id": "indic_script-004", "spans": []}
 {"id": "indic_script-005", "spans": []}
 {"id": "indic_script-006", "spans": []}
 {"id": "indic_script-007", "spans": []}
 {"id": "indic_script-008", "spans": []}
-{"id": "indic_script-009", "spans": []}
+{"id": "indic_script-009", "spans": [{"start": 18, "end": 30, "label": "AADHAAR", "raw_label": "aadhaar", "score": null}]}
 {"id": "indic_script-010", "spans": [{"start": 14, "end": 28, "label": "AADHAAR", "raw_label": "aadhaar", "score": null}]}
 {"id": "indic_script-011", "spans": [{"start": 17, "end": 27, "label": "PAN", "raw_label": "pan", "score": null}]}
 {"id": "indic_script-012", "spans": []}
@@ -158,7 +158,7 @@
 {"id": "indic_script-017", "spans": []}
 {"id": "indic_script-018", "spans": [{"start": 15, "end": 29, "label": "AADHAAR", "raw_label": "aadhaar", "score": null}, {"start": 40, "end": 50, "label": "PAN", "raw_label": "pan", "score": null}]}
 {"id": "indic_script-019", "spans": [{"start": 6, "end": 23, "label": "UPI", "raw_label": "upi", "score": null}]}
-{"id": "indic_script-020", "spans": [{"start": 43, "end": 54, "label": "IFSC", "raw_label": "ifsc", "score": null}]}
+{"id": "indic_script-020", "spans": [{"start": 12, "end": 28, "label": "BANK_ACCOUNT", "raw_label": "account", "score": null}, {"start": 43, "end": 54, "label": "IFSC", "raw_label": "ifsc", "score": null}]}
 {"id": "indic_script-021", "spans": []}
 {"id": "indic_script-022", "spans": []}
 {"id": "indic_script-023", "spans": []}
@@ -176,7 +176,7 @@
 {"id": "indic_script-035", "spans": []}
 {"id": "indic_script-036", "spans": [{"start": 15, "end": 29, "label": "AADHAAR", "raw_label": "aadhaar", "score": null}, {"start": 40, "end": 50, "label": "PAN", "raw_label": "pan", "score": null}]}
 {"id": "indic_script-037", "spans": [{"start": 6, "end": 18, "label": "UPI", "raw_label": "upi", "score": null}]}
-{"id": "indic_script-038", "spans": [{"start": 36, "end": 47, "label": "IFSC", "raw_label": "ifsc", "score": null}]}
+{"id": "indic_script-038", "spans": [{"start": 12, "end": 21, "label": "BANK_ACCOUNT", "raw_label": "account", "score": null}, {"start": 36, "end": 47, "label": "IFSC", "raw_label": "ifsc", "score": null}]}
 {"id": "indic_script-039", "spans": []}
 {"id": "indic_script-040", "spans": []}
 {"id": "indic_script-041", "spans": []}
@@ -194,90 +194,90 @@
 {"id": "indic_script-053", "spans": []}
 {"id": "indic_script-054", "spans": [{"start": 15, "end": 29, "label": "AADHAAR", "raw_label": "aadhaar", "score": null}, {"start": 40, "end": 50, "label": "PAN", "raw_label": "pan", "score": null}]}
 {"id": "indic_script-055", "spans": [{"start": 6, "end": 23, "label": "UPI", "raw_label": "upi", "score": null}]}
-{"id": "indic_script-056", "spans": [{"start": 39, "end": 50, "label": "IFSC", "raw_label": "ifsc", "score": null}]}
+{"id": "indic_script-056", "spans": [{"start": 12, "end": 24, "label": "BANK_ACCOUNT", "raw_label": "account", "score": null}, {"start": 39, "end": 50, "label": "IFSC", "raw_label": "ifsc", "score": null}]}
 {"id": "indic_script-057", "spans": []}
 {"id": "indic_script-058", "spans": []}
 {"id": "indic_script-059", "spans": []}
 {"id": "indic_script-060", "spans": []}
 {"id": "indic_script-061", "spans": []}
 {"id": "indic_script-062", "spans": []}
-{"id": "indic_script-063", "spans": []}
+{"id": "indic_script-063", "spans": [{"start": 18, "end": 30, "label": "AADHAAR", "raw_label": "aadhaar", "score": null}]}
 {"id": "indic_script-064", "spans": []}
 {"id": "indic_script-065", "spans": [{"start": 17, "end": 27, "label": "PAN", "raw_label": "pan", "score": null}]}
 {"id": "indic_script-066", "spans": []}
 {"id": "indic_script-067", "spans": [{"start": 15, "end": 29, "label": "AADHAAR", "raw_label": "aadhaar", "score": null}, {"start": 41, "end": 60, "label": "UPI", "raw_label": "upi", "score": null}]}
 {"id": "indic_script-068", "spans": [{"start": 18, "end": 32, "label": "AADHAAR", "raw_label": "aadhaar", "score": null}]}
 {"id": "indic_script-069", "spans": []}
-{"id": "devanagari_digits-000", "spans": []}
+{"id": "devanagari_digits-000", "spans": [{"start": 15, "end": 27, "label": "AADHAAR", "raw_label": "aadhaar", "score": null}]}
 {"id": "devanagari_digits-001", "spans": []}
-{"id": "devanagari_digits-002", "spans": []}
+{"id": "devanagari_digits-002", "spans": [{"start": 12, "end": 28, "label": "BANK_ACCOUNT", "raw_label": "account", "score": null}]}
 {"id": "devanagari_digits-003", "spans": []}
-{"id": "devanagari_digits-004", "spans": []}
+{"id": "devanagari_digits-004", "spans": [{"start": 13, "end": 29, "label": "CARD", "raw_label": "card", "score": null}]}
 {"id": "devanagari_digits-005", "spans": []}
-{"id": "devanagari_digits-006", "spans": []}
+{"id": "devanagari_digits-006", "spans": [{"start": 6, "end": 18, "label": "AADHAAR", "raw_label": "aadhaar", "score": null}]}
 {"id": "devanagari_digits-007", "spans": []}
-{"id": "devanagari_digits-008", "spans": []}
-{"id": "devanagari_digits-009", "spans": []}
-{"id": "devanagari_digits-010", "spans": []}
+{"id": "devanagari_digits-008", "spans": [{"start": 18, "end": 32, "label": "AADHAAR", "raw_label": "aadhaar", "score": null}]}
+{"id": "devanagari_digits-009", "spans": [{"start": 10, "end": 26, "label": "BANK_ACCOUNT", "raw_label": "account", "score": null}]}
+{"id": "devanagari_digits-010", "spans": [{"start": 15, "end": 29, "label": "AADHAAR", "raw_label": "aadhaar", "score": null}]}
 {"id": "devanagari_digits-011", "spans": []}
-{"id": "devanagari_digits-012", "spans": []}
+{"id": "devanagari_digits-012", "spans": [{"start": 12, "end": 25, "label": "BANK_ACCOUNT", "raw_label": "account", "score": null}]}
 {"id": "devanagari_digits-013", "spans": []}
-{"id": "devanagari_digits-014", "spans": []}
+{"id": "devanagari_digits-014", "spans": [{"start": 13, "end": 32, "label": "CARD", "raw_label": "card", "score": null}]}
 {"id": "devanagari_digits-015", "spans": []}
-{"id": "devanagari_digits-016", "spans": []}
+{"id": "devanagari_digits-016", "spans": [{"start": 6, "end": 20, "label": "AADHAAR", "raw_label": "aadhaar", "score": null}]}
 {"id": "devanagari_digits-017", "spans": []}
-{"id": "devanagari_digits-018", "spans": []}
-{"id": "devanagari_digits-019", "spans": []}
-{"id": "devanagari_digits-020", "spans": []}
+{"id": "devanagari_digits-018", "spans": [{"start": 18, "end": 30, "label": "AADHAAR", "raw_label": "aadhaar", "score": null}]}
+{"id": "devanagari_digits-019", "spans": [{"start": 10, "end": 22, "label": "BANK_ACCOUNT", "raw_label": "account", "score": null}]}
+{"id": "devanagari_digits-020", "spans": [{"start": 15, "end": 29, "label": "AADHAAR", "raw_label": "aadhaar", "score": null}]}
 {"id": "devanagari_digits-021", "spans": []}
 {"id": "devanagari_digits-022", "spans": []}
-{"id": "devanagari_digits-023", "spans": []}
-{"id": "devanagari_digits-024", "spans": []}
+{"id": "devanagari_digits-023", "spans": [{"start": 13, "end": 29, "label": "CARD", "raw_label": "card", "score": null}]}
+{"id": "devanagari_digits-024", "spans": [{"start": 13, "end": 30, "label": "CARD", "raw_label": "card", "score": null}]}
 {"id": "devanagari_digits-025", "spans": []}
-{"id": "devanagari_digits-026", "spans": []}
+{"id": "devanagari_digits-026", "spans": [{"start": 6, "end": 20, "label": "AADHAAR", "raw_label": "aadhaar", "score": null}]}
 {"id": "devanagari_digits-027", "spans": []}
-{"id": "devanagari_digits-028", "spans": []}
-{"id": "devanagari_digits-029", "spans": []}
-{"id": "devanagari_digits-030", "spans": []}
+{"id": "devanagari_digits-028", "spans": [{"start": 18, "end": 30, "label": "AADHAAR", "raw_label": "aadhaar", "score": null}]}
+{"id": "devanagari_digits-029", "spans": [{"start": 10, "end": 22, "label": "BANK_ACCOUNT", "raw_label": "account", "score": null}]}
+{"id": "devanagari_digits-030", "spans": [{"start": 15, "end": 29, "label": "AADHAAR", "raw_label": "aadhaar", "score": null}]}
 {"id": "devanagari_digits-031", "spans": []}
 {"id": "devanagari_digits-032", "spans": []}
 {"id": "devanagari_digits-033", "spans": []}
-{"id": "devanagari_digits-034", "spans": []}
+{"id": "devanagari_digits-034", "spans": [{"start": 13, "end": 32, "label": "CARD", "raw_label": "card", "score": null}]}
 {"id": "devanagari_digits-035", "spans": []}
-{"id": "devanagari_digits-036", "spans": []}
+{"id": "devanagari_digits-036", "spans": [{"start": 6, "end": 20, "label": "AADHAAR", "raw_label": "aadhaar", "score": null}]}
 {"id": "devanagari_digits-037", "spans": []}
-{"id": "devanagari_digits-038", "spans": []}
-{"id": "devanagari_digits-039", "spans": []}
-{"id": "devanagari_digits-040", "spans": []}
+{"id": "devanagari_digits-038", "spans": [{"start": 18, "end": 32, "label": "AADHAAR", "raw_label": "aadhaar", "score": null}]}
+{"id": "devanagari_digits-039", "spans": [{"start": 10, "end": 22, "label": "BANK_ACCOUNT", "raw_label": "account", "score": null}]}
+{"id": "devanagari_digits-040", "spans": [{"start": 15, "end": 27, "label": "AADHAAR", "raw_label": "aadhaar", "score": null}]}
 {"id": "devanagari_digits-041", "spans": []}
-{"id": "devanagari_digits-042", "spans": []}
+{"id": "devanagari_digits-042", "spans": [{"start": 12, "end": 22, "label": "BANK_ACCOUNT", "raw_label": "account", "score": null}]}
 {"id": "devanagari_digits-043", "spans": []}
-{"id": "devanagari_digits-044", "spans": []}
+{"id": "devanagari_digits-044", "spans": [{"start": 13, "end": 32, "label": "CARD", "raw_label": "card", "score": null}]}
 {"id": "devanagari_digits-045", "spans": []}
-{"id": "devanagari_digits-046", "spans": []}
+{"id": "devanagari_digits-046", "spans": [{"start": 6, "end": 18, "label": "AADHAAR", "raw_label": "aadhaar", "score": null}]}
 {"id": "devanagari_digits-047", "spans": []}
-{"id": "devanagari_digits-048", "spans": []}
+{"id": "devanagari_digits-048", "spans": [{"start": 18, "end": 32, "label": "AADHAAR", "raw_label": "aadhaar", "score": null}]}
 {"id": "devanagari_digits-049", "spans": []}
-{"id": "devanagari_digits-050", "spans": []}
+{"id": "devanagari_digits-050", "spans": [{"start": 15, "end": 29, "label": "AADHAAR", "raw_label": "aadhaar", "score": null}]}
 {"id": "devanagari_digits-051", "spans": []}
-{"id": "devanagari_digits-052", "spans": []}
+{"id": "devanagari_digits-052", "spans": [{"start": 12, "end": 27, "label": "BANK_ACCOUNT", "raw_label": "account", "score": null}]}
 {"id": "devanagari_digits-053", "spans": []}
-{"id": "devanagari_digits-054", "spans": []}
+{"id": "devanagari_digits-054", "spans": [{"start": 13, "end": 29, "label": "CARD", "raw_label": "card", "score": null}]}
 {"id": "devanagari_digits-055", "spans": []}
-{"id": "devanagari_digits-056", "spans": []}
+{"id": "devanagari_digits-056", "spans": [{"start": 6, "end": 18, "label": "AADHAAR", "raw_label": "aadhaar", "score": null}]}
 {"id": "devanagari_digits-057", "spans": []}
-{"id": "devanagari_digits-058", "spans": []}
-{"id": "devanagari_digits-059", "spans": []}
-{"id": "devanagari_digits-060", "spans": []}
+{"id": "devanagari_digits-058", "spans": [{"start": 18, "end": 32, "label": "AADHAAR", "raw_label": "aadhaar", "score": null}]}
+{"id": "devanagari_digits-059", "spans": [{"start": 10, "end": 22, "label": "BANK_ACCOUNT", "raw_label": "account", "score": null}]}
+{"id": "devanagari_digits-060", "spans": [{"start": 15, "end": 29, "label": "AADHAAR", "raw_label": "aadhaar", "score": null}]}
 {"id": "devanagari_digits-061", "spans": []}
-{"id": "devanagari_digits-062", "spans": []}
+{"id": "devanagari_digits-062", "spans": [{"start": 12, "end": 30, "label": "BANK_ACCOUNT", "raw_label": "account", "score": null}]}
 {"id": "devanagari_digits-063", "spans": []}
-{"id": "devanagari_digits-064", "spans": []}
+{"id": "devanagari_digits-064", "spans": [{"start": 13, "end": 30, "label": "CARD", "raw_label": "card", "score": null}]}
 {"id": "devanagari_digits-065", "spans": []}
-{"id": "devanagari_digits-066", "spans": []}
+{"id": "devanagari_digits-066", "spans": [{"start": 6, "end": 20, "label": "AADHAAR", "raw_label": "aadhaar", "score": null}]}
 {"id": "devanagari_digits-067", "spans": []}
-{"id": "devanagari_digits-068", "spans": []}
-{"id": "devanagari_digits-069", "spans": []}
+{"id": "devanagari_digits-068", "spans": [{"start": 18, "end": 32, "label": "AADHAAR", "raw_label": "aadhaar", "score": null}]}
+{"id": "devanagari_digits-069", "spans": [{"start": 10, "end": 24, "label": "BANK_ACCOUNT", "raw_label": "account", "score": null}]}
 {"id": "ocr_noise-000", "spans": []}
 {"id": "ocr_noise-001", "spans": []}
 {"id": "ocr_noise-002", "spans": []}
@@ -745,7 +745,7 @@
 {"id": "mixed_paragraph-044", "spans": [{"start": 50, "end": 62, "label": "AADHAAR", "raw_label": "aadhaar", "score": null}]}
 {"id": "mixed_paragraph-045", "spans": [{"start": 21, "end": 31, "label": "PAN", "raw_label": "pan", "score": null}, {"start": 41, "end": 55, "label": "AADHAAR", "raw_label": "aadhaar", "score": null}, {"start": 61, "end": 76, "label": "UPI", "raw_label": "upi", "score": null}]}
 {"id": "mixed_paragraph-046", "spans": [{"start": 31, "end": 41, "label": "PAN", "raw_label": "pan", "score": null}, {"start": 47, "end": 63, "label": "VID", "raw_label": "vid", "score": null}, {"start": 69, "end": 81, "label": "BANK_ACCOUNT", "raw_label": "account", "score": null}, {"start": 88, "end": 99, "label": "IFSC", "raw_label": "ifsc", "score": null}, {"start": 106, "end": 125, "label": "CARD", "raw_label": "card", "score": null}]}
-{"id": "mixed_paragraph-047", "spans": [{"start": 43, "end": 53, "label": "PAN", "raw_label": "pan", "score": null}, {"start": 84, "end": 107, "label": "UPI", "raw_label": "upi", "score": null}]}
+{"id": "mixed_paragraph-047", "spans": [{"start": 24, "end": 36, "label": "AADHAAR", "raw_label": "aadhaar", "score": null}, {"start": 43, "end": 53, "label": "PAN", "raw_label": "pan", "score": null}, {"start": 84, "end": 107, "label": "UPI", "raw_label": "upi", "score": null}]}
 {"id": "mixed_paragraph-048", "spans": [{"start": 35, "end": 45, "label": "PAN", "raw_label": "pan", "score": null}, {"start": 55, "end": 67, "label": "AADHAAR", "raw_label": "aadhaar", "score": null}, {"start": 151, "end": 162, "label": "IFSC", "raw_label": "ifsc", "score": null}, {"start": 184, "end": 198, "label": "UPI", "raw_label": "upi", "score": null}]}
 {"id": "mixed_paragraph-049", "spans": [{"start": 83, "end": 96, "label": "UPI", "raw_label": "upi", "score": null}, {"start": 116, "end": 127, "label": "IFSC", "raw_label": "ifsc", "score": null}]}
 {"id": "mixed_paragraph-050", "spans": [{"start": 70, "end": 83, "label": "CARD", "raw_label": "card", "score": null}]}
@@ -753,7 +753,7 @@
 {"id": "mixed_paragraph-052", "spans": [{"start": 50, "end": 64, "label": "AADHAAR", "raw_label": "aadhaar", "score": null}]}
 {"id": "mixed_paragraph-053", "spans": [{"start": 21, "end": 31, "label": "PAN", "raw_label": "pan", "score": null}, {"start": 41, "end": 55, "label": "AADHAAR", "raw_label": "aadhaar", "score": null}, {"start": 61, "end": 83, "label": "UPI", "raw_label": "upi", "score": null}]}
 {"id": "mixed_paragraph-054", "spans": [{"start": 29, "end": 39, "label": "PAN", "raw_label": "pan", "score": null}, {"start": 45, "end": 64, "label": "VID", "raw_label": "vid", "score": null}, {"start": 93, "end": 104, "label": "IFSC", "raw_label": "ifsc", "score": null}, {"start": 111, "end": 127, "label": "CARD", "raw_label": "card", "score": null}]}
-{"id": "mixed_paragraph-055", "spans": [{"start": 44, "end": 54, "label": "PAN", "raw_label": "pan", "score": null}, {"start": 85, "end": 97, "label": "UPI", "raw_label": "upi", "score": null}]}
+{"id": "mixed_paragraph-055", "spans": [{"start": 25, "end": 37, "label": "AADHAAR", "raw_label": "aadhaar", "score": null}, {"start": 44, "end": 54, "label": "PAN", "raw_label": "pan", "score": null}, {"start": 85, "end": 97, "label": "UPI", "raw_label": "upi", "score": null}]}
 {"id": "mixed_paragraph-056", "spans": [{"start": 35, "end": 45, "label": "PAN", "raw_label": "pan", "score": null}, {"start": 55, "end": 69, "label": "AADHAAR", "raw_label": "aadhaar", "score": null}, {"start": 151, "end": 162, "label": "IFSC", "raw_label": "ifsc", "score": null}, {"start": 184, "end": 200, "label": "UPI", "raw_label": "upi", "score": null}]}
 {"id": "mixed_paragraph-057", "spans": [{"start": 77, "end": 91, "label": "UPI", "raw_label": "upi", "score": null}, {"start": 110, "end": 121, "label": "IFSC", "raw_label": "ifsc", "score": null}]}
 {"id": "mixed_paragraph-058", "spans": []}

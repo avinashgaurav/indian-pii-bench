@@ -24,7 +24,7 @@ the tool's output, which is what matters when you redact.
 | Presidio 2.2.366 (+ Indian recognizers, all scores) | 62.2% | 45.6% | 61.2% |
 | Presidio, score >= 0.5 | 45.7% | 51.3% | 6.9% |
 | GLiNER `knowledgator/gliner-pii-base-v1.0` | 57.5% | 50.3% | 32.5% |
-| taintwall 0.2.1 `redactText` (7 of 14 types by design) | 45.4% | 62.2% | 3.7% |
+| taintwall 0.3.1 `redactText` (7 of 14 types by design) | 49.2% | 65.5% | 3.7% |
 | Naive regex baseline (reference) | 80.1% | 73.5% | 58.5% |
 
 What stood out:
@@ -32,7 +32,7 @@ What stood out:
   and only by accident (its name detector swallows chunks of Hinglish text).
 - **OCR noise and split numbers beat the rule-based tools.** indimask hides 2% of OCR-noised values and 19% of
   split ones; the multilingual GLiNER model hides 61% and 65%.
-- **Devanagari digits** (९८७६५ ४३२१०): indimask 92%, taintwall and the knowledgator GLiNER model 0%.
+- **Devanagari digits** (९८७६५ ४३२१०): indimask 92%, taintwall 48% (0% before 0.3.1), the knowledgator GLiNER model 0%.
 - **Checksums work.** indimask, taintwall and GLiNER-multi flag almost none of the fake Aadhaar and card numbers.
   Presidio at score 0 flags 57%, mostly as US driver licence and US bank numbers.
 - 15 invoice numbers and PNRs look exactly like phone numbers. Presidio flags all 15 and indimask 12; GLiNER-multi and taintwall flag none (taintwall never flags phones).

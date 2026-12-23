@@ -3319,26 +3319,26 @@
     "taintwall": {
       "overall": {
         "exact": {
-          "tp": 576,
-          "fp": 18,
-          "fn": 692,
-          "precision": 0.9697,
-          "recall": 0.4543,
-          "f1": 0.6187
+          "tp": 623,
+          "fp": 19,
+          "fn": 645,
+          "precision": 0.9704,
+          "recall": 0.4913,
+          "f1": 0.6524
         },
         "overlap": {
-          "tp": 579,
-          "fp": 15,
-          "fn": 689,
-          "precision": 0.9747,
-          "recall": 0.4566,
-          "f1": 0.6219
+          "tp": 626,
+          "fp": 16,
+          "fn": 642,
+          "precision": 0.9751,
+          "recall": 0.4937,
+          "f1": 0.6555
         },
         "gold_spans": 1268,
-        "hidden_recall": 0.4543,
-        "touched_recall": 0.4629,
+        "hidden_recall": 0.4921,
+        "touched_recall": 0.5008,
         "cases_with_pii": 715,
-        "cases_fully_hidden": 0.2783,
+        "cases_fully_hidden": 0.3217,
         "decoys": 188,
         "decoy_flag_rate": 0.0372,
         "negative_cases": 125,
@@ -3352,28 +3352,28 @@
           "BANK_ACCOUNT",
           "CARD"
         ],
-        "hidden_recall_supported": 0.7451
+        "hidden_recall_supported": 0.8072
       },
       "per_label": {
         "AADHAAR": {
           "exact": {
-            "tp": 85,
+            "tp": 110,
             "fp": 3,
-            "fn": 39,
-            "precision": 0.9659,
-            "recall": 0.6855,
-            "f1": 0.8019
+            "fn": 14,
+            "precision": 0.9735,
+            "recall": 0.8871,
+            "f1": 0.9283
           },
           "overlap": {
-            "tp": 85,
+            "tp": 110,
             "fp": 3,
-            "fn": 39,
-            "precision": 0.9659,
-            "recall": 0.6855,
-            "f1": 0.8019
+            "fn": 14,
+            "precision": 0.9735,
+            "recall": 0.8871,
+            "f1": 0.9283
           },
           "gold_spans": 124,
-          "hidden_recall": 0.6855
+          "hidden_recall": 0.8871
         },
         "VID": {
           "exact": {
@@ -3393,7 +3393,7 @@
             "f1": 0.7429
           },
           "gold_spans": 44,
-          "hidden_recall": 0.5909
+          "hidden_recall": 0.6136
         },
         "PAN": {
           "exact": {
@@ -3477,23 +3477,23 @@
         },
         "BANK_ACCOUNT": {
           "exact": {
-            "tp": 64,
+            "tp": 79,
             "fp": 1,
-            "fn": 85,
-            "precision": 0.9846,
-            "recall": 0.4295,
-            "f1": 0.5981
+            "fn": 70,
+            "precision": 0.9875,
+            "recall": 0.5302,
+            "f1": 0.69
           },
           "overlap": {
-            "tp": 65,
+            "tp": 80,
             "fp": 0,
-            "fn": 84,
+            "fn": 69,
             "precision": 1.0,
-            "recall": 0.4362,
-            "f1": 0.6075
+            "recall": 0.5369,
+            "f1": 0.6987
           },
           "gold_spans": 149,
-          "hidden_recall": 0.4295
+          "hidden_recall": 0.5302
         },
         "IN_PHONE": {
           "exact": {
@@ -3617,23 +3617,23 @@
         },
         "CARD": {
           "exact": {
-            "tp": 37,
-            "fp": 2,
-            "fn": 18,
-            "precision": 0.9487,
-            "recall": 0.6727,
-            "f1": 0.7872
+            "tp": 44,
+            "fp": 3,
+            "fn": 11,
+            "precision": 0.9362,
+            "recall": 0.8,
+            "f1": 0.8627
           },
           "overlap": {
-            "tp": 37,
-            "fp": 2,
-            "fn": 18,
-            "precision": 0.9487,
-            "recall": 0.6727,
-            "f1": 0.7872
+            "tp": 44,
+            "fp": 3,
+            "fn": 11,
+            "precision": 0.9362,
+            "recall": 0.8,
+            "f1": 0.8627
           },
           "gold_spans": 55,
-          "hidden_recall": 0.6727
+          "hidden_recall": 0.8
         }
       },
       "per_category": {
@@ -3693,26 +3693,26 @@
         },
         "indic_script": {
           "exact": {
-            "tp": 42,
+            "tp": 48,
             "fp": 0,
-            "fn": 68,
+            "fn": 62,
             "precision": 1.0,
-            "recall": 0.3818,
-            "f1": 0.5526
+            "recall": 0.4364,
+            "f1": 0.6076
           },
           "overlap": {
-            "tp": 42,
+            "tp": 48,
             "fp": 0,
-            "fn": 68,
+            "fn": 62,
             "precision": 1.0,
-            "recall": 0.3818,
-            "f1": 0.5526
+            "recall": 0.4364,
+            "f1": 0.6076
           },
           "gold_spans": 110,
-          "hidden_recall": 0.3818,
-          "touched_recall": 0.3818,
+          "hidden_recall": 0.4364,
+          "touched_recall": 0.4364,
           "cases_with_pii": 70,
-          "cases_fully_hidden": 0.2143,
+          "cases_fully_hidden": 0.2714,
           "decoys": 0,
           "decoy_flag_rate": null,
           "negative_cases": 0,
@@ -3720,26 +3720,26 @@
         },
         "devanagari_digits": {
           "exact": {
-            "tp": 0,
-            "fp": 0,
-            "fn": 84,
-            "precision": 0.0,
-            "recall": 0.0,
-            "f1": 0.0
+            "tp": 39,
+            "fp": 1,
+            "fn": 45,
+            "precision": 0.975,
+            "recall": 0.4643,
+            "f1": 0.629
           },
           "overlap": {
-            "tp": 0,
-            "fp": 0,
-            "fn": 84,
-            "precision": 0.0,
-            "recall": 0.0,
-            "f1": 0.0
+            "tp": 39,
+            "fp": 1,
+            "fn": 45,
+            "precision": 0.975,
+            "recall": 0.4643,
+            "f1": 0.629
           },
           "gold_spans": 84,
-          "hidden_recall": 0.0,
-          "touched_recall": 0.0,
+          "hidden_recall": 0.4762,
+          "touched_recall": 0.4762,
           "cases_with_pii": 70,
-          "cases_fully_hidden": 0.0,
+          "cases_fully_hidden": 0.3857,
           "decoys": 0,
           "decoy_flag_rate": null,
           "negative_cases": 0,
@@ -3909,24 +3909,24 @@
         },
         "mixed_paragraph": {
           "exact": {
-            "tp": 160,
+            "tp": 162,
             "fp": 2,
-            "fn": 146,
-            "precision": 0.9877,
-            "recall": 0.5229,
-            "f1": 0.6838
+            "fn": 144,
+            "precision": 0.9878,
+            "recall": 0.5294,
+            "f1": 0.6894
           },
           "overlap": {
-            "tp": 160,
+            "tp": 162,
             "fp": 2,
-            "fn": 146,
-            "precision": 0.9877,
-            "recall": 0.5229,
-            "f1": 0.6838
+            "fn": 144,
+            "precision": 0.9878,
+            "recall": 0.5294,
+            "f1": 0.6894
           },
           "gold_spans": 306,
-          "hidden_recall": 0.5229,
-          "touched_recall": 0.5294,
+          "hidden_recall": 0.5294,
+          "touched_recall": 0.5359,
           "cases_with_pii": 70,
           "cases_fully_hidden": 0.1,
           "decoys": 0,
@@ -3964,7 +3964,7 @@
       },
       "meta": {
         "cases": 840,
-        "seconds": 0.2,
+        "seconds": 0.1,
         "date": "2026-12-23",
         "supported": [
           "AADHAAR",

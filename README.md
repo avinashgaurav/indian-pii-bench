@@ -6,6 +6,8 @@ UPI IDs, IFSC, bank accounts, phone numbers, passport, voter ID, driving licence
 It has 840 made-up messages with the right answers marked, code to run each tool on them, and a score table for
 Microsoft Presidio, two GLiNER models, indimask, taintwall and a simple regex baseline.
 
+**Dataset on Hugging Face:** [avinashgaurav/indian-pii-bench](https://huggingface.co/datasets/avinashgaurav/indian-pii-bench)
+
 **Status: v0, tested on 23 December 2026.** Free, local tools only. AWS Comprehend, Google DLP and Azure adapters are
 written but have not been run.
 

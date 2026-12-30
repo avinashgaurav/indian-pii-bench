@@ -2,7 +2,7 @@
 
 Everything here is made up. Names are random first name + surname pairs, and every ID is produced by a seeded
 random generator. Aadhaar and VID numbers pass the Verhoeff check so tools treat them as real, but they were
-never issued to anyone.
+not copied from real people.
 
 Run:  python scripts/generate.py            (writes data/cases.jsonl)
       python scripts/generate.py --check    (regenerates and fails if the file would change)

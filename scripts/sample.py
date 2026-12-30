@@ -1,4 +1,4 @@
-"""Print a stratified sample of cases with gold spans marked, for hand-checking.
+"""Print a stratified sample of cases with gold spans marked, for review.
 
     python scripts/sample.py --per-category 10 --seed 1
 Gold spans show as [[LABEL: text]], decoys as <<KIND: text>>.

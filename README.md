@@ -111,8 +111,8 @@ Pull requests are welcome. Found a wrong label or an unfair setting? Please
 
 - **Dataset**: 840 synthetic cases in 12 categories (clean English, Hinglish chat, Indic scripts, Devanagari
   digits, OCR noise, split numbers, checksum-fail negatives, near-miss negatives, UPI, IFSC, mixed paragraphs,
-  LLM prompts). Every ID is checksum-valid where the format has one. Details and the hand check:
-  [docs/DATASET.md](docs/DATASET.md).
+  LLM prompts). IDs pass their checksum where the format has one, except in the OCR-noise cases.
+  Details and the sample review: [docs/DATASET.md](docs/DATASET.md).
 - **Adapters** (`bench/adapters/`) return spans `{start, end, label}`; each maps its own labels to the 14
   benchmark labels.
 - **Scoring** (`bench/scoring.py`): precision, recall and F1 per label and per category, with exact and
@@ -121,7 +121,8 @@ Pull requests are welcome. Found a wrong label or an unfair setting? Please
 ## Limits
 
 - Synthetic and template-based. Real documents are messier.
-- Small: 1,268 PII values, 188 look-alikes. 179 of 840 cases were checked by hand.
+- Small: 1,268 PII values, 188 look-alikes. A sample (up to 179 of the 840 cases) was reviewed by an AI assistant (Claude), not by
+  a person.
 - English-heavy: only 4 cases each in Tamil, Bengali, Telugu, Gujarati, Kannada and Malayalam.
 - Names and addresses are not scored.
 - Tools were run with default settings. GLiNER uses our plain-English label names at threshold 0.5.
@@ -145,5 +146,6 @@ Other public work on the same problem. Datasets and scoring differ, so do not co
 
 ## License
 
-Code: MIT ([LICENSE](LICENSE)). Data: CC BY 4.0 ([data/LICENSE](data/LICENSE)). All data is synthetic; no real
-person's data is included. Aadhaar and VID numbers are randomly generated and were never issued.
+Code: MIT ([LICENSE](LICENSE)). Data: CC BY 4.0 ([data/LICENSE](data/LICENSE)). All data is synthetic: it was
+randomly generated, not copied from real people. A random number can match a real one by chance, so use the data only
+for testing. Do not look up, call or pay any number or ID in it.

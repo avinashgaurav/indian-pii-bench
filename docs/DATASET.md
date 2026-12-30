@@ -19,7 +19,8 @@
 ## Synthetic IDs (all made up)
 
 **Every Aadhaar and VID number here is synthetic.** They pass the Verhoeff check so tools treat them as real,
-but they come from a random generator and were never issued.
+but they come from a random generator, not from real people. One could match a real number by chance, so use them only
+for testing.
 
 | Label | How it is made |
 |---|---|
@@ -62,10 +63,10 @@ Totals: 1,268 gold spans, 188 decoys, 125 cases with no PII at all.
 Per label: IN_PHONE 179, UPI 162, BANK_ACCOUNT 149, IFSC 135, AADHAAR 124, PAN 104, EMAIL 86, CARD 55,
 DRIVING_LICENCE 49, VEHICLE_REG 49, PASSPORT 44, VOTER_ID 44, GSTIN 44, VID 44.
 
-## Hand check (2026-12-23)
+## Sample review (2026-12-23)
 
-I read 179 distinct cases by eye (`python scripts/sample.py`): a stratified sample of 10 per category (120, seed 1),
-then 6 per category (72, seed 2) after fixing bugs; 13 cases were in both samples. For each I checked the gold span covers the
+An AI assistant (Claude), not a person, reviewed a sample of up to 179 distinct cases (`python scripts/sample.py`): a stratified sample of 10 per category (120, seed 1),
+then 6 per category (72, seed 2) after fixing bugs; 13 cases were in both samples. For each, it checked that the gold span covers the
 whole value and nothing else, the label is right, and decoys are not real PII.
 
 Bugs found and fixed in the generator:
@@ -90,7 +91,7 @@ Checked and kept on purpose:
 
 - Synthetic and template-based: 12 categories, 8 to 18 templates each. Real text is messier.
 - Small: 44 to 179 spans per label. A few points of difference between tools is noise.
-- Hand-checked sample is 179 of 840 cases (21%).
+- The reviewed sample is up to 179 of 840 cases (21%), read by an AI assistant, not a person.
 - Language mix is English-heavy: en 581, hinglish 118, hi 99, mr 18, and only 4 cases each for ta, bn, te, gu, kn, ml.
 - PERSON names and addresses are in the text but are not gold labels (v0 is about Indian ID numbers).
 - The regex baseline was written by the same person as the generator, so it knows the formats.

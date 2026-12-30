@@ -9,6 +9,7 @@ Redaction metrics (label does not matter, every predicted span counts, mapped or
   hidden  - every non-space character of the gold span is inside some predicted span. This is what matters
             if you redact before sending text to a model: a half-hidden Aadhaar still leaks.
   touched - at least one character covered.
+  right_label_rate - of the gold spans touched, the share where a touching prediction also has the right label.
   cases_fully_hidden - share of cases with PII where every gold span is hidden.
 
 False flags (mapped predictions only):
@@ -129,6 +130,8 @@ class Tally:
             "gold_spans": ng,
             "hidden_recall": round(sum(self.hidden.values()) / ng, 4) if ng else None,
             "touched_recall": round(sum(self.touched.values()) / ng, 4) if ng else None,
+            "right_label_rate": round(sum(v[0] for v in self.ov.values()) / sum(self.touched.values()), 4)
+            if sum(self.touched.values()) else None,
             "cases_with_pii": self.cases_pii,
             "cases_fully_hidden": round(self.cases_hidden / self.cases_pii, 4) if self.cases_pii else None,
             "decoys": self.decoys,

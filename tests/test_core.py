@@ -4,6 +4,7 @@ from pathlib import Path
 from bench.adapters.base import utf16_to_cp
 from bench.adapters.node_adapters import align_redacted
 from bench.checksums import gstin_ok, luhn_ok, verhoeff_ok
+from bench.labels import LABELS
 from bench.scoring import score
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -85,3 +86,31 @@ def test_min_score_filter():
     preds = {"a": [{"start": 4, "end": 14, "label": "PAN", "score": 0.3}]}
     assert score([c], preds)["overall"]["exact"]["tp"] == 1
     assert score([c], preds, min_score=0.5)["overall"]["exact"]["tp"] == 0
+
+
+def test_right_label_messy_and_supported():
+    from bench.adapters import REGISTRY
+    from bench.report import messy_hidden, speed_text
+    text = "PAN ABCDE1234F and IFSC HDFC0123456"
+    case = {"id": "x", "category": "ocr_noise", "text": text, "decoys": [], "spans": [
+        {"start": 4, "end": 14, "label": "PAN"}, {"start": 24, "end": 35, "label": "IFSC"}]}
+    split = {**case, "id": "y", "category": "split_format"}
+    r = score([case, split], {"x": [{"start": 4, "end": 14, "label": "PAN"}, {"start": 24, "end": 35, "label": "UPI"}]})
+    assert r["overall"]["right_label_rate"] == 0.5
+    assert messy_hidden(r) == 0.5
+    assert speed_text(0.02) == "under 0.1 s" and speed_text(None) == "not timed"
+    for name, make in REGISTRY.items():
+        ad = make()
+        assert set(ad.supported or []) <= set(LABELS), name
+        assert {v for v in ad.label_map.values() if v} <= set(LABELS), name
+
+
+def test_openai_filter_decoding_keeps_an_id_whole():
+    import pytest
+    torch = pytest.importorskip("torch")
+    from bench.adapters.hf_models import best_tag_path
+    tags = ["O", "B-id", "I-id", "E-id", "S-id", "B-date", "I-date", "E-date", "S-date"]
+    # Token by token the best tags are B-id, I-id, E-date, which is not a valid sequence.
+    p = torch.full((3, len(tags)), 0.01)
+    p[0, 1], p[1, 2], p[2, 7], p[2, 3] = 0.9, 0.9, 0.5, 0.4
+    assert [tags[i] for i in best_tag_path(p.log(), tags)] == ["B-id", "I-id", "E-id"]

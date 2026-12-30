@@ -1,7 +1,8 @@
 """GLiNER zero-shot NER with PII models. We ask for the 14 benchmark types by plain-English names.
 
 Models: urchade/gliner_multi_pii-v1 (multilingual, the most downloaded GLiNER PII model) and
-knowledgator/gliner-pii-base-v1.0 (newer, Apache-2.0). Threshold 0.5 (GLiNER's usual default).
+knowledgator/gliner-pii-base-v1.0 (newer, Apache-2.0) and
+nvidia/gliner-PII (NVIDIA Open Model License). Threshold 0.5 (GLiNER's usual default).
 """
 from __future__ import annotations
 
@@ -28,8 +29,8 @@ PROMPT_LABELS = {
 class GlinerAdapter(Adapter):
     label_map = PROMPT_LABELS
 
-    def __init__(self, model_id: str, name: str, threshold: float = 0.5):
-        self.model_id, self.name, self.threshold = model_id, name, threshold
+    def __init__(self, model_id: str, name: str, threshold: float = 0.5, revision: str | None = None):
+        self.model_id, self.name, self.threshold, self.revision = model_id, name, threshold, revision
 
     def check(self):
         try:
@@ -39,7 +40,7 @@ class GlinerAdapter(Adapter):
 
     def predict(self, texts):
         from gliner import GLiNER
-        model = GLiNER.from_pretrained(self.model_id)
+        model = GLiNER.from_pretrained(self.model_id, revision=self.revision)
         labels = list(PROMPT_LABELS)
         out = []
         for t in texts:

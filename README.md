@@ -70,8 +70,8 @@ What stood out:
   and is fast, but hides only about 1 in 10 values in messy text.
 - **Messy text beats the rule-based tools.** indimask, maskflow, taintwall and the regex baseline hide under 10% of it.
   NVIDIA GLiNER-PII hides 94%.
-- **OpenAI Privacy Filter hides well but cannot name Indian IDs.** It has 8 broad labels, so an Aadhaar number comes back
-  as `account_number`.
+- **OpenAI Privacy Filter hides well but cannot name Indian IDs.** It has 8 broad labels, so an Aadhaar number usually comes back as
+  `account_number` or a phone number. Cards count as covered: it hides them, but as `account_number` too.
 - **Devanagari digits** (९८७६५ ४३२१०): Chitragupta 99%, indimask 92%, NVIDIA GLiNER-PII 2%, the knowledgator model 0%.
 - **Label names matter.** GLiNER2 hides 86.0% with our plain-English label names and 74.0% with its own built-in ones.
   Both are in the full tables.
@@ -102,7 +102,8 @@ The tools added on 30 December run in a second environment, so they do not chang
 uv venv -p 3.12 .venv-models && uv pip install -p .venv-models/bin/python -e ".[gliner,models,maskflow]" gliner==0.2.30 torch==2.10.0 transformers==5.22.2
 uv pip install -p .venv-models/bin/python https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl
 .venv-models/bin/python -m bench.run --adapters chitragupta,openai-privacy-filter,gliner-nvidia-pii,gliner2-privacy-filter,gliner2-privacy-filter-prompts,maskflow
-.venv-models/bin/python -m bench.speed --adapters maskflow   # optional: time a tool on 100 messages
+.venv-models/bin/python -m bench.report
+.venv-models/bin/python -m bench.speed --adapters maskflow   # optional: time a tool on 100 messages, then run bench.report again
 ```
 
 Chitragupta runs Python code that ships inside its model repo, pinned to one version.

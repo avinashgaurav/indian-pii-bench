@@ -4,11 +4,11 @@
 UPI IDs, IFSC, bank accounts, phone numbers, passport, voter ID, driving licence, vehicle numbers, email and cards.
 
 It has 840 made-up messages with the right answers marked, code to run each tool on them, and a score table for
-Microsoft Presidio, two GLiNER models, indimask, taintwall and a simple regex baseline.
+10 free tools, including OpenAI Privacy Filter, NVIDIA GLiNER-PII, Presidio, GLiNER and indimask.
 
 [![Dataset on Hugging Face](https://img.shields.io/badge/Hugging_Face-dataset-ffd21e?logo=huggingface)](https://huggingface.co/datasets/avinashgaurav/indian-pii-bench)
 
-**Status: v0, tested on 23 December 2026.** Free, local tools only. AWS Comprehend, Google DLP and Azure adapters are
+**Status: v0, tested on 23 and 30 December 2026.** Free, local tools only. AWS Comprehend, Google DLP and Azure adapters are
 written but have not been run.
 
 **Disclosure:** I also make [taintwall](https://github.com/avinashgaurav/taintwall), one of the tools tested here.
@@ -40,37 +40,50 @@ look-alikes, such as order numbers, that a tool should leave alone.
 
 ## Results (v0)
 
-Full tables: [results/LEADERBOARD.md](results/LEADERBOARD.md). "Hidden" = share of PII values fully covered by
-the tool's output, which is what matters when you redact.
+| Tool | Hidden | Look-alikes wrongly flagged | Types covered | Right label | Messy text | Speed (100 messages) | Runs on |
+|---|---|---|---|---|---|---|---|
+| [Chitragupta](https://huggingface.co/LatentAILabs/chitragupta-pii-indic) | 97.5% | 52.7% | 13 of 14 | 91.0% | 82.8% | 10 s | your computer |
+| [OpenAI Privacy Filter](https://huggingface.co/openai/privacy-filter) | 89.8% | 65.4% | 4 of 14 | 31.7% | 67.5% | 12 s | your computer |
+| [NVIDIA GLiNER-PII](https://huggingface.co/nvidia/gliner-PII) | 86.8% | 64.9% | 14 of 14 | 74.1% | 93.9% | 24 s | your computer |
+| [indimask](https://www.npmjs.com/package/indimask) 1.0.0 | 86.4% | 6.4% | 14 of 14 | 98.5% | 9.8% | under 0.1 s | your computer |
+| [GLiNER2 Privacy Filter](https://huggingface.co/fastino/gliner2-privacy-filter-PII-multi), our label names | 86.0% | 33.0% | 14 of 14 | 86.5% | 80.4% | 8.4 s | your computer |
+| Naive regex baseline (reference) | 80.1% | 58.5% | 14 of 14 | 83.7% | 6.8% | under 0.1 s | your computer |
+| GLiNER [`urchade/gliner_multi_pii-v1`](https://huggingface.co/urchade/gliner_multi_pii-v1) | 79.5% | 3.2% | 14 of 14 | 83.7% | 63.2% | 8.2 s | your computer |
+| [maskflow](https://pypi.org/project/maskflow-sdk/) 0.9.2 | 72.5% | 12.2% | 13 of 14 | 92.8% | 8.0% | 0.3 s | your computer |
+| [Presidio](https://github.com/data-privacy-stack/presidio) 2.2.366 (+ Indian recognizers, all scores) | 62.2% | 61.2% | 9 of 14 | 71.1% | 17.2% | 0.3 s | your computer |
+| GLiNER [`knowledgator/gliner-pii-base-v1.0`](https://huggingface.co/knowledgator/gliner-pii-base-v1.0) | 57.5% | 32.5% | 14 of 14 | 71.0% | 44.2% | 4.7 s | your computer |
+| [taintwall](https://github.com/avinashgaurav/taintwall) 0.3.1 `redactText` | 49.2% | 3.7% | 7 of 14 | 98.6% | 1.8% | under 0.1 s | your computer |
+| Presidio, score >= 0.5 | 45.7% | 6.9% | 9 of 14 | 63.6% | 8.6% | 0.3 s | your computer |
 
-| Tool | Hidden | Typed F1 | Look-alikes wrongly flagged |
-|---|---|---|---|
-| [indimask](https://www.npmjs.com/package/indimask) 1.0.0 | 86.4% | 91.5% | 6.4% |
-| GLiNER [`urchade/gliner_multi_pii-v1`](https://huggingface.co/urchade/gliner_multi_pii-v1) | 79.5% | 75.4% | 3.2% |
-| [Presidio](https://github.com/data-privacy-stack/presidio) 2.2.366 (+ Indian recognizers, all scores) | 62.2% | 45.6% | 61.2% |
-| Presidio, score >= 0.5 | 45.7% | 51.3% | 6.9% |
-| GLiNER [`knowledgator/gliner-pii-base-v1.0`](https://huggingface.co/knowledgator/gliner-pii-base-v1.0) | 57.5% | 50.3% | 32.5% |
-| [taintwall](https://github.com/avinashgaurav/taintwall) 0.3.1 `redactText` (7 of 14 types by design) | 49.2% | 65.5% | 3.7% |
-| Naive regex baseline (reference) | 80.1% | 73.5% | 58.5% |
+- **Hidden**: personal data fully hidden, across all 14 types. Higher is better.
+- **Look-alikes wrongly flagged**: harmless values, such as order numbers and Aadhaar-shaped numbers that fail the
+  checksum, that the tool flagged. Lower is better.
+- **Types covered**: how many of the 14 types the tool is built for, or was asked to find.
+- **Right label**: when it found personal data, how often it named the right type.
+- **Messy text**: personal data hidden when the text has scanning errors or split numbers.
+- **Speed**: rough time on one Mac, without a graphics card and without start-up time.
 
-"Typed F1" also needs the right label. "Look-alikes" are harmless values, such as order numbers and Aadhaar-shaped
-numbers that fail the checksum; lower is better.
+Per type, per category, precision, recall and F1: [results/LEADERBOARD.md](results/LEADERBOARD.md).
 
 What stood out:
-- **Presidio has no UPI, IFSC or Indian bank account recognizer**; it hides about 1 in 5 UPI IDs and IFSC codes,
-  and only by accident (its name detector swallows chunks of Hinglish text).
-- **OCR noise and split numbers beat the rule-based tools.** indimask hides 2% of OCR-noised values and 19% of
-  split ones; the multilingual GLiNER model hides 61% and 65%.
-- **Devanagari digits** (९८७६५ ४३२१०): indimask 92%, taintwall 48% (0% before 0.3.1), the knowledgator GLiNER model 0%.
-- **Checksums work.** indimask, taintwall and GLiNER-multi flag almost none of the fake Aadhaar and card numbers.
-  Presidio at score 0 flags 57%, mostly as US driver licence and US bank numbers.
-- 15 invoice numbers and PNRs look exactly like phone numbers. Presidio flags all 15 and indimask 12; GLiNER-multi and taintwall flag none (taintwall never flags phones).
+- **No tool wins on everything.** Chitragupta hides the most but flags about half of the look-alikes. indimask flags few
+  and is fast, but hides only about 1 in 10 values in messy text.
+- **Messy text beats the rule-based tools.** indimask, maskflow, taintwall and the regex baseline hide under 10% of it.
+  NVIDIA GLiNER-PII hides 94%.
+- **OpenAI Privacy Filter hides well but cannot name Indian IDs.** It has 8 broad labels, so an Aadhaar number comes back
+  as `account_number`.
+- **Devanagari digits** (९८७६५ ४३२१०): Chitragupta 99%, indimask 92%, NVIDIA GLiNER-PII 2%, the knowledgator model 0%.
+- **Label names matter.** GLiNER2 hides 86.0% with our plain-English label names and 74.0% with its own built-in ones.
+  Both are in the full tables.
+- **Presidio has no UPI, IFSC or Indian bank account recognizer**; it hides about 1 in 5 UPI IDs and IFSC codes, and
+  only by accident (its name detector swallows chunks of Hinglish text).
 
 These are synthetic cases with 44 to 179 values per type. Treat gaps of a few points as noise.
 
 ## Run it
 
-Needs Python 3.11 or 3.12, [uv](https://docs.astral.sh/uv/) and Node.js. The two GLiNER models download about 3 GB.
+Needs Python 3.11 or 3.12, [uv](https://docs.astral.sh/uv/) and Node.js. The models download about 10 GB in all; run
+only the tools you want.
 
 ```bash
 uv venv -p 3.12 .venv && uv pip install -p .venv/bin/python -e ".[presidio,gliner,cloud,dev]" "torch<2.11"
@@ -82,6 +95,17 @@ uv pip install -p .venv/bin/python https://github.com/explosion/spacy-models/rel
 .venv/bin/python -m bench.report                    # writes results/results.json and results/LEADERBOARD.md
 .venv/bin/python -m pytest -q
 ```
+
+The tools added on 30 December run in a second environment, so they do not change the packages the first tools were tested with:
+
+```bash
+uv venv -p 3.12 .venv-models && uv pip install -p .venv-models/bin/python -e ".[gliner,models,maskflow]" gliner==0.2.30 torch==2.10.0 transformers==5.22.2
+uv pip install -p .venv-models/bin/python https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl
+.venv-models/bin/python -m bench.run --adapters chitragupta,openai-privacy-filter,gliner-nvidia-pii,gliner2-privacy-filter,gliner2-privacy-filter-prompts,maskflow
+.venv-models/bin/python -m bench.speed --adapters maskflow   # optional: time a tool on 100 messages
+```
+
+Chitragupta runs Python code that ships inside its model repo, pinned to one version.
 
 `torch<2.11` is pinned because torch 2.16 breaks the `transformers` version GLiNER uses.
 taintwall is compiled from its `src/redact.ts` into `node/vendor/taintwall/` (commit in `SOURCE.json`).
@@ -127,9 +151,11 @@ Pull requests are welcome. Found a wrong label or an unfair setting? Please
   a person.
 - English-heavy: only 4 cases each in Tamil, Bengali, Telugu, Gujarati, Kannada and Malayalam.
 - Names and addresses are not scored.
-- Tools were run with default settings. GLiNER uses our plain-English label names at threshold 0.5.
-- Label mapping is generous: Presidio's `US_BANK_NUMBER` counts as a bank account, `US_DRIVER_LICENSE` as a
-  driving licence.
+- Tools were run with default settings. GLiNER models use our plain-English label names at threshold 0.5.
+- Some tools were built for Indian data (Chitragupta, indimask, maskflow, taintwall). The others were not.
+- Speed was timed once, with other apps open. Treat it as rough.
+- Label mapping is generous: OpenAI's `account_number` and Presidio's `US_BANK_NUMBER` count as a bank
+  account, and `US_DRIVER_LICENSE` as a driving licence.
 - The regex baseline was written by the dataset author, so it knows the formats. It is a reference, not a product.
 
 ## Similar projects

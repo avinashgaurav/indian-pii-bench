@@ -1,0 +1,53 @@
+{
+  "tools": {
+    "regex-baseline": {
+      "seconds_per_100": 0.0,
+      "date": "2026-12-30"
+    },
+    "taintwall": {
+      "seconds_per_100": 0.01,
+      "date": "2026-12-30"
+    },
+    "indimask": {
+      "seconds_per_100": 0.01,
+      "date": "2026-12-30"
+    },
+    "presidio": {
+      "seconds_per_100": 0.34,
+      "date": "2026-12-30"
+    },
+    "gliner-multi-pii": {
+      "seconds_per_100": 8.24,
+      "date": "2026-12-30"
+    },
+    "gliner-knowledgator-pii": {
+      "seconds_per_100": 4.73,
+      "date": "2026-12-30"
+    },
+    "maskflow": {
+      "seconds_per_100": 0.34,
+      "date": "2026-12-30"
+    },
+    "gliner2-privacy-filter": {
+      "seconds_per_100": 8.51,
+      "date": "2026-12-30"
+    },
+    "gliner2-privacy-filter-prompts": {
+      "seconds_per_100": 8.37,
+      "date": "2026-12-30"
+    },
+    "openai-privacy-filter": {
+      "seconds_per_100": 11.69,
+      "date": "2026-12-30"
+    },
+    "chitragupta": {
+      "seconds_per_100": 10.41,
+      "date": "2026-12-30"
+    },
+    "gliner-nvidia-pii": {
+      "seconds_per_100": 23.77,
+      "date": "2026-12-30"
+    }
+  },
+  "machine": "Darwin arm64, CPU only"
+}

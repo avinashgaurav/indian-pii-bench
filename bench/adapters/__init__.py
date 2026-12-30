@@ -26,6 +26,36 @@ def _indimask():
     return IndimaskAdapter()
 
 
+def _gliner_nvidia():
+    from .gliner_adapter import GlinerAdapter
+    return GlinerAdapter("nvidia/gliner-PII", "gliner-nvidia-pii", revision="bd23e8ef4425fd04e34c5204ab49ffaa706eae79")
+
+
+def _openai_pf():
+    from .hf_models import OpenAIPrivacyFilterAdapter
+    return OpenAIPrivacyFilterAdapter()
+
+
+def _gliner2():
+    from .hf_models import Gliner2Adapter
+    return Gliner2Adapter()
+
+
+def _gliner2_prompts():
+    from .hf_models import Gliner2Adapter
+    return Gliner2Adapter("prompts")
+
+
+def _chitragupta():
+    from .hf_models import ChitraguptaAdapter
+    return ChitraguptaAdapter()
+
+
+def _maskflow():
+    from .maskflow_adapter import MaskflowAdapter
+    return MaskflowAdapter()
+
+
 def _regex():
     from .regex_baseline import RegexBaseline
     return RegexBaseline()
@@ -58,6 +88,12 @@ REGISTRY = {
     "gliner-knowledgator-pii": _gliner_kn,
     "taintwall": _taintwall,
     "indimask": _indimask,
+    "gliner-nvidia-pii": _gliner_nvidia,
+    "openai-privacy-filter": _openai_pf,
+    "gliner2-privacy-filter": _gliner2,
+    "gliner2-privacy-filter-prompts": _gliner2_prompts,
+    "chitragupta": _chitragupta,
+    "maskflow": _maskflow,
     "aws": _aws,
     "google": _google,
     "azure": _azure,

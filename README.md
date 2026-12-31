@@ -212,7 +212,7 @@ Pull requests are welcome. Found a wrong label or an unfair setting? Please
 
 `demo/` is a web page that runs taintwall, indimask and the simple rules in your browser, and shows saved results for every
 tool. Nothing you paste leaves your computer. Try it locally: `python3 -m http.server -d demo`, then open
-`http://localhost:8000`.
+`http://localhost:8000`. If the page looks empty, refresh it.
 
 ## Similar projects
 

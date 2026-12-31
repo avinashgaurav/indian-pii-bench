@@ -5,12 +5,13 @@
 from __future__ import annotations
 
 import json
+import random
 from pathlib import Path
 
 from .adapters import REGISTRY
 from .labels import LABELS
 from .run import load_cases
-from .scoring import score
+from .scoring import NAME_DECOYS, OPTIONAL_DECOYS, hidden_state, score
 
 ROOT = Path(__file__).resolve().parents[1]
 PRED = ROOT / "results" / "predictions"
@@ -18,6 +19,7 @@ PRED = ROOT / "results" / "predictions"
 VARIANTS = {"presidio@0.5": ("presidio", 0.5)}
 MESSY_CATS = ("ocr_noise", "split_format")
 NEG_CATS = {"checksum_fail_negative", "near_miss_negative"}
+NAME_CATS = {"names_addresses", "name_lookalike_negative"}  # shown in their own table
 ORDER = ["regex-baseline"]
 
 
@@ -38,6 +40,24 @@ def speed_text(sec: float | None) -> str:
     return "under 0.1 s" if sec < 0.1 else f"{sec:.1f} s" if sec < 10 else f"{sec:.0f} s"
 
 
+def hidden_range(cases, preds, thr, rounds: int = 500) -> list[float]:
+    """95% range for "hidden". Messages from one template are alike, so whole templates are redrawn, not messages."""
+    by = {}
+    for c in cases:
+        ps = [p for p in preds[c["id"]] if thr is None or p["score"] is None or p["score"] >= thr]
+        row = by.setdefault(c["template"], [0, 0])
+        for g in c["spans"]:
+            if g["label"] in LABELS:
+                row[0] += hidden_state(c["text"], g, ps)[0]
+                row[1] += 1
+    rows, rng, vals = [r for r in by.values() if r[1]], random.Random(1), []
+    for _ in range(rounds):
+        pickd = rng.choices(rows, k=len(rows))
+        vals.append(sum(r[0] for r in pickd) / sum(r[1] for r in pickd))
+    vals.sort()
+    return [round(vals[int(0.025 * rounds)], 4), round(vals[int(0.975 * rounds) - 1], 4)]
+
+
 def main():
     cases = load_cases()
     meta_path = ROOT / "results" / "run_meta.json"
@@ -52,10 +72,13 @@ def main():
             runs[v] = (runs[base][0], thr)
     results = {}
     for name, (preds, thr) in runs.items():
+        if set(preds) != {c["id"] for c in cases}:
+            raise SystemExit(f"{name}: predictions do not cover this dataset, run it again")
         results[name] = score(cases, preds, min_score=thr)
+        results[name]["hidden_range"] = hidden_range(cases, preds, thr)
         m = {**meta.get(name.split("@")[0], {}), "min_score": thr}
         results[name]["meta"] = m
-        sup = m.get("supported") or LABELS
+        sup = [l for l in m.get("supported") or LABELS if l in LABELS]
         pl = results[name]["per_label"]
         n = sum(pl[l]["gold_spans"] for l in sup)
         hid = sum(pl[l]["hidden_recall"] * pl[l]["gold_spans"] for l in sup if pl[l]["gold_spans"])
@@ -67,10 +90,11 @@ def main():
         results[name]["overall"]["hidden_recall_supported"] = round(hid / n, 4) if n else None
     out = {
         "benchmark": "indian-pii-bench",
-        "version": "v0",
-        "dataset": {"cases": len(cases), "gold_spans": sum(len(c["spans"]) for c in cases),
-                    "decoys": sum(len(c["decoys"]) for c in cases)},
-        "note": "v0, free tools only; cloud results pending",
+        "version": "v1",
+        "dataset": {"cases": len(cases), "gold_spans": sum(s["label"] in LABELS for c in cases for s in c["spans"]),
+                    "templates": len({c["template"] for c in cases}),
+                    "decoys": sum(d["kind"] not in NAME_DECOYS | OPTIONAL_DECOYS for c in cases for d in c["decoys"])},
+        "note": "v1, free tools only; cloud results pending",
         "speed_machine": speed["machine"],
         "results": results,
     }
@@ -84,9 +108,9 @@ def render(out) -> str:
     tools = sorted(res, key=lambda t: -res[t]["overall"]["hidden_recall"])
     d = out["dataset"]
     L = [
-        "# Leaderboard (v0, free tools only; cloud results pending)",
+        "# Leaderboard (v1, free tools only; cloud results pending)",
         "",
-        f"Dataset: {d['cases']} synthetic cases, {d['gold_spans']} PII spans, {d['decoys']} look-alike decoys. "
+        f"Dataset: {d['cases']} synthetic cases from {d['templates']} templates, {d['gold_spans']} ID and contact values, {d['decoys']} look-alike decoys. "
         "All numbers are percentages. See README for what each metric means.",
         "",
         "## Summary",
@@ -111,20 +135,21 @@ def render(out) -> str:
         "- **Hidden, supported labels**: the same, counting only the labels the tool says it handles (n/14 shown).",
         "- **Typed P / R / F1**: label must match and spans must overlap.",
         "- **Exact F1**: label and both span edges must match.",
-        "- **Decoy flags**: share of look-alikes (failed checksums, order ids, PNRs...) the tool flagged. Lower is better.",
+        "- **Decoy flags**: share of look-alikes (failed checksums, order ids, PNRs...) the tool hid, under any label. Lower is better.",
+        "- **Decoys flagged as an ID**: the same, but only when the tool called it an ID or contact detail.",
         "- **Clean negatives flagged**: share of PII-free cases where the tool flagged anything. Lower is better.",
         "",
         "## Overall",
         "",
-        "| Tool | Hidden | Hidden, supported labels | Cases fully hidden | Typed P | Typed R | Typed F1 | Exact F1 | Decoy flags | Clean negatives flagged |",
-        "|---|---|---|---|---|---|---|---|---|---|",
+        "| Tool | Hidden | Hidden, supported labels | Cases fully hidden | Typed P | Typed R | Typed F1 | Exact F1 | Decoy flags | Decoys flagged as an ID | Clean negatives flagged |",
+        "|---|---|---|---|---|---|---|---|---|---|---|",
     ]
     for t in tools:
         o = res[t]["overall"]
         ns = len(o["supported_labels"])
         L.append(f"| {t} | {pct(o['hidden_recall'])} | {pct(o['hidden_recall_supported'])} ({ns}/14) | {pct(o['cases_fully_hidden'])} | {pct(o['overlap']['precision'])} | "
                  f"{pct(o['overlap']['recall'])} | {pct(o['overlap']['f1'])} | {pct(o['exact']['f1'])} | "
-                 f"{pct(o['decoy_flag_rate'])} | {pct(o['negative_flag_rate'])} |")
+                 f"{pct(o['decoy_flag_rate'])} | {pct(o['decoy_flag_rate_as_id'])} | {pct(o['negative_flag_rate'])} |")
     L += ["", "## Per label: hidden (share of spans fully covered)", "",
           "| Label | n | " + " | ".join(tools) + " |", "|---|---|" + "---|" * len(tools)]
     for lab in LABELS:
@@ -134,7 +159,21 @@ def render(out) -> str:
           "| Label | " + " | ".join(tools) + " |", "|---|" + "---|" * len(tools)]
     for lab in LABELS:
         L.append(f"| {lab} | " + " | ".join(pct(res[t]["per_label"][lab]["overlap"]["f1"]) for t in tools) + " |")
-    cats = list(res[tools[0]]["per_category"])
+    L += ["", "## Names and addresses", "",
+          "Not part of the numbers above. **Look-alikes** are shop names, public places and festivals tagged as a person or address.", "",
+          "| Tool | Names hidden | Addresses fully hidden | Look-alikes wrongly flagged |", "|---|---|---|---|"]
+    for t in sorted(tools, key=lambda t: -res[t]["overall"]["names_hidden"]):
+        o = res[t]["overall"]
+        L.append(f"| {t} | {pct(o['names_hidden'])} | {pct(o['addresses_hidden'])} | {pct(o['name_lookalike_flag_rate'])} |")
+    langs = list(res[tools[0]]["per_language"])
+    L += ["", "## Per language: hidden (IDs in Indian-script messages)", "",
+          "| Language | " + " | ".join(tools) + " |", "|---|" + "---|" * len(tools)]
+    for g in langs:
+        L.append(f"| {g} | " + " | ".join(pct(res[t]["per_language"][g]["hidden_recall"]) for t in tools) + " |")
+    L += ["", "## How sure is \"hidden\"?", "", "95% range, redrawing whole message templates.", "",
+          "| Tool | Hidden | Range |", "|---|---|---|"]
+    L += [f"| {t} | {pct(res[t]['overall']['hidden_recall'])} | {pct(res[t]['hidden_range'][0])} to {pct(res[t]['hidden_range'][1])} |" for t in tools]
+    cats = [c for c in res[tools[0]]["per_category"] if c not in NAME_CATS]
     L += ["", "## Per category", "",
           "Positive categories show **hidden**. The two negative categories show **decoy flags** (lower is better).", "",
           "| Category | " + " | ".join(tools) + " |", "|---|" + "---|" * len(tools)]

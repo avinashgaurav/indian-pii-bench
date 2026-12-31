@@ -4,7 +4,7 @@ from pathlib import Path
 from bench.adapters.base import utf16_to_cp
 from bench.adapters.node_adapters import align_redacted
 from bench.checksums import gstin_ok, luhn_ok, verhoeff_ok
-from bench.labels import LABELS
+from bench.labels import ALL_LABELS
 from bench.scoring import score
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -101,8 +101,8 @@ def test_right_label_messy_and_supported():
     assert speed_text(0.02) == "under 0.1 s" and speed_text(None) == "not timed"
     for name, make in REGISTRY.items():
         ad = make()
-        assert set(ad.supported or []) <= set(LABELS), name
-        assert {v for v in ad.label_map.values() if v} <= set(LABELS), name
+        assert set(ad.supported or []) <= set(ALL_LABELS), name
+        assert {v for v in ad.label_map.values() if v} <= set(ALL_LABELS), name
 
 
 def test_openai_filter_decoding_keeps_an_id_whole():
@@ -114,3 +114,31 @@ def test_openai_filter_decoding_keeps_an_id_whole():
     p = torch.full((3, len(tags)), 0.01)
     p[0, 1], p[1, 2], p[2, 7], p[2, 3] = 0.9, 0.9, 0.5, 0.4
     assert [tags[i] for i in best_tag_path(p.log(), tags)] == ["B-id", "I-id", "E-id"]
+
+
+def test_names_and_addresses_do_not_change_the_id_numbers():
+    text = "Asha Rao, 12, MG Road, PAN ABCPE1234F at Rock Garden"
+    c = _case("a", text, [(0, 8, "PERSON"), (10, 21, "ADDRESS"), (27, 37, "PAN")], [{"start": 41, "end": 52, "kind": "PLACE"}])
+    preds = {"a": [{"start": 0, "end": 8, "label": "PERSON"}, {"start": 10, "end": 12, "label": "ADDRESS"},
+                   {"start": 14, "end": 21, "label": "ADDRESS"}, {"start": 41, "end": 52, "label": "ADDRESS"}]}
+    o = score([c], preds)["overall"]
+    assert o["gold_spans"] == 1 and o["hidden_recall"] == 0.0 and o["overlap"]["fp"] == 0
+    assert o["names_hidden"] == 1.0 and o["addresses_hidden"] == 1.0  # the comma may stay visible
+    assert o["decoys"] == 0 and o["name_lookalike_flag_rate"] == 1.0
+
+
+def test_pairs_join_both_tools():
+    from bench.pairs import rates, tally
+    c = {**_case("a", "PAN ABCPE1234F ref 123456", [(4, 14, "PAN")], [{"start": 19, "end": 25, "kind": "ORDER_ID"}]), "template": "t"}
+    a, b = {"a": [{"start": 4, "end": 9, "label": "PAN"}]}, {"a": [{"start": 9, "end": 25, "label": "CARD"}]}
+    h = list(tally([c], a))
+    assert rates(tally([c], a), h) == (0.0, 0.0) and rates(tally([c], a, b), h) == (1.0, 1.0)
+
+
+def test_look_alikes_count_under_any_label_except_dates_and_inner_pans():
+    text = "ref 19BORPJ0839Z9Z6 on 01/02/2026 ticket 2345 6789 0125"
+    dec = [{"start": 4, "end": 19, "kind": "GSTIN_BAD"}, {"start": 23, "end": 33, "kind": "DATE"}, {"start": 41, "end": 55, "kind": "AADHAAR_BAD"}]
+    c = _case("a", text, [], dec)
+    pan, date = {"start": 6, "end": 16, "label": "PAN"}, {"start": 23, "end": 33, "label": None}
+    assert score([c], {"a": [pan, date]})["overall"]["decoy_flag_rate"] == 0.0
+    assert score([c], {"a": [{"start": 41, "end": 55, "label": "PERSON"}]})["overall"]["decoy_flag_rate"] == 0.5

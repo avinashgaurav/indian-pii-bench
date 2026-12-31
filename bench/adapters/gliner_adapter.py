@@ -1,4 +1,4 @@
-"""GLiNER zero-shot NER with PII models. We ask for the 14 benchmark types by plain-English names.
+"""GLiNER zero-shot NER with PII models. We ask for the 14 ID types, names and addresses by plain-English names.
 
 Models: urchade/gliner_multi_pii-v1 (multilingual, the most downloaded GLiNER PII model) and
 knowledgator/gliner-pii-base-v1.0 (newer, Apache-2.0) and
@@ -23,6 +23,8 @@ PROMPT_LABELS = {
     "vehicle registration number": "VEHICLE_REG",
     "email": "EMAIL",
     "credit card number": "CARD",
+    "person name": "PERSON",
+    "home address": "ADDRESS",
 }
 
 

@@ -1,0 +1,696 @@
+{
+  "picks": {
+    "few false alarms (at most 10%)": {
+      "single": {
+        "tools": [
+          "indimask"
+        ],
+        "hidden": 0.8171,
+        "flagged": 0.0665,
+        "held_out": [
+          {
+            "tools": [
+              "gliner-multi-pii"
+            ],
+            "hidden": 0.753,
+            "flagged": 0.0376
+          },
+          {
+            "tools": [
+              "indimask"
+            ],
+            "hidden": 0.8051,
+            "flagged": 0.1159
+          }
+        ]
+      },
+      "pair": null
+    },
+    "some false alarms (at most 20%)": {
+      "single": {
+        "tools": [
+          "indimask"
+        ],
+        "hidden": 0.8171,
+        "flagged": 0.0665,
+        "held_out": [
+          {
+            "tools": [
+              "indimask"
+            ],
+            "hidden": 0.8274,
+            "flagged": 0.0023
+          },
+          {
+            "tools": [
+              "indimask"
+            ],
+            "hidden": 0.8051,
+            "flagged": 0.1159
+          }
+        ]
+      },
+      "pair": {
+        "tools": [
+          "gliner-multi-pii",
+          "indimask"
+        ],
+        "hidden": 0.9208,
+        "flagged": 0.1268,
+        "held_out": [
+          {
+            "tools": [
+              "gliner-multi-pii",
+              "indimask"
+            ],
+            "hidden": 0.9241,
+            "flagged": 0.0399
+          },
+          {
+            "tools": [
+              "gliner-multi-pii",
+              "indimask"
+            ],
+            "hidden": 0.9168,
+            "flagged": 0.1938
+          }
+        ]
+      }
+    },
+    "hide the most": {
+      "single": {
+        "tools": [
+          "chitragupta"
+        ],
+        "hidden": 0.9842,
+        "flagged": 0.6524,
+        "held_out": [
+          {
+            "tools": [
+              "chitragupta"
+            ],
+            "hidden": 0.9813,
+            "flagged": 0.7559
+          },
+          {
+            "tools": [
+              "chitragupta"
+            ],
+            "hidden": 0.9877,
+            "flagged": 0.5725
+          }
+        ]
+      },
+      "pair": {
+        "tools": [
+          "chitragupta",
+          "gliner-nvidia-pii"
+        ],
+        "hidden": 0.9968,
+        "flagged": 0.8773,
+        "held_out": [
+          {
+            "tools": [
+              "chitragupta",
+              "gliner-nvidia-pii"
+            ],
+            "hidden": 0.9961,
+            "flagged": 0.8873
+          },
+          {
+            "tools": [
+              "chitragupta",
+              "gliner-nvidia-pii"
+            ],
+            "hidden": 0.9975,
+            "flagged": 0.8696
+          }
+        ]
+      }
+    }
+  },
+  "single": {
+    "chitragupta": [
+      0.9842,
+      0.6524
+    ],
+    "gliner-knowledgator-pii": [
+      0.5745,
+      0.273
+    ],
+    "gliner-multi-pii": [
+      0.7522,
+      0.0603
+    ],
+    "gliner-nvidia-pii": [
+      0.8773,
+      0.7464
+    ],
+    "gliner2-privacy-filter-prompts": [
+      0.8623,
+      0.3957
+    ],
+    "gliner2-privacy-filter": [
+      0.7561,
+      0.3446
+    ],
+    "indimask": [
+      0.8171,
+      0.0665
+    ],
+    "maskflow": [
+      0.7187,
+      0.0879
+    ],
+    "openai-privacy-filter": [
+      0.8868,
+      0.6524
+    ],
+    "presidio": [
+      0.6356,
+      0.7423
+    ],
+    "taintwall": [
+      0.4365,
+      0.0481
+    ],
+    "presidio@0.5": [
+      0.4757,
+      0.3947
+    ]
+  },
+  "pairs": [
+    {
+      "tools": [
+        "chitragupta",
+        "gliner-nvidia-pii"
+      ],
+      "hidden": 0.9968,
+      "flagged": 0.8773
+    },
+    {
+      "tools": [
+        "chitragupta",
+        "openai-privacy-filter"
+      ],
+      "hidden": 0.9941,
+      "flagged": 0.864
+    },
+    {
+      "tools": [
+        "chitragupta",
+        "gliner2-privacy-filter"
+      ],
+      "hidden": 0.9928,
+      "flagged": 0.7106
+    },
+    {
+      "tools": [
+        "chitragupta",
+        "gliner-multi-pii"
+      ],
+      "hidden": 0.9917,
+      "flagged": 0.6524
+    },
+    {
+      "tools": [
+        "chitragupta",
+        "gliner2-privacy-filter-prompts"
+      ],
+      "hidden": 0.9911,
+      "flagged": 0.7229
+    },
+    {
+      "tools": [
+        "chitragupta",
+        "presidio"
+      ],
+      "hidden": 0.9896,
+      "flagged": 0.9254
+    },
+    {
+      "tools": [
+        "chitragupta",
+        "gliner-knowledgator-pii"
+      ],
+      "hidden": 0.9883,
+      "flagged": 0.6769
+    },
+    {
+      "tools": [
+        "chitragupta",
+        "presidio@0.5"
+      ],
+      "hidden": 0.988,
+      "flagged": 0.7403
+    },
+    {
+      "tools": [
+        "chitragupta",
+        "indimask"
+      ],
+      "hidden": 0.9862,
+      "flagged": 0.7168
+    },
+    {
+      "tools": [
+        "chitragupta",
+        "maskflow"
+      ],
+      "hidden": 0.9859,
+      "flagged": 0.6656
+    },
+    {
+      "tools": [
+        "chitragupta",
+        "taintwall"
+      ],
+      "hidden": 0.9844,
+      "flagged": 0.6524
+    },
+    {
+      "tools": [
+        "gliner-nvidia-pii",
+        "openai-privacy-filter"
+      ],
+      "hidden": 0.9763,
+      "flagged": 0.8609
+    },
+    {
+      "tools": [
+        "gliner-nvidia-pii",
+        "gliner2-privacy-filter-prompts"
+      ],
+      "hidden": 0.9743,
+      "flagged": 0.8067
+    },
+    {
+      "tools": [
+        "gliner2-privacy-filter-prompts",
+        "openai-privacy-filter"
+      ],
+      "hidden": 0.9743,
+      "flagged": 0.774
+    },
+    {
+      "tools": [
+        "gliner-nvidia-pii",
+        "indimask"
+      ],
+      "hidden": 0.9681,
+      "flagged": 0.7495
+    },
+    {
+      "tools": [
+        "gliner-nvidia-pii",
+        "gliner2-privacy-filter"
+      ],
+      "hidden": 0.9626,
+      "flagged": 0.8016
+    },
+    {
+      "tools": [
+        "gliner2-privacy-filter",
+        "openai-privacy-filter"
+      ],
+      "hidden": 0.959,
+      "flagged": 0.7444
+    },
+    {
+      "tools": [
+        "gliner2-privacy-filter-prompts",
+        "indimask"
+      ],
+      "hidden": 0.9584,
+      "flagged": 0.4489
+    },
+    {
+      "tools": [
+        "gliner-multi-pii",
+        "openai-privacy-filter"
+      ],
+      "hidden": 0.9576,
+      "flagged": 0.68
+    },
+    {
+      "tools": [
+        "indimask",
+        "openai-privacy-filter"
+      ],
+      "hidden": 0.9557,
+      "flagged": 0.6677
+    },
+    {
+      "tools": [
+        "gliner2-privacy-filter-prompts",
+        "taintwall"
+      ],
+      "hidden": 0.9504,
+      "flagged": 0.4172
+    },
+    {
+      "tools": [
+        "gliner2-privacy-filter-prompts",
+        "maskflow"
+      ],
+      "hidden": 0.949,
+      "flagged": 0.4335
+    },
+    {
+      "tools": [
+        "gliner2-privacy-filter",
+        "indimask"
+      ],
+      "hidden": 0.9453,
+      "flagged": 0.4059
+    },
+    {
+      "tools": [
+        "maskflow",
+        "openai-privacy-filter"
+      ],
+      "hidden": 0.9418,
+      "flagged": 0.6933
+    },
+    {
+      "tools": [
+        "openai-privacy-filter",
+        "taintwall"
+      ],
+      "hidden": 0.9409,
+      "flagged": 0.682
+    },
+    {
+      "tools": [
+        "gliner-multi-pii",
+        "gliner2-privacy-filter-prompts"
+      ],
+      "hidden": 0.9404,
+      "flagged": 0.3988
+    },
+    {
+      "tools": [
+        "gliner-nvidia-pii",
+        "presidio"
+      ],
+      "hidden": 0.9391,
+      "flagged": 0.8957
+    },
+    {
+      "tools": [
+        "gliner-multi-pii",
+        "gliner2-privacy-filter"
+      ],
+      "hidden": 0.9368,
+      "flagged": 0.3507
+    },
+    {
+      "tools": [
+        "gliner-nvidia-pii",
+        "taintwall"
+      ],
+      "hidden": 0.9332,
+      "flagged": 0.7556
+    },
+    {
+      "tools": [
+        "openai-privacy-filter",
+        "presidio"
+      ],
+      "hidden": 0.9323,
+      "flagged": 0.8558
+    },
+    {
+      "tools": [
+        "gliner-nvidia-pii",
+        "maskflow"
+      ],
+      "hidden": 0.9309,
+      "flagged": 0.7689
+    },
+    {
+      "tools": [
+        "gliner-multi-pii",
+        "gliner-nvidia-pii"
+      ],
+      "hidden": 0.9305,
+      "flagged": 0.7505
+    },
+    {
+      "tools": [
+        "gliner-knowledgator-pii",
+        "gliner2-privacy-filter-prompts"
+      ],
+      "hidden": 0.9246,
+      "flagged": 0.5164
+    },
+    {
+      "tools": [
+        "gliner2-privacy-filter",
+        "maskflow"
+      ],
+      "hidden": 0.9233,
+      "flagged": 0.3753
+    },
+    {
+      "tools": [
+        "gliner-knowledgator-pii",
+        "openai-privacy-filter"
+      ],
+      "hidden": 0.9213,
+      "flagged": 0.7536
+    },
+    {
+      "tools": [
+        "gliner-multi-pii",
+        "indimask"
+      ],
+      "hidden": 0.9208,
+      "flagged": 0.1268
+    },
+    {
+      "tools": [
+        "openai-privacy-filter",
+        "presidio@0.5"
+      ],
+      "hidden": 0.9199,
+      "flagged": 0.7536
+    },
+    {
+      "tools": [
+        "gliner-nvidia-pii",
+        "presidio@0.5"
+      ],
+      "hidden": 0.9086,
+      "flagged": 0.8272
+    },
+    {
+      "tools": [
+        "gliner2-privacy-filter",
+        "taintwall"
+      ],
+      "hidden": 0.9054,
+      "flagged": 0.3845
+    },
+    {
+      "tools": [
+        "gliner2-privacy-filter-prompts",
+        "presidio"
+      ],
+      "hidden": 0.9037,
+      "flagged": 0.8129
+    },
+    {
+      "tools": [
+        "gliner-multi-pii",
+        "presidio"
+      ],
+      "hidden": 0.8952,
+      "flagged": 0.7464
+    },
+    {
+      "tools": [
+        "gliner-knowledgator-pii",
+        "gliner-nvidia-pii"
+      ],
+      "hidden": 0.8934,
+      "flagged": 0.772
+    },
+    {
+      "tools": [
+        "gliner2-privacy-filter-prompts",
+        "presidio@0.5"
+      ],
+      "hidden": 0.8931,
+      "flagged": 0.6094
+    },
+    {
+      "tools": [
+        "gliner-multi-pii",
+        "maskflow"
+      ],
+      "hidden": 0.8898,
+      "flagged": 0.1135
+    },
+    {
+      "tools": [
+        "indimask",
+        "presidio"
+      ],
+      "hidden": 0.8892,
+      "flagged": 0.7423
+    },
+    {
+      "tools": [
+        "gliner-knowledgator-pii",
+        "indimask"
+      ],
+      "hidden": 0.8797,
+      "flagged": 0.3323
+    },
+    {
+      "tools": [
+        "gliner-knowledgator-pii",
+        "gliner2-privacy-filter"
+      ],
+      "hidden": 0.8714,
+      "flagged": 0.4826
+    },
+    {
+      "tools": [
+        "gliner2-privacy-filter",
+        "presidio"
+      ],
+      "hidden": 0.8693,
+      "flagged": 0.8067
+    },
+    {
+      "tools": [
+        "gliner2-privacy-filter",
+        "presidio@0.5"
+      ],
+      "hidden": 0.8532,
+      "flagged": 0.5521
+    },
+    {
+      "tools": [
+        "indimask",
+        "maskflow"
+      ],
+      "hidden": 0.852,
+      "flagged": 0.1442
+    },
+    {
+      "tools": [
+        "gliner-multi-pii",
+        "taintwall"
+      ],
+      "hidden": 0.8486,
+      "flagged": 0.1063
+    },
+    {
+      "tools": [
+        "indimask",
+        "presidio@0.5"
+      ],
+      "hidden": 0.8451,
+      "flagged": 0.4438
+    },
+    {
+      "tools": [
+        "gliner-multi-pii",
+        "presidio@0.5"
+      ],
+      "hidden": 0.8408,
+      "flagged": 0.4131
+    },
+    {
+      "tools": [
+        "maskflow",
+        "presidio"
+      ],
+      "hidden": 0.84,
+      "flagged": 0.7505
+    },
+    {
+      "tools": [
+        "gliner-knowledgator-pii",
+        "maskflow"
+      ],
+      "hidden": 0.828,
+      "flagged": 0.3139
+    },
+    {
+      "tools": [
+        "indimask",
+        "taintwall"
+      ],
+      "hidden": 0.8243,
+      "flagged": 0.1145
+    },
+    {
+      "tools": [
+        "presidio",
+        "taintwall"
+      ],
+      "hidden": 0.8236,
+      "flagged": 0.773
+    },
+    {
+      "tools": [
+        "gliner-knowledgator-pii",
+        "gliner-multi-pii"
+      ],
+      "hidden": 0.8167,
+      "flagged": 0.2986
+    },
+    {
+      "tools": [
+        "gliner-knowledgator-pii",
+        "presidio"
+      ],
+      "hidden": 0.7939,
+      "flagged": 0.817
+    },
+    {
+      "tools": [
+        "maskflow",
+        "presidio@0.5"
+      ],
+      "hidden": 0.7823,
+      "flagged": 0.4356
+    },
+    {
+      "tools": [
+        "gliner-knowledgator-pii",
+        "taintwall"
+      ],
+      "hidden": 0.7792,
+      "flagged": 0.2986
+    },
+    {
+      "tools": [
+        "maskflow",
+        "taintwall"
+      ],
+      "hidden": 0.7689,
+      "flagged": 0.1207
+    },
+    {
+      "tools": [
+        "gliner-knowledgator-pii",
+        "presidio@0.5"
+      ],
+      "hidden": 0.721,
+      "flagged": 0.5348
+    },
+    {
+      "tools": [
+        "taintwall",
+        "presidio@0.5"
+      ],
+      "hidden": 0.6977,
+      "flagged": 0.4254
+    }
+  ]
+}

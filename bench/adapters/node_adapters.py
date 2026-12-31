@@ -34,7 +34,8 @@ class IndimaskAdapter(Adapter):
         "BANK_ACCOUNT": "BANK_ACCOUNT", "UPI_ID": "UPI", "PHONE": "IN_PHONE", "EMAIL": "EMAIL",
         "CREDIT_CARD": "CARD", "VOTER_ID": "VOTER_ID", "PASSPORT": "PASSPORT", "DRIVING_LICENCE": "DRIVING_LICENCE",
         "VEHICLE_REG": "VEHICLE_REG",
-        # TAN, PIN_CODE, UAN, ABHA, PERSON, ADDRESS: no benchmark label (None).
+        "PERSON": "PERSON", "ADDRESS": "ADDRESS",
+        # TAN, PIN_CODE, UAN, ABHA: no benchmark label (None).
     }
 
     def check(self):

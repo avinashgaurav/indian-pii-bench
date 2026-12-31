@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- The page may only load its own files, so nothing typed here can be sent to another site. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; connect-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<title>Indian PII bench: see what each privacy tool hides</title>
+<meta name="description" content="Paste a message and see which Aadhaar, PAN, UPI and other Indian personal data each tool hides. Runs in your browser.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<header class="bar container">
+  <a class="mark" href="#try">Indian PII bench</a>
+  <nav aria-label="Project">
+    <a href="https://github.com/avinashgaurav/indian-pii-bench" target="_blank" rel="noopener">Code and scores</a>
+    <a href="https://huggingface.co/datasets/avinashgaurav/indian-pii-bench" target="_blank" rel="noopener">Dataset</a>
+  </nav>
+</header>
+<main class="container">
+  <div class="intro">
+    <h1>See what each privacy tool hides</h1>
+    <p class="lead">Everything runs in your browser. What you paste is never sent anywhere.</p>
+  </div>
+  <div class="tabs" role="tablist" aria-label="Demo">
+    <button role="tab" id="tab-try" aria-controls="try" aria-selected="true">Try a message</button>
+    <button role="tab" id="tab-browse" aria-controls="browse" aria-selected="false" tabindex="-1">Browse the test</button>
+  </div>
+  <noscript><p class="note">This demo needs JavaScript, because the tools run on your computer. The scores are in the project linked above.</p></noscript>
+
+  <section id="try" role="tabpanel" aria-labelledby="tab-try" class="try">
+    <div class="panel entry">
+      <label for="msg">Your message, up to 10,000 characters</label>
+      <textarea id="msg" maxlength="10000" spellcheck="false" autocomplete="off" placeholder="Paste a chat, an email or a form"></textarea>
+      <div class="actions">
+        <span id="ex-label">Made-up examples</span>
+        <div class="group" role="group" aria-labelledby="ex-label" id="examples"></div>
+        <button type="button" class="btn" id="clear">Clear</button>
+      </div>
+    </div>
+    <div class="panel results">
+      <h2>What each tool gives back</h2>
+      <div id="live" aria-live="polite"></div>
+      <p class="note">Only these three run in a browser. The AI models are too big, so their saved results are under Browse the test.</p>
+    </div>
+  </section>
+
+  <section id="browse" role="tabpanel" aria-labelledby="tab-browse" class="browse" hidden>
+    <div class="filters">
+      <label>Kind of message <select id="cat"></select></label>
+      <label>Language <select id="lang"></select></label>
+      <div class="pager">
+        <button type="button" class="btn" id="prev">Previous</button>
+        <span id="count" class="measured" aria-live="polite"></span>
+        <button type="button" class="btn btn--primary" id="next">Next message</button>
+      </div>
+    </div>
+    <div class="panel" id="saved"></div>
+  </section>
+</main>
+<footer class="container">
+  <p>Browse the test shows 420 of the 5,658 test messages, all made up. The person who runs this test also makes taintwall.</p>
+  <p>indimask is by Eidan Ansari, under the <a href="vendor/indimask/LICENSE">Apache 2.0 licence</a>.</p>
+</footer>
+</body>
+</html>

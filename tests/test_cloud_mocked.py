@@ -26,7 +26,7 @@ class FakeComprehend:
 def test_aws_mapping():
     [spans] = AwsComprehendAdapter(client=FakeComprehend()).predict([TEXT])
     assert [(TEXT[s["start"]:s["end"]], s["label"]) for s in spans] == [
-        ("2345 6789 0124", "AADHAAR"), ("ABCPE1234F", "PAN"), ("a.b@gmail.com", "EMAIL"), ("A", None)]
+        ("2345 6789 0124", "AADHAAR"), ("ABCPE1234F", "PAN"), ("a.b@gmail.com", "EMAIL"), ("A", "PERSON")]
 
 
 class FakeDlp:
@@ -61,7 +61,7 @@ class FakeAzure:
 def test_azure_mapping_and_batching():
     out = AzureLanguageAdapter(client=FakeAzure()).predict([TEXT] * 7)
     assert len(out) == 7
-    assert [s["label"] for s in out[0]] == ["AADHAAR", "PAN", "EMAIL", None]
+    assert [s["label"] for s in out[0]] == ["AADHAAR", "PAN", "EMAIL", "PERSON"]
 
 
 class FakeClaude:

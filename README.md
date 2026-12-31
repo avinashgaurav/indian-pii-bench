@@ -24,7 +24,7 @@ Teams in India must hide personal data before it reaches logs, vendors and AI mo
 duties arrive around May 2027. Many tools are built around US and EU formats, so UPI IDs, IFSC codes and Hinglish
 chat are easy to miss. This test shows what each tool catches, what it misses, and what it flags by mistake.
 
-Use it to choose a tool, or to find the gaps in one you build.
+Use it to choose a tool, or to find the gaps in one you build. **[Try the demo in your browser](https://huggingface.co/spaces/avinashgaurav/indian-pii-bench-demo).**
 
 ## Example
 
@@ -210,8 +210,10 @@ Pull requests are welcome. Found a wrong label or an unfair setting? Please
 
 ## Demo
 
-`demo/` is a web page that runs taintwall, indimask and the simple rules in your browser, and shows saved results for every
-tool. Nothing you paste leaves your computer. Try it locally: `python3 -m http.server -d demo`, then open
+**[Open the demo](https://huggingface.co/spaces/avinashgaurav/indian-pii-bench-demo)**
+
+It is a web page that runs taintwall, indimask and the simple rules in your browser, and shows saved results for every
+tool. Nothing you paste leaves your computer. The code is in `demo/`. To run it on your computer: `python3 -m http.server -d demo`, then open
 `http://localhost:8000`. If the page looks empty, refresh it.
 
 ## Similar projects

@@ -29,13 +29,17 @@ def main(argv=None):
     ap.add_argument("--limit", type=int, default=None, help="only the first N cases (smoke test)")
     ap.add_argument("--yes-spend-money", action="store_true",
                     help="required for paid adapters, even when credentials are set")
+    ap.add_argument("--changed-from", help="older cases.jsonl: run only cases whose text changed, keep the other predictions")
     a = ap.parse_args(argv)
-    cases = load_cases()[: a.limit]
+    every = load_cases()
+    cases = every[: a.limit]
+    if a.changed_from:
+        old = {c["id"]: c["text"] for c in load_cases(a.changed_from)}
+        cases = [c for c in every if old.get(c["id"]) != c["text"]]
     texts = [c["text"] for c in cases]
     outdir = ROOT / "results" / "predictions"
     outdir.mkdir(parents=True, exist_ok=True)
     meta_path = ROOT / "results" / "run_meta.json"
-    meta = json.loads(meta_path.read_text()) if meta_path.exists() else {}
     for name in a.adapters.split(","):
         ad = REGISTRY[name.strip()]()
         try:
@@ -48,13 +52,22 @@ def main(argv=None):
         t0 = time.time()
         preds = ad.predict(texts)
         dt = time.time() - t0
-        with open(outdir / f"{ad.name}.jsonl", "w", encoding="utf-8") as f:
-            for c, p in zip(cases, preds):
-                f.write(json.dumps({"id": c["id"], "spans": p}, ensure_ascii=False) + "\n")
+        path = outdir / f"{ad.name}.jsonl"
+        rows = {c["id"]: p for c, p in zip(cases, preds)}
+        if a.changed_from:
+            rows = {**{r["id"]: r["spans"] for r in map(json.loads, open(path, encoding="utf-8"))}, **rows}
+        with open(path, "w", encoding="utf-8") as f:
+            for c in every:
+                if c["id"] in rows:
+                    f.write(json.dumps({"id": c["id"], "spans": rows[c["id"]]}, ensure_ascii=False) + "\n")
+        if a.changed_from:
+            print(f"[done] {ad.name}: {len(cases)} changed cases", flush=True)
+            continue
+        meta = json.loads(meta_path.read_text()) if meta_path.exists() else {}  # read late: two runs may overlap
         meta[ad.name] = {"cases": len(cases), "seconds": round(dt, 1), "date": time.strftime("%Y-%m-%d"),
                          "supported": ad.supported}
-        print(f"[done] {ad.name}: {len(cases)} cases in {dt:.1f}s")
-    meta_path.write_text(json.dumps(meta, indent=2) + "\n")
+        meta_path.write_text(json.dumps(meta, indent=2) + "\n")
+        print(f"[done] {ad.name}: {len(cases)} cases in {dt:.1f}s", flush=True)
 
 
 if __name__ == "__main__":

@@ -30,7 +30,7 @@ class AzureLanguageAdapter(Adapter):
             raise SkipAdapter(f"azure-ai-textanalytics not installed: {e}")
 
     def map_label(self, raw):
-        return keyword_label(raw)
+        return {"Person": "PERSON", "Address": "ADDRESS"}.get(raw) or keyword_label(raw)
 
     def client(self):
         if self._client is None:

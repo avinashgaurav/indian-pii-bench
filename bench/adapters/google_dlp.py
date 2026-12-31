@@ -23,9 +23,8 @@ INFO_TYPES = {
     "PASSPORT": "PASSPORT",
     "IBAN_CODE": "BANK_ACCOUNT",
     "FINANCIAL_ACCOUNT_NUMBER": "BANK_ACCOUNT",
-    # Asked for so that redaction coverage is fair (they hide text even without a benchmark label).
-    "PERSON_NAME": None,
-    "STREET_ADDRESS": None,
+    "PERSON_NAME": "PERSON",
+    "STREET_ADDRESS": "ADDRESS",
     "DATE_OF_BIRTH": None,
 }
 

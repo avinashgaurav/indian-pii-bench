@@ -26,13 +26,15 @@ LABEL_MAP = {
     "IBAN_CODE": "BANK_ACCOUNT",
     "US_DRIVER_LICENSE": "DRIVING_LICENCE",
     "US_PASSPORT": "PASSPORT",
+    "PERSON": "PERSON",
+    "LOCATION": "ADDRESS",  # the closest it has: cities and areas, not full addresses
 }
 
 
 class PresidioAdapter(Adapter):
     name = "presidio"
     label_map = LABEL_MAP
-    supported = ["AADHAAR", "PAN", "GSTIN", "VOTER_ID", "PASSPORT", "VEHICLE_REG", "EMAIL", "IN_PHONE", "CARD"]
+    supported = ["AADHAAR", "PAN", "GSTIN", "VOTER_ID", "PASSPORT", "VEHICLE_REG", "EMAIL", "IN_PHONE", "CARD", "PERSON"]
 
     def check(self):
         try:

@@ -1,14 +1,14 @@
 {
   "regex-baseline": {
-    "cases": 840,
-    "seconds": 0.0,
-    "date": "2026-12-23",
+    "cases": 5658,
+    "seconds": 0.1,
+    "date": "2026-12-31",
     "supported": null
   },
   "taintwall": {
-    "cases": 840,
-    "seconds": 0.1,
-    "date": "2026-12-23",
+    "cases": 5658,
+    "seconds": 0.3,
+    "date": "2026-12-31",
     "supported": [
       "AADHAAR",
       "VID",
@@ -20,15 +20,15 @@
     ]
   },
   "indimask": {
-    "cases": 840,
-    "seconds": 0.2,
-    "date": "2026-12-23",
+    "cases": 5658,
+    "seconds": 0.3,
+    "date": "2026-12-31",
     "supported": null
   },
   "presidio": {
-    "cases": 840,
-    "seconds": 15.4,
-    "date": "2026-12-23",
+    "cases": 5658,
+    "seconds": 40.1,
+    "date": "2026-12-31",
     "supported": [
       "AADHAAR",
       "PAN",
@@ -38,23 +38,26 @@
       "VEHICLE_REG",
       "EMAIL",
       "IN_PHONE",
-      "CARD"
+      "CARD",
+      "PERSON"
     ]
   },
   "gliner-multi-pii": {
-    "cases": 840,
-    "seconds": 297.4,
-    "date": "2026-12-23"
+    "cases": 5658,
+    "seconds": 1957.0,
+    "date": "2026-12-31",
+    "supported": null
   },
   "gliner-knowledgator-pii": {
-    "cases": 840,
-    "seconds": 463.4,
-    "date": "2026-12-23"
+    "cases": 5658,
+    "seconds": 915.5,
+    "date": "2026-12-31",
+    "supported": null
   },
   "maskflow": {
-    "cases": 840,
-    "seconds": 3.2,
-    "date": "2026-12-30",
+    "cases": 5658,
+    "seconds": 36.3,
+    "date": "2026-12-31",
     "supported": [
       "AADHAAR",
       "PAN",
@@ -68,32 +71,18 @@
       "DRIVING_LICENCE",
       "VEHICLE_REG",
       "EMAIL",
-      "CARD"
+      "CARD",
+      "PERSON",
+      "ADDRESS"
     ]
   },
   "gliner2-privacy-filter": {
-    "cases": 840,
-    "seconds": 136.4,
-    "date": "2026-12-30",
+    "cases": 5658,
+    "seconds": 3557.6,
+    "date": "2026-12-31",
     "supported": [
       "AADHAAR",
-      "BANK_ACCOUNT",
-      "CARD",
-      "DRIVING_LICENCE",
-      "EMAIL",
-      "GSTIN",
-      "IFSC",
-      "IN_PHONE",
-      "PAN",
-      "PASSPORT"
-    ]
-  },
-  "gliner2-privacy-filter-prompts": {
-    "cases": 840,
-    "seconds": 105.1,
-    "date": "2026-12-30",
-    "supported": [
-      "AADHAAR",
+      "ADDRESS",
       "BANK_ACCOUNT",
       "CARD",
       "DRIVING_LICENCE",
@@ -103,6 +92,26 @@
       "IN_PHONE",
       "PAN",
       "PASSPORT",
+      "PERSON"
+    ]
+  },
+  "gliner2-privacy-filter-prompts": {
+    "cases": 5658,
+    "seconds": 3981.2,
+    "date": "2026-12-31",
+    "supported": [
+      "AADHAAR",
+      "ADDRESS",
+      "BANK_ACCOUNT",
+      "CARD",
+      "DRIVING_LICENCE",
+      "EMAIL",
+      "GSTIN",
+      "IFSC",
+      "IN_PHONE",
+      "PAN",
+      "PASSPORT",
+      "PERSON",
       "UPI",
       "VEHICLE_REG",
       "VID",
@@ -110,20 +119,22 @@
     ]
   },
   "openai-privacy-filter": {
-    "cases": 840,
-    "seconds": 92.3,
-    "date": "2026-12-30",
+    "cases": 5658,
+    "seconds": 4640.6,
+    "date": "2026-12-31",
     "supported": [
       "BANK_ACCOUNT",
       "CARD",
       "IN_PHONE",
-      "EMAIL"
+      "EMAIL",
+      "PERSON",
+      "ADDRESS"
     ]
   },
   "chitragupta": {
-    "cases": 840,
-    "seconds": 97.3,
-    "date": "2026-12-30",
+    "cases": 5658,
+    "seconds": 1568.4,
+    "date": "2026-12-31",
     "supported": [
       "AADHAAR",
       "PAN",
@@ -137,13 +148,15 @@
       "DRIVING_LICENCE",
       "VEHICLE_REG",
       "EMAIL",
-      "CARD"
+      "CARD",
+      "PERSON",
+      "ADDRESS"
     ]
   },
   "gliner-nvidia-pii": {
-    "cases": 840,
-    "seconds": 251.2,
-    "date": "2026-12-30",
+    "cases": 5658,
+    "seconds": 7122.8,
+    "date": "2026-12-31",
     "supported": null
   }
 }

@@ -6,21 +6,33 @@ Typed metrics (per label, per category, overall), two ways:
 Only predictions with a benchmark label count here. Unmapped spans (PERSON, DATE_TIME, ...) are ignored.
 
 Redaction metrics (label does not matter, every predicted span counts, mapped or not):
-  hidden  - every non-space character of the gold span is inside some predicted span. This is what matters
+  hidden  - every letter and digit of the gold span is inside some predicted span (v0 also
+            wanted signs such as the "+" of +91, which reveal nothing). This is what matters
             if you redact before sending text to a model: a half-hidden Aadhaar still leaks.
   touched - at least one character covered.
   right_label_rate - of the gold spans touched, the share where a touching prediction also has the right label.
   cases_fully_hidden - share of cases with PII where every gold span is hidden.
 
-False flags (mapped predictions only):
-  decoy_flag_rate     - share of decoys (look-alikes that are not PII) overlapped by a prediction.
+False flags:
+  decoy_flag_rate     - share of decoys (look-alikes that are not PII) overlapped by a prediction with any label,
+                        because "hidden" counts any label too. Not counted as mistakes: dates and PIN codes (real
+                        details, so hiding one is a choice, not an error), and a PAN found inside a bad GSTIN (it has the shape of one).
+  decoy_flag_rate_as_id - the same, counting only predictions that call it an ID or contact. The v0 definition.
   negative_flag_rate  - share of negative cases (no gold PII) with any prediction at all.
+
+All of the above is about the 14 ID and contact types only. Names and addresses (CONTEXT_LABELS) get their own block:
+  names_hidden, addresses_hidden - the same measure for names and for addresses.
+  name_lookalike_flag_rate       - share of shop names, public places and festivals tagged as a person or address.
 """
 from __future__ import annotations
 
+import unicodedata
 from collections import defaultdict
 
-from .labels import LABELS
+from .labels import CONTEXT_LABELS, LABELS
+
+NAME_DECOYS = {"BRAND", "PLACE", "FESTIVAL"}
+OPTIONAL_DECOYS = {"DATE", "PINCODE"}
 
 
 def prf(tp: int, fp: int, fn: int) -> dict:
@@ -64,11 +76,16 @@ def match_case(gold: list[dict], preds: list[dict]):
     return exact, over
 
 
+def wrongly_flagged(d: dict, preds: list[dict]) -> bool:
+    ok = "PAN" if d.get("kind") == "GSTIN_BAD" else ""
+    return any(_overlap(d, p) > 0 for p in preds if not (ok and p.get("label") == ok))
+
+
 def hidden_state(text: str, g: dict, preds: list[dict]) -> tuple[bool, bool]:
     covered = set()
     for p in preds:
         covered.update(range(max(p["start"], g["start"]), min(p["end"], g["end"])))
-    idx = [i for i in range(g["start"], g["end"]) if not text[i].isspace()]
+    idx = [i for i in range(g["start"], g["end"]) if unicodedata.category(text[i])[0] in "LMN"]
     hit = [i in covered for i in idx]
     return all(hit), any(hit)
 
@@ -84,11 +101,30 @@ class Tally:
         self.cases_hidden = 0
         self.decoys = 0
         self.decoys_flagged = 0
+        self.decoys_hideable = 0
+        self.decoys_as_id = 0
         self.neg_cases = 0
         self.neg_flagged = 0
+        self.ctx_gold = defaultdict(int)
+        self.ctx_hidden = defaultdict(int)
+        self.name_decoys = 0
+        self.name_decoys_flagged = 0
 
     def add(self, case: dict, preds: list[dict]):
-        gold, text = case["spans"], case["text"]
+        text, decoys = case["text"], case.get("decoys", [])
+        ctx_preds = [p for p in preds if p.get("label") in CONTEXT_LABELS]
+        for g in case["spans"]:
+            if g["label"] in CONTEXT_LABELS:
+                self.ctx_gold[g["label"]] += 1
+                self.ctx_hidden[g["label"]] += hidden_state(text, g, preds)[0]
+        for d in decoys:
+            if d.get("kind") in NAME_DECOYS:
+                self.name_decoys += 1
+                self.name_decoys_flagged += any(_overlap(d, p) > 0 for p in ctx_preds)
+        # From here on: the 14 ID types. A name or address prediction still hides text but has no ID label.
+        gold = [g for g in case["spans"] if g["label"] in LABELS]
+        decoys = [d for d in decoys if d.get("kind") not in NAME_DECOYS]
+        preds = [{**p, "label": None} if p.get("label") in CONTEXT_LABELS else p for p in preds]
         typed = [p for p in preds if p.get("label")]
         exact, over = match_case(gold, preds)
         for store, pairs in ((self.ex, exact), (self.ov, over)):
@@ -109,9 +145,12 @@ class Tally:
         if gold:
             self.cases_pii += 1
             self.cases_hidden += all_hidden
-        for d in case.get("decoys", []):
+        for d in decoys:
             self.decoys += 1
-            self.decoys_flagged += any(_overlap(d, p) > 0 for p in typed)
+            self.decoys_as_id += any(_overlap(d, p) > 0 for p in typed)
+            if d.get("kind") not in OPTIONAL_DECOYS:
+                self.decoys_hideable += 1
+                self.decoys_flagged += wrongly_flagged(d, preds)
         if not gold:
             self.neg_cases += 1
             self.neg_flagged += bool(typed)
@@ -135,9 +174,15 @@ class Tally:
             "cases_with_pii": self.cases_pii,
             "cases_fully_hidden": round(self.cases_hidden / self.cases_pii, 4) if self.cases_pii else None,
             "decoys": self.decoys,
-            "decoy_flag_rate": round(self.decoys_flagged / self.decoys, 4) if self.decoys else None,
+            "decoy_flag_rate": round(self.decoys_flagged / self.decoys_hideable, 4) if self.decoys_hideable else None,
+            "decoy_flag_rate_as_id": round(self.decoys_as_id / self.decoys, 4) if self.decoys else None,
             "negative_cases": self.neg_cases,
             "negative_flag_rate": round(self.neg_flagged / self.neg_cases, 4) if self.neg_cases else None,
+            "names": self.ctx_gold["PERSON"],
+            "names_hidden": round(self.ctx_hidden["PERSON"] / self.ctx_gold["PERSON"], 4) if self.ctx_gold["PERSON"] else None,
+            "addresses": self.ctx_gold["ADDRESS"],
+            "addresses_hidden": round(self.ctx_hidden["ADDRESS"] / self.ctx_gold["ADDRESS"], 4) if self.ctx_gold["ADDRESS"] else None,
+            "name_lookalike_flag_rate": round(self.name_decoys_flagged / self.name_decoys, 4) if self.name_decoys else None,
         }
         return out
 
@@ -154,15 +199,18 @@ class Tally:
 
 
 def score(cases: list[dict], preds: dict[str, list[dict]], min_score: float | None = None) -> dict:
-    overall, by_cat = Tally(), defaultdict(Tally)
+    overall, by_cat, by_lang = Tally(), defaultdict(Tally), defaultdict(Tally)
     for c in cases:
         p = preds.get(c["id"], [])
         if min_score is not None:
             p = [x for x in p if x.get("score") is None or x["score"] >= min_score]
         overall.add(c, p)
         by_cat[c["category"]].add(c, p)
+        if c["category"] == "indic_script":
+            by_lang[c["lang"]].add(c, p)
     return {
         "overall": overall.summary(),
         "per_label": overall.per_label(),
         "per_category": {k: v.summary() for k, v in by_cat.items()},
+        "per_language": {k: v.summary() for k, v in by_lang.items()},
     }

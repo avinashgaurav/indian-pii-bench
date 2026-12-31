@@ -1,6 +1,6 @@
 # Cloud credentials (for the paid adapters)
 
-v0 has no cloud results. To add them, create the credentials below, export them, check the cost, then run:
+There are no cloud results yet. To add them, create the credentials below, export them, check the cost, then run:
 
 ```bash
 .venv/bin/python -m bench.cost                     # dry run, prints the estimate, calls nothing
@@ -52,7 +52,7 @@ Note: DetectPiiEntities supports only English and Spanish. We send every case as
 ## Azure AI Language (PII)
 
 1. Azure portal > Create a resource > "Language service". Region: Central India (or any). Pricing tier
-   **Free F0** (5,000 text records a month, enough for 840 cases).
+   **Free F0** (5,000 text records a month, about 660 short of the 5,658 cases, so the rest needs a paid plan or a second month).
 2. The resource > Keys and Endpoint. Copy KEY 1 and the Endpoint. A key is scoped to this one resource.
 3. Export:
    ```bash

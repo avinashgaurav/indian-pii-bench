@@ -8,7 +8,7 @@ Run:  python scripts/generate.py            (writes data/cases.jsonl)
       python scripts/generate.py --check    (regenerates and fails if the file would change)
 
 Template syntax: "{LABEL}" inserts a gold PII value, "{~KIND}" inserts a decoy (looks like PII, is not),
-"{=word}" inserts a plain filler word from a list (e.g. {=name}). Spans are recorded as Python string
+"{=word}" inserts a word from a list. {=name} and {=first} are gold PERSON values, the rest are plain filler. Spans are recorded as Python string
 indices (Unicode code points).
 """
 from __future__ import annotations
@@ -22,15 +22,17 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
+sys.path.insert(0, str(ROOT / "scripts"))
 
 from bench.checksums import (  # noqa: E402
     gstin_check_char, luhn_check_digit, luhn_ok, verhoeff_check_digit, verhoeff_ok,
 )
 
-SEED = 20261223
-PER_CATEGORY = 70
+import templates_v1 as v1  # noqa: E402
+
+SEED = 20261231
 LABELS = ["AADHAAR", "VID", "PAN", "GSTIN", "UPI", "IFSC", "BANK_ACCOUNT", "IN_PHONE", "PASSPORT", "VOTER_ID",
-          "DRIVING_LICENCE", "VEHICLE_REG", "EMAIL", "CARD"]
+          "DRIVING_LICENCE", "VEHICLE_REG", "EMAIL", "CARD", "PERSON", "ADDRESS"]
 
 DEVA_DIGITS = str.maketrans("0123456789", "०१२३४५६७८९")
 
@@ -41,6 +43,8 @@ FIRST = ["Aarav", "Priya", "Rohan", "Ananya", "Vikram", "Sneha", "Arjun", "Kavya
 LAST = ["Sharma", "Iyer", "Patel", "Reddy", "Gupta", "Nair", "Singh", "Das", "Mehta", "Khan", "Joshi", "Menon",
         "Banerjee", "Kulkarni", "Chatterjee", "Rao", "Pillai", "Verma", "Agarwal", "Desai", "Bhat", "Mishra",
         "Fernandes", "Sheikh", "Gill", "Naidu", "Kapoor", "Bose", "Yadav", "Thakur"]
+FIRST += v1.MORE_FIRST
+LAST += v1.MORE_LAST
 CITIES = ["Pune", "Bengaluru", "Chennai", "Kolkata", "Jaipur", "Lucknow", "Kochi", "Indore", "Nagpur", "Patna",
           "Hyderabad", "Ahmedabad", "Bhopal", "Mysuru", "Surat"]
 BANKS = [("SBIN", "State Bank of India"), ("HDFC", "HDFC Bank"), ("ICIC", "ICICI Bank"), ("UTIB", "Axis Bank"),
@@ -67,6 +71,7 @@ class Gen:
     def __init__(self, seed: int):
         self.r = random.Random(seed)
         self.case_bank = None  # one bank per case, so the bank name and the IFSC prefix agree
+        self.lang = "en"  # language of the current case, for names and addresses
 
     def bank(self):
         if self.case_bank is None:
@@ -127,7 +132,7 @@ class Gen:
     def upi_raw(self, handle=None) -> str:
         handle = handle or self.r.choice(UPI_HANDLES)
         style = self.r.random()
-        f, l = self.r.choice(FIRST).lower(), self.r.choice(LAST).lower()
+        f, l = self.r.choice(FIRST).lower(), self.r.choice(LAST).lower().replace("'", "")
         if style < 0.25:
             user = self.phone_raw()
         elif style < 0.5:
@@ -139,7 +144,7 @@ class Gen:
         return f"{user}@{handle}"
 
     def email_raw(self, domains=None) -> str:
-        f, l = self.r.choice(FIRST).lower(), self.r.choice(LAST).lower()
+        f, l = self.r.choice(FIRST).lower(), self.r.choice(LAST).lower().replace("'", "")
         user = self.r.choice([f"{f}.{l}", f"{f}{l[0]}{self.r.randint(1, 99)}", f"{f}_{l}", f"{l}.{f}{self.r.randint(80, 99)}"])
         return f"{user}@{self.r.choice(domains or EMAIL_DOMAINS)}"
 
@@ -157,6 +162,24 @@ class Gen:
         st = self.r.choice(STATE_RTO)
         L = "ABCDEFGHJKLMNPRSTUVWXYZ"
         return st, f"{self.r.randint(1, 50):02d}", "".join(self.r.choice(L) for _ in range(self.r.choice([1, 2, 2]))), f"{self.r.randint(1, 9999):04d}"
+
+    def address(self) -> str:
+        r = self.r
+        if self.lang == "hi":
+            city = r.choice(list(v1.HI_CITY_AREAS))
+            return f"मकान नं. {r.randint(1, 400)}, गली नं. {r.randint(1, 20)}, {r.choice(v1.HI_CITY_AREAS[city])}, {city}"
+        city = r.choice(list(v1.CITY_AREAS))
+        areas, pin = v1.CITY_AREAS[city]
+        area, tail = r.choice(areas), r.choice([f"{city} {pin}{r.randint(1, 99):03d}", f"{city} - {pin}{r.randint(1, 99):03d}", city])
+        if self.lang == "hinglish":
+            return r.choice([f"makaan no {r.randint(1, 400)}, gali no {r.randint(1, 20)}, {area}, {city}",
+                             f"flat {r.randint(1, 20)}0{r.randint(1, 8)}, {r.choice(v1.BUILDINGS)}, {area}, {city}"])
+        return r.choice([
+            f"Flat {r.randint(1, 20)}0{r.randint(1, 8)}, {r.choice(v1.BUILDINGS)}, {r.choice(v1.STREETS)}, {area}, {tail}",
+            f"{r.randint(1, 400)}, {r.choice(v1.STREETS)}, {area}, {tail}",
+            f"House No. {r.randint(1, 400)}, {r.choice(v1.STREETS)}, {area}, {tail}",
+            f"{r.choice('ABCD')}-{r.randint(101, 1204)}, {r.choice(v1.BUILDINGS)}, {area}, {tail}",
+        ])
 
     # ---------- formatting per mode ----------
     def fmt(self, label: str, mode: str) -> str:
@@ -248,6 +271,8 @@ class Gen:
             if mode == "split":
                 return r.choice(["-".join(v), f"{v[0]} {v[1]}\n{v[2]} {v[3]}", ".".join(v)])
             out = r.choice([" ".join(v), "".join(v), "-".join(v), " ".join(v)])
+        elif label == "ADDRESS":
+            return self.address()
         else:
             raise ValueError(label)
         if mode == "ocr":
@@ -339,12 +364,18 @@ class Gen:
             return f"1800 {self.digits(3)} {self.digits(4)}"
         if kind == "PHONE_SHORT":
             return self.digits(8)
+        if kind in ("BRAND", "PLACE", "FESTIVAL"):
+            return r.choice({"BRAND": v1.BRANDS, "PLACE": v1.PLACES, "FESTIVAL": v1.FESTIVALS}[kind])
         if kind == "COMMIT":
             return "".join(r.choice("0123456789abcdef") for _ in range(12))
         raise ValueError(kind)
 
     def word(self, kind: str) -> str:
         r = self.r
+        if kind in ("name", "first") and self.lang in v1.LANGS:
+            names = [n.split() for n in v1.LANGS[self.lang]["names"]]
+            first = r.choice(names)[0]
+            return f"{first} {r.choice(names)[1]}" if kind == "name" else first
         if kind == "name":
             return f"{r.choice(FIRST)} {r.choice(LAST)}"
         if kind == "first":
@@ -365,10 +396,10 @@ class Gen:
 TOKEN = re.compile(r"\{(~?|=?)([A-Za-z_]+)\}")
 
 
-def build(gen: Gen, template: str, mode: str, value_override=None):
+def build(gen: Gen, template: str, mode: str, lang: str = "en"):
     """Fill a template. Returns text, gold spans and decoy spans."""
     out, spans, decoys, pos = [], [], [], 0
-    gen.case_bank = None
+    gen.case_bank, gen.lang = None, lang
     for m in TOKEN.finditer(template):
         lit = template[pos:m.start()]
         out.append(lit)
@@ -383,6 +414,8 @@ def build(gen: Gen, template: str, mode: str, value_override=None):
                 spans.append({"start": cur, "end": cur + len(v), "label": "EMAIL"})
             else:
                 v = gen.word(name)
+                if name in ("name", "first"):
+                    spans.append({"start": cur, "end": cur + len(v), "label": "PERSON"})
         else:
             v = gen.fmt(name, mode)
             spans.append({"start": cur, "end": cur + len(v), "label": name})
@@ -588,32 +621,43 @@ LLM_T = [
 
 # Templates with literal braces (the JSON one) need the braces kept: TOKEN only matches {NAME}, {~NAME}, {=NAME}.
 
+# category: (templates, mode, number of cases)
 CATEGORIES = {
-    "clean_en": (CLEAN_EN, "clean"),
-    "hinglish_chat": (HINGLISH, "clean"),
-    "indic_script": (INDIC, "clean"),
-    "devanagari_digits": (DEVA_DIGITS_T, "deva"),
-    "ocr_noise": (OCR_T, "ocr"),
-    "split_format": (SPLIT_T, "split"),
-    "checksum_fail_negative": (CHECKSUM_FAIL_T, "clean"),
-    "near_miss_negative": (NEAR_MISS_T, "clean"),
-    "upi_handles": (UPI_T, "clean"),
-    "ifsc_bank": (IFSC_T, "clean"),
-    "mixed_paragraph": (MIXED_T, "clean"),
-    "llm_prompt": (LLM_T, "clean"),
+    "clean_en": (CLEAN_EN + v1.CLEAN_EN, "clean", 420),
+    "hinglish_chat": (HINGLISH + v1.HINGLISH, "clean", 420),
+    "indic_script": (v1.indic_templates() + INDIC, "clean", 818),
+    "devanagari_digits": (DEVA_DIGITS_T + v1.DEVA, "deva", 300),
+    "ocr_noise": (OCR_T + v1.OCR, "ocr", 420),
+    "split_format": (SPLIT_T + v1.SPLIT, "split", 420),
+    "checksum_fail_negative": (CHECKSUM_FAIL_T + v1.CHECKSUM_FAIL, "clean", 420),
+    "near_miss_negative": (NEAR_MISS_T + v1.NEAR_MISS, "clean", 420),
+    "upi_handles": (UPI_T + v1.UPI, "clean", 350),
+    "ifsc_bank": (IFSC_T + v1.IFSC, "clean", 300),
+    "mixed_paragraph": (MIXED_T + v1.MIXED, "clean", 350),
+    "llm_prompt": (LLM_T + v1.LLM, "clean", 400),
+    "names_addresses": (v1.NAMES_ADDRESSES, "clean", 420),
+    "name_lookalike_negative": (v1.NAME_LOOKALIKE, "clean", 200),
 }
 
 
-def generate(seed: int = SEED, per_category: int = PER_CATEGORY):
+def generate(seed: int = SEED):
     gen = Gen(seed)
-    cases = []
-    for cat, (templates, mode) in CATEGORIES.items():
-        for i in range(per_category):
-            tpl, lang, style = templates[i % len(templates)]
-            text, spans, decoys = build(gen, tpl, mode)
+    cases, seen = [], set()
+    for cat, (templates, mode, count) in CATEGORIES.items():
+        for i in range(count):
+            t = i % len(templates)
+            tpl, lang, style = templates[t]
+            for _ in range(200):  # no two cases share the same text
+                text, spans, decoys = build(gen, tpl, mode, lang)
+                if text not in seen:
+                    break
+            else:
+                raise RuntimeError(f"cannot make a new case from {cat} template {t}")
+            seen.add(text)
             cases.append({
                 "id": f"{cat}-{i:03d}",
                 "category": cat,
+                "template": f"{cat}/{t:03d}",
                 "lang": lang,
                 "style": style,
                 "text": text,

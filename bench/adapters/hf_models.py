@@ -22,8 +22,9 @@ class OpenAIPrivacyFilterAdapter(Adapter):
     """
     name = "openai-privacy-filter"
     repo, revision = "openai/privacy-filter", "7ffa9a043d54d1be65afb281eddf0ffbe629385b"
-    supported = ["BANK_ACCOUNT", "CARD", "IN_PHONE", "EMAIL"]
-    label_map = {"account_number": "BANK_ACCOUNT", "private_phone": "IN_PHONE", "private_email": "EMAIL"}
+    supported = ["BANK_ACCOUNT", "CARD", "IN_PHONE", "EMAIL", "PERSON", "ADDRESS"]
+    label_map = {"account_number": "BANK_ACCOUNT", "private_phone": "IN_PHONE", "private_email": "EMAIL",
+                 "private_person": "PERSON", "private_address": "ADDRESS"}
 
     def check(self):
         try:
@@ -95,7 +96,7 @@ def trim(text: str, s: dict) -> dict:
 class Gliner2Adapter(Adapter):
     """fastino/gliner2-privacy-filter-PII-multi, threshold 0.5 as in its model card.
 
-    `native`: the labels its card lists that fit an ID, account or contact detail.
+    `native`: the labels its card lists that fit an ID, account, contact detail, name or address.
     `prompts`: the same plain-English names we give the other GLiNER models.
     """
     repo, revision = "fastino/gliner2-privacy-filter-PII-multi", "bb79244e189b0b5ae62b0abe00922b5931800864"
@@ -104,7 +105,7 @@ class Gliner2Adapter(Adapter):
         "passport_number": "PASSPORT", "drivers_license_number": "DRIVING_LICENCE", "license_number": None,
         "tax_id": "PAN", "tax_number": "GSTIN", "bank_account": "BANK_ACCOUNT", "account_number": "BANK_ACCOUNT",
         "routing_number": "IFSC", "payment_card": "CARD", "card_number": "CARD", "account_id": None,
-        "sensitive_account_id": None,
+        "sensitive_account_id": None, "person": "PERSON", "address": "ADDRESS",
     }
 
     def __init__(self, labels: str = "native"):
@@ -138,7 +139,7 @@ class ChitraguptaAdapter(Adapter):
     name = "chitragupta"
     repo, revision = "LatentAILabs/chitragupta-pii-indic", "ad42bdadf9f4ec9884c4bdbf3c1b710ee52aa795"
     supported = ["AADHAAR", "PAN", "GSTIN", "UPI", "IFSC", "BANK_ACCOUNT", "IN_PHONE", "PASSPORT", "VOTER_ID",
-                 "DRIVING_LICENCE", "VEHICLE_REG", "EMAIL", "CARD"]
+                 "DRIVING_LICENCE", "VEHICLE_REG", "EMAIL", "CARD", "PERSON", "ADDRESS"]
     label_map = {**{l: l for l in supported}, "UPI_ID": "UPI", "PHONE": "IN_PHONE", "CARD_NUMBER": "CARD"}
 
     def check(self):

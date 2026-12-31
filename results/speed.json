@@ -2,51 +2,51 @@
   "tools": {
     "regex-baseline": {
       "seconds_per_100": 0.0,
-      "date": "2026-12-30"
+      "date": "2026-12-31"
     },
     "taintwall": {
-      "seconds_per_100": 0.01,
-      "date": "2026-12-30"
+      "seconds_per_100": 0.0,
+      "date": "2026-12-31"
     },
     "indimask": {
       "seconds_per_100": 0.01,
-      "date": "2026-12-30"
+      "date": "2026-12-31"
     },
     "presidio": {
-      "seconds_per_100": 0.34,
-      "date": "2026-12-30"
+      "seconds_per_100": 0.38,
+      "date": "2026-12-31"
     },
     "gliner-multi-pii": {
-      "seconds_per_100": 8.24,
-      "date": "2026-12-30"
+      "seconds_per_100": 10.76,
+      "date": "2026-12-31"
     },
     "gliner-knowledgator-pii": {
-      "seconds_per_100": 4.73,
-      "date": "2026-12-30"
+      "seconds_per_100": 5.21,
+      "date": "2026-12-31"
     },
     "maskflow": {
-      "seconds_per_100": 0.34,
-      "date": "2026-12-30"
+      "seconds_per_100": 0.43,
+      "date": "2026-12-31"
     },
     "gliner2-privacy-filter": {
-      "seconds_per_100": 8.51,
-      "date": "2026-12-30"
+      "seconds_per_100": 10.03,
+      "date": "2026-12-31"
     },
     "gliner2-privacy-filter-prompts": {
       "seconds_per_100": 8.37,
-      "date": "2026-12-30"
+      "date": "2026-12-31"
     },
     "openai-privacy-filter": {
-      "seconds_per_100": 11.69,
-      "date": "2026-12-30"
+      "seconds_per_100": 13.76,
+      "date": "2026-12-31"
     },
     "chitragupta": {
-      "seconds_per_100": 10.41,
-      "date": "2026-12-30"
+      "seconds_per_100": 10.92,
+      "date": "2026-12-31"
     },
     "gliner-nvidia-pii": {
-      "seconds_per_100": 23.77,
-      "date": "2026-12-30"
+      "seconds_per_100": 26.62,
+      "date": "2026-12-31"
     }
   },
   "machine": "Darwin arm64, CPU only"

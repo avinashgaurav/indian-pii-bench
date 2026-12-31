@@ -1,6 +1,6 @@
 # Dataset design
 
-`data/cases.jsonl`: 840 cases, one JSON object per line. Built by `scripts/generate.py` (seed 20261223).
+`data/cases.jsonl`: 5,658 cases, one JSON object per line. Built by `scripts/generate.py` (seed 20261231).
 `python scripts/generate.py --check` confirms the file matches a fresh run.
 
 ## Fields
@@ -9,12 +9,13 @@
 |---|---|
 | `id` | `<category>-<nnn>` |
 | `category` | The hard-case tag (table below) |
-| `lang` | `en`, `hinglish`, `hi`, `mr`, `ta`, `bn`, `te`, `gu`, `kn`, `ml` |
+| `template` | Which template the case came from |
+| `lang` | `en`, `hinglish`, `hi`, `mr`, `ta`, `bn`, `te`, `gu`, `kn`, `ml`, `pa`, `or` |
 | `style` | `form`, `chat`, `sms`, `email`, `invoice`, `ocr`, `prompt`, ... |
 | `text` | The case |
 | `spans` | Gold PII: `{start, end, label, text}`. Offsets are Python string indices (code points), end exclusive |
 | `decoys` | Look-alikes that are NOT PII: `{start, end, kind, text}`. Flagging one is a false positive |
-| `negative` | True when the case has no gold PII |
+| `negative` | True when the case has no gold values at all |
 
 ## Synthetic IDs (all made up)
 
@@ -38,50 +39,57 @@ for testing.
 | DRIVING_LICENCE | State + RTO + year + 7 digits |
 | VEHICLE_REG | `MH 12 AB 1234` style, plus some `22 BH 1234 AA` (BH series) |
 | EMAIL | Random name at common Indian and global providers |
+| PERSON | Random first name + surname, in the message's own script for Indian languages |
+| ADDRESS | House or flat, building or street, a real area of a real city, sometimes a PIN with the right first three digits |
 
-Names are random first name + surname pairs.
+## Categories
 
-## Categories (70 cases each)
+| Category | What it tests | Cases | Templates | IDs and contacts | Names and addresses | Look-alikes |
+|---|---|---|---|---|---|---|
+| clean_en | English forms, emails and SMS | 420 | 28 | 780 | 210 | 0 |
+| hinglish_chat | WhatsApp / SMS style Hinglish | 420 | 28 | 480 | 75 | 0 |
+| indic_script | 10 Indian languages in their own script, IDs in ordinary digits | 818 | 818 | 1068 | 240 | 0 |
+| devanagari_digits | Numbers written in Devanagari digits (०-९) | 300 | 20 | 360 | 30 | 0 |
+| ocr_noise | O/0, l/1, S/5, B/8 swaps, lost or extra spaces | 420 | 24 | 525 | 157 | 0 |
+| split_format | Numbers split across lines or by spaces, dashes, dots | 420 | 29 | 435 | 28 | 0 |
+| checksum_fail_negative | Aadhaar / VID / card / GSTIN look-alikes that fail the checksum | 420 | 22 | 0 | 0 | 553 |
+| near_miss_negative | Order ids, invoice numbers that look like phones, PNRs, IFSC-shaped SKUs, emails on bank domains (`x@hsbc.com` is an EMAIL, not a UPI ID) | 420 | 26 | 49 | 0 | 598 |
+| upi_handles | UPI IDs across 27 handles | 350 | 20 | 403 | 52 | 0 |
+| ifsc_bank | Bank detail text with IFSC and account number | 300 | 16 | 563 | 94 | 0 |
+| mixed_paragraph | Several types in one paragraph | 350 | 16 | 1466 | 371 | 0 |
+| llm_prompt | PII inside prompts, tool results, JSON and logs | 400 | 20 | 880 | 200 | 0 |
+| names_addresses | People's names and home addresses in English, Hinglish and Hindi | 420 | 20 | 84 | 714 | 0 |
+| name_lookalike_negative | Shop and product names, public places and festivals built on people's names | 200 | 10 | 0 | 0 | 260 |
 
-| Category | What it tests | Gold spans | Decoys |
-|---|---|---|---|
-| clean_en | English forms and emails | 132 | 0 |
-| hinglish_chat | WhatsApp / SMS style Hinglish | 80 | 0 |
-| indic_script | Hindi, Marathi, Tamil, Bengali, Telugu, Gujarati, Kannada, Malayalam context, ASCII IDs | 110 | 0 |
-| devanagari_digits | Numbers written in Devanagari digits (०-९) | 84 | 0 |
-| ocr_noise | O/0, l/1, S/5, B/8 swaps, lost or extra spaces | 88 | 0 |
-| split_format | Numbers split across lines or by spaces, dashes, dots | 75 | 0 |
-| checksum_fail_negative | Aadhaar / VID / card / GSTIN look-alikes that fail the checksum | 0 | 93 |
-| near_miss_negative | Order ids, invoice numbers that look like phones, PNRs, IFSC-shaped SKUs, emails on bank domains (`x@hsbc.com` is an EMAIL, not a UPI ID) | 15 | 95 |
-| upi_handles | UPI IDs across 27 handles | 84 | 0 |
-| ifsc_bank | Bank detail text with IFSC and account number | 140 | 0 |
-| mixed_paragraph | Several types in one paragraph | 306 | 0 |
-| llm_prompt | PII inside prompts ("Summarise this KYC email...", tool results, JSON) | 154 | 0 |
+Totals: 5,658 cases from 1,097 templates. 7,093 ID and contact values, 1,919 names,
+252 addresses, 1,151 ID look-alikes, 260 name look-alikes. No two cases share the same text.
 
-Totals: 1,268 gold spans, 188 decoys, 125 cases with no PII at all.
+Per label: PERSON 1919, IN_PHONE 947, UPI 838, BANK_ACCOUNT 793, IFSC 642, AADHAAR 629, EMAIL 532, PAN 528, CARD 352, VEHICLE_REG 332, VOTER_ID 319, DRIVING_LICENCE 310, PASSPORT 304, GSTIN 294, VID 273, ADDRESS 252.
 
-Per label: IN_PHONE 179, UPI 162, BANK_ACCOUNT 149, IFSC 135, AADHAAR 124, PAN 104, EMAIL 86, CARD 55,
-DRIVING_LICENCE 49, VEHICLE_REG 49, PASSPORT 44, VOTER_ID 44, GSTIN 44, VID 44.
+Per language: en 3540, hinglish 924, hi 422, mr 126, ta 81, bn 81, te 81, gu 81, kn 81, ml 81, pa 80, or 80.
 
-## Sample review (2026-12-23)
+## Names and addresses
 
-An AI assistant (Claude), not a person, reviewed a sample of up to 179 distinct cases (`python scripts/sample.py`): a stratified sample of 10 per category (120, seed 1),
-then 6 per category (72, seed 2) after fixing bugs; 13 cases were in both samples. For each, it checked that the gold span covers the
-whole value and nothing else, the label is right, and decoys are not real PII.
+- Every person's name in the text is a gold `PERSON`, including first names on their own.
+- An `ADDRESS` runs from the house or flat number to the city or PIN code. A city on its own is not gold.
+- The 1,151 ID look-alikes include 141 dates and 32 PIN codes. Those two are not counted as mistakes, which leaves 978.
+- They are scored in their own table and do not change the main numbers.
+- Addresses are in English, Hinglish and Hindi only.
 
-Bugs found and fixed in the generator:
-1. The bank name and the IFSC prefix in the same case disagreed ("Federal Bank, IFSC ICIC0..."). Fixed: one bank
-   per case.
-2. "Refund will be credited to a/c ending in <full 16 digit number>" made no sense. Reworded.
-3. "Card ending details for refund" reworded to "Card details for refund".
-4. An em dash in one template removed (house style).
+## Review
 
-Checked and kept on purpose:
+v0 (840 cases, 23 December 2026): an AI assistant (Claude), not a person, read up to 179 of the cases and fixed the
+generator bugs it found. For v1 (31 December 2026) the same assistant wrote the new templates and read a random sample of about
+110 cases, and fixed two problems (apostrophes inside email names, and "daughter of" after a man's name).
+
+A second AI pass checked the Indian-language wording and led to six fixes. **No native speaker has checked it.**
+Corrections are welcome. Names are random, so some match well-known people by chance.
+
+Kept on purpose:
 - OCR cases often break the checksum (a swapped digit). They are still gold PII: a redactor should hide a
   scanned Aadhaar even if one digit was misread.
-- `near_miss_negative` invoice numbers and PNRs are 10 digits starting 6 to 9, so they look exactly like phone
-  numbers. Only the context word says otherwise. Tools that flag them are not "wrong" in a dangerous way, but it
-  is over-redaction.
+- `near_miss_negative` invoice numbers and PNRs are 10 digits, so many look exactly like phone numbers. Only the
+  context word says otherwise. Flagging them is not dangerous, but it is over-redaction.
 - Phone numbers in `split_format` include US-style `(874) 675 0921` and spaced digits. Hard on purpose.
 
 `tests/test_core.py` also checks every gold Aadhaar, VID, card and GSTIN passes its checksum (outside
@@ -89,9 +97,9 @@ Checked and kept on purpose:
 
 ## Known limits
 
-- Synthetic and template-based: 12 categories, 8 to 18 templates each. Real text is messier.
-- Small: 44 to 179 spans per label. A few points of difference between tools is noise.
-- The reviewed sample is up to 179 of 840 cases (21%), read by an AI assistant, not a person.
-- Language mix is English-heavy: en 581, hinglish 118, hi 99, mr 18, and only 4 cases each for ta, bn, te, gu, kn, ml.
-- PERSON names and addresses are in the text but are not gold labels (v0 is about Indian ID numbers).
+- Synthetic and template-based. Real text is messier. Many cases share a template, so 5,658 cases carry less
+  information than 5,658 real messages would. The leaderboard's ranges allow for this.
+- Each Indian language uses the same few sentence patterns. Emails and UPI IDs stay in Latin letters.
+- Scanning noise and split numbers are in English and Hinglish only.
 - The regex baseline was written by the same person as the generator, so it knows the formats.
+- v0 scores (840 cases) and v1 scores use different messages. Do not compare them.

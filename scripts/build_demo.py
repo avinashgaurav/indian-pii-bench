@@ -58,7 +58,7 @@ def main():
             t = c["text"]
             pos = lambda s: [utf16(t, s["start"]), utf16(t, s["end"])]
             rows.append({"id": c["id"], "cat": c["category"], "lang": c["lang"], "text": t,
-                         "gold": [[*pos(s), s["label"]] for s in c["spans"]], "decoys": [pos(d) for d in c["decoys"] if d["kind"] not in OPTIONAL_DECOYS],
+                         "gold": [[*pos(s), s["label"]] for s in c["spans"]], "decoys": [[*pos(d), int(d["kind"] == "GSTIN_BAD")] for d in c["decoys"] if d["kind"] not in OPTIONAL_DECOYS],
                          "preds": [[[*pos(s), s["label"] or ""] for s in preds[n][c["id"]]] for n in tools]})
     data = {"total": len(cases), "tools": [{"id": t, "name": NAMES[t], "hidden": res[t]["overall"]["hidden_recall"]} for t in tools],
             "cases": rows}

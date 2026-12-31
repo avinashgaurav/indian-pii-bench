@@ -63,7 +63,9 @@ All of these run on your own computer.
 
 - **Hidden**: personal data fully hidden, across all 14 types. Higher is better.
 - **Look-alikes wrongly flagged**: harmless values, such as order numbers and Aadhaar-shaped numbers that fail the
-  checksum, that the tool hid under any label. Dates and PIN codes are not counted. Lower is better.
+  checksum, that the tool hid under any label. Lower is better.
+  Not counted: dates, PIN codes, and a PAN found inside a bad GSTIN. This choice changes who flags the least: taintwall,
+  which I make, is at 4.8% and GLiNER (urchade) at 6.0%. With dates and PIN codes counted, they are at 6.9% and 5.1%.
 - **Types covered**: how many of the 14 types the tool is built for, or was asked to find.
 - **Right label**: when it found personal data, how often it named the right type.
 - **Messy text**: personal data hidden when the text has scanning errors or split numbers.

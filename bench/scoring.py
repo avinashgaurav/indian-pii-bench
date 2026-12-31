@@ -18,7 +18,7 @@ False flags:
                         because "hidden" counts any label too. Not counted as mistakes: dates and PIN codes (real
                         details, so hiding one is a choice, not an error), and a PAN found inside a bad GSTIN (it has the shape of one).
   decoy_flag_rate_as_id - the same, counting only predictions that call it an ID or contact. The v0 definition.
-  negative_flag_rate  - share of negative cases (no gold PII) with any prediction at all.
+  negative_flag_rate  - share of negative cases (no gold ID or contact) where something was called an ID or contact.
 
 All of the above is about the 14 ID and contact types only. Names and addresses (CONTEXT_LABELS) get their own block:
   names_hidden, addresses_hidden - the same measure for names and for addresses.

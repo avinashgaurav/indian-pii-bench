@@ -104,9 +104,11 @@ function compare(c, preds) {
     }
     hidden += all;
   }
-  for (const [s, e] of c.decoys) {
-    let any = false;
-    for (let i = s; i < e; i++) if (on[i]) { any = true; kinds[i] = "wrong"; }
+  for (const [s, e, badGstin] of c.decoys) {
+    // As in the scores: a PAN found inside a bad GSTIN is not a mistake.
+    const hits = preds.filter(([a, b, label]) => a < e && s < b && !(badGstin && label === "PAN"));
+    const any = hits.length > 0;
+    for (const [a, b] of hits) for (let i = Math.max(a, s); i < Math.min(b, e); i++) kinds[i] = "wrong";
     wrong += any;
   }
   return { out: paint(c.text, kinds), hidden, wrong };
